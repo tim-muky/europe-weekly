@@ -112,6 +112,14 @@ def build_title(ep: dict) -> str:
     return base[:97] + "\u2026" if len(base) > 100 else base
 
 
+# Directory links. content.json's settings.social wins if it carries them, but
+# it doesn't today and editing settings there is guarded, so these confirmed
+# URLs keep the description complete either way. Verified 2026-08-19: the Apple
+# collection's feedUrl matches europe-weekly.eu/podcast-feed.xml.
+APPLE_URL   = "https://podcasts.apple.com/podcast/id1887259406"
+SPOTIFY_URL = "https://open.spotify.com/show/033F48yA1ix56SYyDQ6zc2"
+
+
 def build_description(ep: dict, social: dict) -> str:
     ep_url = f"https://europe-weekly.eu/episode.html?id={ep['id']}"
     notes  = (ep.get("notes") or "").strip()
@@ -135,18 +143,22 @@ def build_description(ep: dict, social: dict) -> str:
     )
     lines.append("\U0001f514 Subscribe for new episodes daily")
     lines.append("")
+    lines.append("Listen to the full show:")
+    lines.append(f"\U0001f34e Apple Podcasts: {social.get('apple', '').strip() or APPLE_URL}")
+    lines.append(f"\U0001f7e2 Spotify: {social.get('spotify', '').strip() or SPOTIFY_URL}")
     lines.append("\U0001f310 Website: https://europe-weekly.eu")
+    lines.append(
+        "\U0001f4e1 Podcast RSS: https://europe-weekly.eu/podcast-feed.xml"
+    )
 
     instagram = social.get("instagram", "").strip()
     x_link    = social.get("x", "").strip()
-    if instagram:
-        lines.append(f"\U0001f4f8 Instagram: {instagram}")
-    if x_link:
-        lines.append(f"\U0001f426 X / Twitter: {x_link}")
-
-    lines.append(
-        "\U0001f3a7 Podcast RSS: https://europe-weekly.eu/podcast-feed.xml"
-    )
+    if instagram or x_link:
+        lines.append("")
+        if instagram:
+            lines.append(f"\U0001f4f8 Instagram: {instagram}")
+        if x_link:
+            lines.append(f"\U0001f426 X / Twitter: {x_link}")
 
     # Hashtags
     kws = [k.strip() for k in ep.get("keywords", "").split(",") if k.strip()]
