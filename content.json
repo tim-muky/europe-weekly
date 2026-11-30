@@ -1,5 +1,5 @@
 {
-  "version": 1796018795720,
+  "version": 1796018934640,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,30 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-621bcb8",
+      "title": "Ireland's Surplus Illusion: Fiscal Pressures and EU Tax Tensions Test Dublin's Economic Model",
+      "categories": [
+        "cat-r212kti"
+      ],
+      "excerpt": "Ireland continues to record a budget surplus, but converging pressures at home and in Brussels are exposing the fragility beneath the headline figures. A costly public-sector pay deal and a European Commission forecast of narrowing fiscal headroom are straining confidence in the government's spending plans. Simultaneously, Ireland's resistance to an EU digital-services levy is drawing fresh scrutiny of how heavily the country depends on multinational goodwill for its prosperity.",
+      "body": "<h3>A Surplus Under Pressure: The Pay Deal and the Spending Question</h3><p>Ireland occupies an unusual position in European fiscal politics. It is one of the few member states that can point to a genuine budget surplus, yet the European Commission projects that surplus will fall from 1.4 percent of gross domestic product in 2026 and 2027 to just 0.6 percent by 2028, as expenditure growth outpaces revenue. The principal near-term driver of that compression is a public-sector pay agreement the government has committed to honouring, which is expected to cost at least two billion euros in 2027 alone — roughly 800 million euros above the amount allocated in the most recent budget.</p><p>Government ministers and trade unions broadly share the argument that the pay deal is not a discretionary indulgence but a structural correction. After years in which public-sector wages failed to keep pace with the cost of living, unions argued that staffing shortages in healthcare, education and administration were becoming operationally damaging. The government said the settlement was a proportionate response to genuine labour-market pressure, not a signal that fiscal discipline had been abandoned.</p><p>Opposition parties and independent fiscal analysts counter that the government is making a category error: treating corporation-tax receipts that are volatile and partially dependent on the tax arrangements of a small number of multinational firms as though they were a stable, permanent revenue base. The European Commission&#x27;s own projections lend weight to that concern, suggesting that if energy costs remain elevated and global growth slows, the fiscal margin available to absorb future shocks will be significantly narrower than today&#x27;s headline surplus implies.</p><h3>Energy Costs and Living Standards: The Gap Between Macro Data and Household Reality</h3><p>The political tension over public spending is sharpened by a persistent divergence between aggregate economic indicators and the daily experience of households and businesses. Employer group Ibec reported that 95 percent of manufacturers expected energy costs to rise over the following six months, up from 64 percent the previous year. Central Statistics Office data cited in economic commentary showed wholesale electricity prices rising 101.3 percent year-on-year in October, a figure that underscores the severity of cost pressure even in a period when headline inflation was described by officials as moderating.</p><p>That divergence creates a credibility problem for the government. When ministers point to surplus figures and stable aggregate inflation, citizens facing expensive housing, high energy bills and stretched public services are receiving a different signal from their own budgets. The result is a public mood that analysts and commentators describe as quietly frustrated rather than mobilised — an unease that does not easily translate into political protest but does erode confidence in macroeconomic management. The practical implication is that any further deterioration in services or further rise in household costs could convert that frustration into sharper electoral pressure ahead of the next budget cycle.</p><h3>The EU Digital-Tax Dispute: Solidarity Versus Self-Interest</h3><p>While domestic fiscal pressures build, Dublin is simultaneously engaged in one of the more consequential arguments inside the European Union. The European Commission and a number of member states are advancing proposals for a digital-services levy on large technology companies as part of the negotiations over the 2028 to 2034 EU budget. The proposed charge, described in negotiating documents as approximately three percent of revenues derived from activities such as online advertising and data monetisation, could raise more than 66 billion euros for the EU budget under the most ambitious version of the proposal. The overall budget package under discussion has been estimated at between 1.56 and 1.58 trillion euros.</p><p>Ireland&#x27;s opposition to the measure has been direct. Taoiseach Micheál Martin argued that global digital taxation should be handled through the OECD framework, which Ireland accepted in good faith, rather than through a parallel EU instrument that could appear to single out technology companies. Dublin&#x27;s strategic concern is not abstract: many of the largest US technology firms maintain major European operations in Ireland, making the country disproportionately exposed to any levy designed around European digital-market revenues. A tax on those revenues could, in principle, affect investment decisions and reduce the corporation-tax income that underpins a substantial share of Irish public spending.</p><p>Supporters of the levy, including several larger EU member states and centre-left political groups in the European Parliament, argued that digital companies benefit from access to the European single market and should contribute more directly to financing common EU priorities. Some Irish opposition figures echoed that view, suggesting that blanket resistance to the levy risked making Ireland appear to be acting as a corporate tax haven rather than a constructive EU partner. The Commission&#x27;s proposals were also framed in part as a mechanism to reduce pressure on national governments&#x27; direct budget contributions, an argument designed to build a broader coalition of support among member states already facing constrained public finances. Ireland&#x27;s position, while credible in terms of the investment-risk argument, has not yet been supported by demonstrated evidence that a 3 percent levy would automatically cause firms to reduce their Irish presence — an outcome that depends heavily on the final design of the measure and how it interacts with existing international tax arrangements.</p><h3>Outlook: Narrowing Room, Rising Stakes</h3><p>The two debates — domestic fiscal management and the EU digital-tax fight — are connected by a single underlying vulnerability. Ireland&#x27;s public finances are strong precisely because a concentrated group of multinational technology and pharmaceutical firms generates corporation-tax receipts far in excess of what the domestic economy would otherwise produce. That concentration is an asset in good years and a source of structural risk in every year. If the EU digital-tax negotiations produce a levy that affects investment decisions, or if global economic conditions reduce corporate profits, the revenue base that currently supports the surplus, the pay deal and public services could narrow faster than the Commission&#x27;s already cautious projections suggest.</p><p>In Brussels, the budget negotiations are expected to intensify through the second half of this year, with member states and the European Parliament working toward a framework agreement ahead of the new multi-annual financial period beginning in 2028. Ireland will face pressure to offer concessions or find alternative positions that allow it to remain a constructive participant without accepting a levy it regards as structurally threatening. In Dublin, the government must manage the gap between a surplus that appears comfortable in aggregate data and a population that continues to face high housing and energy costs, public services under recruitment pressure and a fiscal outlook that is becoming incrementally tighter. The next budget, expected in October, will be an early test of whether ministers can sustain both arguments simultaneously.</p>",
+      "keywords": "Ireland, fiscal surplus, public spending, corporation tax, digital services levy, EU budget, multinational taxation, European Commission, Micheál Martin, OECD, energy costs, public sector pay, EU digital tax, Irish economy, Brussels negotiations",
+      "sources": "European Commission fiscal projections for Ireland, cited in research dossier [1]; Ibec energy cost survey and Central Statistics Office wholesale electricity price data, cited in research dossier [2]; EU digital-services levy negotiating documents and budget framework estimates, cited in research dossier [3][5]; Statements by Taoiseach Micheál Martin on digital taxation and the OECD framework, cited in research dossier [4]",
+      "pubDate": "2026-11-30",
+      "chartData": {
+        "values": [
+          1.4,
+          1.4,
+          0.6
+        ],
+        "labels": [
+          "2026",
+          "2027",
+          "2028"
+        ]
+      }
+    },
     {
       "id": "article-bc23a57",
       "title": "Finland's Fragile Recovery: Growth Returns but Jobs Remain Elusive as Fiscal Battle Intensifies",
@@ -17260,6 +17284,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261130-ireland",
+      "title": "Ireland's Surplus Illusion: Fiscal Pressures and EU Tax Tensions Test… · 30 Nov",
+      "categories": [
+        "cat-r212kti"
+      ],
+      "duration": "8:17",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_11_30/Ireland_Episode_2026_11_30.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 352,
+      "keywords": "Ireland, fiscal surplus, public spending, corporation tax, digital services levy, EU budget, multinational taxation, European Commission, Micheál Martin, OECD, energy costs, public sector pay, EU digital tax, Irish economy, Brussels negotiations",
+      "notes": "Ireland continues to record a budget surplus, but converging pressures at home and in Brussels are exposing the fragility beneath the headline figures. A costly public-sector pay deal and a European Commission forecast of narrowing fiscal headroom are straining confidence in the government's spending plans. Simultaneously, Ireland's resistance to an EU digital-services levy is drawing fresh scrutiny of how heavily the country depends on multinational goodwill for its prosperity.",
+      "pubDate": "2026-11-30",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_11_30/Ireland_Episode_2026_11_30.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_11_30/Ireland_Short_2026_11_30.mp4"
+    },
     {
       "id": "episode-20261130-finland",
       "title": "Finland's Fragile Recovery: Growth Returns but Jobs Remain Elusive · 30 Nov",
