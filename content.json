@@ -1,5 +1,5 @@
 {
-  "version": 1795846129681,
+  "version": 1796018541526,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,32 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-3abc60f",
+      "title": "Sweden at a Crossroads: Government Crisis and Rate Tensions Test Public Trust",
+      "categories": [
+        "cat-5gtq4f2"
+      ],
+      "excerpt": "Sweden faces a dual test of institutional credibility as Moderate leader Ulf Kristersson seeks parliamentary approval for a fragile centre-right government while the Riksbank raises interest rates despite headline inflation falling below its own target. The government-formation process depends on parliamentary tolerance from the Sweden Democrats, raising questions about policy direction on immigration, climate and defence. Meanwhile, households squeezed by elevated living costs are absorbing fresh borrowing pressure, complicating the narrative that Sweden's post-shock recovery is on track.",
+      "body": "<h3>A Kingmaker&#x27;s Dilemma: The Centre Party and Sweden&#x27;s Fragile Government</h3><p>Sweden&#x27;s political deadlock moved toward a resolution of sorts when Speaker Andreas Norlén put Moderate leader Ulf Kristersson forward as prime minister for a proposed four-party centre-right cabinet, with a Riksdag confidence vote scheduled for 30 November. The arrangement brings together the Moderates, the Centre Party, the Christian Democrats and the Liberals — but it rests on parliamentary arithmetic that leaves the bloc short of a clear majority and dependent on the external support of the Sweden Democrats.</p><p>The Centre Party&#x27;s decision to participate has become the defining political question of the transition. Supporters within the party argue that remaining inside the governing arrangement offers a moderating influence, constraining harder-line positions on immigration, climate policy and social welfare. The practical case, they said, is straightforward: parliamentary government requires compromise, and further refusal risks prolonged paralysis or a second election.</p><p>Critics, led by the Social Democrats and other centre-left parties, contest that framing. They argue that the Centre Party is enabling a government whose survival depends on a party with sharply different views on nationalism, migration and climate, without voters receiving a transparent coalition agreement or direct Sweden Democrat ministerial responsibility. The Centre Party&#x27;s own internal divisions amplify the risk: the party faces potential losses among members and voters who have historically rejected Sweden Democrat influence. The most accurate description of the arrangement is therefore a centre-right government with likely Sweden Democrat leverage, rather than a formal coalition — but analysts said the real test will come on budget votes, immigration legislation and confidence motions.</p><h3>Riksbank Raises Rates as Households Feel the Gap Between Statistics and Reality</h3><p>On 11 November, the Riksbank raised its policy rate by 0.25 percentage points to 2 percent, even as headline CPIF inflation came in at 1.1 percent in October — below the central bank&#x27;s own 2 percent target. The bank justified the move on forward-looking grounds, citing stronger underlying economic activity and the risk that geopolitical cost pressures linked to the conflict in the Middle East could push inflation above target in 2027.</p><p>The Riksbank argued that headline inflation understates persistent domestic price pressures. Excluding energy, the CPIF measure stood at 1.6 percent, while a broader underlying measure stripping out energy and other volatile components ran at approximately 3 percent in September data cited by the bank. Because monetary policy operates with a delay, the bank stated it must anticipate future inflation rather than simply react to last month&#x27;s figure — a standard central banking justification that nonetheless carries real costs for borrowers today.</p><p>Those costs land unevenly. Swedish households are unusually exposed to changes in borrowing costs because mortgages and consumer credit transmit rate decisions quickly into monthly budgets. Critics of the decision argued that raising rates while headline inflation sits below target risks suppressing consumption, housing activity and business investment at precisely the moment when industrial momentum remains weak. The public experience sharpens the tension: even when the inflation rate eases, food bills, rent, energy charges and mortgage payments can remain substantially higher than before the cost-of-living shock began. A household can face a lower inflation number and still feel materially poorer — a gap between macroeconomic statistics and lived experience that is feeding frustration rather than confidence.</p><h3>Outlook: Two Institutions, One Question of Trust</h3><p>The Riksdag vote on 30 November will determine whether Sweden acquires a functioning government or returns to negotiation. Even if Kristersson secures confirmation, the administration will enter office constrained from the start. A minority government reliant on Sweden Democrat tolerance could find its policy agenda shaped less by its stated programme than by the demands of confidence and supply arrangements. For citizens, that uncertainty translates directly into delayed decisions on taxation, public services, energy transition and defence procurement — particularly sensitive as Sweden adjusts to its new NATO membership and a more demanding European security environment.</p><p>For the European Union, Sweden&#x27;s trajectory carries weight beyond its size. As a major northern economy, net contributor and influential voice on competitiveness, climate and migration, a government pulled toward nationalist positions could gradually shift Sweden&#x27;s tone in Brussels even without formal coalition membership changing. EU partners will watch the composition of key ministries and the government&#x27;s first budget more closely than any formal declaration of intent.</p><p>On the economic side, the Riksbank&#x27;s decision positions Sweden as a test case for the broader post-energy-shock policy dilemma facing European central banks: how to prevent a second inflation wave without inflicting unnecessary damage on investment and household demand. If underlying inflation remains elevated while headline figures stay near or below target, the bank may face continued pressure to justify rates that households experience as a burden rather than a safeguard. Taken together, the government-formation process and the monetary policy debate pose a single question for Swedish institutions: whether they can demonstrate that their decisions produce outcomes citizens can recognise as real progress, rather than elite management of a crisis that ordinary people are still living through.</p>",
+      "keywords": "Sweden, Riksdag, Ulf Kristersson, Centre Party, Sweden Democrats, government formation, Riksbank, interest rates, CPIF inflation, Swedish economy, NATO, EU politics, housing costs, monetary policy, centre-right coalition",
+      "sources": "Riksdag Speaker Andreas Norlén proposal for Ulf Kristersson as prime minister, referenced in dossier source [2]; Swedish parliamentary bloc arithmetic, dossier source [5]; Riksbank policy rate decision of 11 November, dossier source [3]; Riksbank CPIF inflation data for October, dossier source [4]; Riksbank underlying inflation data, dossier source [6]",
+      "pubDate": "2026-11-30",
+      "chartData": {
+        "values": [
+          1.1,
+          1.6,
+          3.0,
+          2.0
+        ],
+        "labels": [
+          "CPIF Headline (Oct)",
+          "CPIF ex-Energy (Oct)",
+          "CPIF Underlying Core (Sep)",
+          "Riksbank Target"
+        ]
+      }
+    },
     {
       "id": "article-fd1f879",
       "title": "Estonia Closes Russian Border and Battles a Cost-of-Living Crisis in a Test of Resilience",
@@ -17182,6 +17208,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261130-sweden",
+      "title": "Sweden at a Crossroads: Government Crisis and Rate Tensions Test Public Trust · 30 Nov",
+      "categories": [
+        "cat-5gtq4f2"
+      ],
+      "duration": "8:30",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_11_30/Sweden_Episode_2026_11_30.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 349,
+      "keywords": "Sweden, Riksdag, Ulf Kristersson, Centre Party, Sweden Democrats, government formation, Riksbank, interest rates, CPIF inflation, Swedish economy, NATO, EU politics, housing costs, monetary policy, centre-right coalition",
+      "notes": "Sweden faces a dual test of institutional credibility as Moderate leader Ulf Kristersson seeks parliamentary approval for a fragile centre-right government while the Riksbank raises interest rates despite headline inflation falling below its own target. The government-formation process depends on parliamentary tolerance from the Sweden Democrats, raising questions about policy direction on immigration, climate and defence. Meanwhile, households squeezed by elevated living costs are absorbing fresh borrowing pressure, complicating the narrative that Sweden's post-shock recovery is on track.",
+      "pubDate": "2026-11-30",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_11_30/Sweden_Episode_2026_11_30.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_11_30/Sweden_Short_2026_11_30.mp4"
+    },
     {
       "id": "episode-20261128-estonia",
       "title": "Estonia Closes Russian Border and Battles a Cost-of-Living Crisis in a Test… · 28 Nov",
