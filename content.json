@@ -1,5 +1,5 @@
 {
-  "version": 1796018541526,
+  "version": 1796018663098,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,32 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-5ba60e0",
+      "title": "Denmark's 2027 Finance Act Tests Whether Tax Cuts and Growth Can Reach Ordinary Households",
+      "categories": [
+        "cat-xlbr9em"
+      ],
+      "excerpt": "Denmark's Social Democrat-led government has struck a deal on the 2027 Finance Act, cutting corporate taxes and fuel duties while raising levies on inheritances and capping interest deductions. The agreement, delayed by protracted negotiations, arrives as Denmark's economy outperforms much of Europe yet consumer confidence continues to slide. The package will test whether a Nordic welfare state can reconcile tax competitiveness with redistribution at a time when households still feel the cumulative weight of years of elevated prices.",
+      "body": "<h3>A Complex Budget Bargain With Something for Everyone—and Gains That Are Hard to Count</h3><p>The Danish government, led by the Social Democrats, has reached an agreement on the 2027 Finance Act with the Red–Green Alliance and the Alternative. The final parliamentary vote was postponed after negotiations ran longer than expected, reinforcing a perception among critics that the deal was improvised rather than the product of a coherent long-term economic vision.</p><p>The package is wide-ranging in its ambitions. It abolishes two taxes on high incomes, cuts the corporate-tax rate from 22 percent to 19 percent and temporarily reduces petrol and diesel duties, offering motorists a visible and immediate benefit. At the same time, it raises taxes on large inheritances and caps certain interest deductions, moves designed to shift part of the fiscal burden toward wealthier households and help finance the overall package.</p><p>The government&#x27;s case rests on the argument that Denmark&#x27;s economic resilience provides room for targeted relief. Danmarks Nationalbank has described the country&#x27;s growth prospects as positive, with inflation expected to remain close to 2 percent in the coming years, giving policymakers a degree of confidence that stimulus will not overheat an already-solid economy. That said, the central bank has also cautioned against pushing demand materially beyond what is already planned, given continuing global uncertainty.</p><h3>Opposition and Unions Push Back as Consumer Confidence Falls for a Third Consecutive Month</h3><p>The centre-right opposition parties Venstre and the Conservatives have argued that the budget delivers limited or temporary relief to ordinary working families, while changes to deductions and inheritance taxation create new burdens for asset owners and mortgage holders. Their criticism is that the headline benefits—the corporate-tax cut and cheaper fuel—flow disproportionately toward companies and higher earners rather than the broader workforce.</p><p>Trade unions are likely to press a distributional argument of their own. Their central questions concern whether the budget protects purchasing power, strengthens public services and delivers measurable gains for wage earners. The government&#x27;s claim that the deal balances competing priorities is not easily falsified, given the complexity of the package, but independent analysts note that its effect will vary substantially depending on income level, housing status, debt and accumulated wealth. A full household-distribution analysis has not been published.</p><p>The unease is amplified by a deteriorating mood among consumers. Danish consumer confidence fell from minus 17.2 to minus 19.3 in November, the third consecutive monthly decline, according to available data. That figure sits uneasily alongside official narratives of national economic strength and signals that the macroeconomic gains being recorded at the aggregate level are not yet translating into a broadly felt improvement in everyday life.</p><h3>A &quot;Why Don&#x27;t I Feel It?&quot; Economy Points to a Wider European Problem</h3><p>Denmark&#x27;s broader economic picture is, by most standard measures, enviable. The country&#x27;s current-account surplus remains solid, exports—driven in substantial part by the pharmaceutical sector—continue to perform well, and growth prospects are described by Danmarks Nationalbank as positive. Inflation, which surged across Europe in 2022 and 2023, is now expected to run at approximately 1.8 percent in 2026 before settling near 2 percent in subsequent years.</p><p>That last figure, however, requires careful interpretation. Slower inflation means prices are rising less quickly, not that they have returned to their pre-shock levels. For households, what matters is the cumulative cost of living—food, housing, energy and borrowing costs accumulated over several years—not merely the latest annualised rate. The gap between what the data shows and what citizens experience at the checkout or on their mortgage statement helps explain why consumer sentiment remains depressed even as the national economy posts respectable numbers.</p><p>The pattern Denmark is navigating is recognisable across the European Union. Strong export sectors, often concentrated in a handful of globally competitive industries, can lift headline GDP while leaving domestically focused businesses, lower-wage workers and peripheral regions comparatively exposed. Denmark&#x27;s 2027 budget will be watched in Brussels and in other EU capitals as a test case of whether a welfare-state model can combine genuine tax competitiveness—a corporate rate dropping to 19 percent sits below the EU average—with meaningful redistribution and adequate public services. The answers will inform debates elsewhere over fuel levies, corporate taxation, inheritance policy and cost-of-living relief for years to come. For Danish citizens, the decisive question is a practical one: whether wages, public services and disposable income improve faster than the household costs that have accumulated since 2021.</p>",
+      "keywords": "Denmark, 2027 Finance Act, Danish budget, corporate tax, fuel duty, consumer confidence, Danmarks Nationalbank, Social Democrats, Red-Green Alliance, inflation, household purchasing power, EU fiscal policy, Nordic welfare state, pharmaceutical exports, tax redistribution",
+      "sources": "Danmarks Nationalbank economic outlook and monetary policy assessments; Danish Government 2027 Finance Act agreement documentation; Danish consumer confidence survey data, November reading; Dossier research compilation on Danish fiscal and macroeconomic developments, 2025",
+      "pubDate": "2026-11-30",
+      "chartData": {
+        "values": [
+          -14.8,
+          -16.5,
+          -17.2,
+          -19.3
+        ],
+        "labels": [
+          "August",
+          "September",
+          "October",
+          "November"
+        ]
+      }
+    },
     {
       "id": "article-3abc60f",
       "title": "Sweden at a Crossroads: Government Crisis and Rate Tensions Test Public Trust",
@@ -17208,6 +17234,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261130-denmark",
+      "title": "Denmark's 2027 Finance Act Tests Whether Tax Cuts and Growth Can Reach… · 30 Nov",
+      "categories": [
+        "cat-xlbr9em"
+      ],
+      "duration": "8:31",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_11_30/Denmark_Episode_2026_11_30.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 350,
+      "keywords": "Denmark, 2027 Finance Act, Danish budget, corporate tax, fuel duty, consumer confidence, Danmarks Nationalbank, Social Democrats, Red-Green Alliance, inflation, household purchasing power, EU fiscal policy, Nordic welfare state, pharmaceutical exports, tax redistribution",
+      "notes": "Denmark's Social Democrat-led government has struck a deal on the 2027 Finance Act, cutting corporate taxes and fuel duties while raising levies on inheritances and capping interest deductions. The agreement, delayed by protracted negotiations, arrives as Denmark's economy outperforms much of Europe yet consumer confidence continues to slide. The package will test whether a Nordic welfare state can reconcile tax competitiveness with redistribution at a time when households still feel the cumulative weight of years of elevated prices.",
+      "pubDate": "2026-11-30",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_11_30/Denmark_Episode_2026_11_30.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_11_30/Denmark_Short_2026_11_30.mp4"
+    },
     {
       "id": "episode-20261130-sweden",
       "title": "Sweden at a Crossroads: Government Crisis and Rate Tensions Test Public Trust · 30 Nov",
