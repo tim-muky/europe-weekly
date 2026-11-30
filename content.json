@@ -1,5 +1,5 @@
 {
-  "version": 1796018663098,
+  "version": 1796018795720,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,32 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-bc23a57",
+      "title": "Finland's Fragile Recovery: Growth Returns but Jobs Remain Elusive as Fiscal Battle Intensifies",
+      "categories": [
+        "cat-qoz3hlo"
+      ],
+      "excerpt": "Finland's economy expanded modestly in the third quarter, offering a tentative sign that its prolonged downturn may be easing. Yet with unemployment above 10 percent and annual employment still falling, the recovery remains deeply uneven. A parallel political fight over pension cuts, welfare spending and Finland's position on the EU budget is sharpening divisions over who should bear the cost of repairing the country's strained public finances.",
+      "body": "<h3>A Recovery That Most Finns Cannot Yet Feel</h3><p>Finland&#x27;s gross domestic product grew by 0.3 percent quarter-on-quarter in the third quarter, and employment rose during the same period — data points the government of Prime Minister Petteri Orpo has cited as evidence that its programme of fiscal discipline and structural reform is beginning to take hold. For an economy that endured a prolonged contraction, the return to positive growth carries genuine symbolic weight.</p><p>The broader labour-market picture, however, tells a more sobering story. Statistics Finland recorded 284,000 unemployed people in October, an increase of 8,000 compared with a year earlier, while the total number of employed people fell by 51,000 on an annual basis. The official unemployment rate stood at 10.0 percent, with a seasonally adjusted figure reported at 10.6 percent. The government&#x27;s own projections forecast the rate remaining above 10 percent in 2026 before gradually declining to 9.4 percent by 2028. The more accurate characterisation of Finland&#x27;s current situation is therefore a fragile, low-employment recovery rather than a broad-based resurgence.</p><p>The human dimension is sharpest among younger Finns. Approximately one in four people aged 15 to 24 was unemployed, according to reporting by Yle, a cohort entering a labour market that offers few footholds. Even the government&#x27;s inflation forecast of 2.0 percent for 2026 provides limited comfort: a slower pace of price increases does not mean prices are falling, and the cumulative cost-of-living pressures of recent years remain embedded in household budgets. The prevailing public mood, analysts say, is one of resigned anxiety punctuated by guarded optimism — a GDP figure provides a reason for hope, but an unemployment rate above 10 percent is a more tangible daily reality for most families.</p><h3>Pensions, Public Debt and a Government Under Pressure</h3><p>Underpinning the political tension is a fiscal position that leaves the government with limited room for manoeuvre. Central-government projections published in November placed the public deficit at 4.2 percent of GDP in 2026, with public debt at 90.1 percent of GDP and rising, projected to exceed 93 percent by 2028. Those figures substantiate the government&#x27;s argument that structural spending pressures cannot be deferred indefinitely and that credible adjustment is necessary to stabilise the debt trajectory.</p><p>The political flashpoint is the question of how that adjustment is distributed. Proposed reductions to pension entitlements and unemployment support have drawn strong opposition from trade unions and opposition parties, who argue that the burden is being concentrated on those least able to absorb it — pensioners, unemployed workers and young people entering a weak labour market. Finland has a documented history of large-scale trade-union mobilisation against pension-age reforms, and while the precise scale of current opposition has not been independently verified through cross-checked polling, political pressure on the government&#x27;s coalition is widely reported to be significant. Critics contend that fiscal consolidation should instead be anchored in progressive taxation, active employment creation and a negotiated social agreement rather than unilateral cuts to social protection.</p><p>The data support the case for fiscal adjustment; they do not establish that pension reductions alone are sufficient or that the social costs have been adequately weighed. The macroeconomic effect of reducing household incomes during a period of high unemployment and weak consumer demand is a legitimate concern: lower disposable income for pensioners and benefit recipients can depress domestic consumption precisely when the economy can least absorb it, potentially prolonging the conditions that make fiscal repair necessary in the first place.</p><h3>Finland&#x27;s EU Budget Gambit and the Wider European Stakes</h3><p>Prime Minister Orpo&#x27;s public call for a €250 billion reduction from the European Commission&#x27;s proposed EU budget adds a European dimension to what might otherwise appear a domestic fiscal debate. The position reflects a consistent thread in Finnish policy thinking — that national contributions to the EU budget should be tightly controlled, and that EU funds should be concentrated on fewer, more clearly defined priorities. For a government already engaged in a difficult domestic consolidation, advocating restraint at the European level carries obvious political logic.</p><p>The case against is also substantive. Critics argue that a significantly smaller EU budget would weaken investment in cohesion funding, regional development, research infrastructure and energy security — areas where smaller and mid-sized member states, including Finland, derive meaningful economic and strategic benefit. The EU-budget dispute also raises a broader question about what kind of European partner Finland intends to be: a fiscally cautious net-contributor focused on limiting its exposure, or a country willing to finance larger common responses to shared challenges including defence, energy transition and economic resilience.</p><p>Finland&#x27;s position sits within a wider European policy dilemma. EU fiscal rules encourage member states to consolidate deficits, yet premature or poorly designed cuts can suppress domestic demand and slow the recovery they are intended to support. With Finnish unemployment set to remain elevated for years and public debt continuing to rise on current projections, the government faces a narrow path: consolidation credible enough to stabilise markets and satisfy Brussels, but calibrated carefully enough not to deepen the household hardship that is already the defining political issue of the parliamentary term. The coming months — including any further pension legislation and the progression of EU budget negotiations — will test whether that balance can be maintained.</p>",
+      "keywords": "Finland economy, Finnish unemployment, fiscal consolidation, pension reform, EU budget, GDP growth, Petteri Orpo, public debt, labour market, European fiscal policy, trade unions, youth unemployment",
+      "sources": "Statistics Finland, Labour Force Survey, October 2024; Finnish Government Ministry of Finance, Economic Survey, November 2024; Yle News, unemployment and youth joblessness reporting, October–November 2024; Eurofound, Finland pension reform industrial relations records; European Commission, Multiannual Financial Framework proposal; Prime Minister Orpo public statements on EU budget reduction",
+      "pubDate": "2026-11-30",
+      "chartData": {
+        "values": [
+          10.3,
+          9.9,
+          9.6,
+          9.4
+        ],
+        "labels": [
+          "2026",
+          "2026 (adj.)",
+          "2027",
+          "2028"
+        ]
+      }
+    },
     {
       "id": "article-5ba60e0",
       "title": "Denmark's 2027 Finance Act Tests Whether Tax Cuts and Growth Can Reach Ordinary Households",
@@ -17234,6 +17260,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261130-finland",
+      "title": "Finland's Fragile Recovery: Growth Returns but Jobs Remain Elusive · 30 Nov",
+      "categories": [
+        "cat-qoz3hlo"
+      ],
+      "duration": "8:39",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_11_30/Finland_Episode_2026_11_30.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 351,
+      "keywords": "Finland economy, Finnish unemployment, fiscal consolidation, pension reform, EU budget, GDP growth, Petteri Orpo, public debt, labour market, European fiscal policy, trade unions, youth unemployment",
+      "notes": "Finland's economy expanded modestly in the third quarter, offering a tentative sign that its prolonged downturn may be easing. Yet with unemployment above 10 percent and annual employment still falling, the recovery remains deeply uneven. A parallel political fight over pension cuts, welfare spending and Finland's position on the EU budget is sharpening divisions over who should bear the cost of repairing the country's strained public finances.",
+      "pubDate": "2026-11-30",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_11_30/Finland_Episode_2026_11_30.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_11_30/Finland_Short_2026_11_30.mp4"
+    },
     {
       "id": "episode-20261130-denmark",
       "title": "Denmark's 2027 Finance Act Tests Whether Tax Cuts and Growth Can Reach… · 30 Nov",
