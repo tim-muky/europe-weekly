@@ -1,5 +1,5 @@
 {
-  "version": 1796104944807,
+  "version": 1796105059814,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,32 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-82f7411",
+      "title": "Spain's Rightward Shift Exposes the Gap Between Growth and Living Standards",
+      "categories": [
+        "cat-afrit6a"
+      ],
+      "excerpt": "Spain's conservative People's Party and the far-right Vox have secured a combined parliamentary majority, ending eight years of Socialist-led government. Their victory reflects widespread frustration over housing costs, purchasing power and accumulated dissatisfaction with Prime Minister Pedro Sánchez's governing alliances. The result carries consequences not only for Spanish domestic policy but for the European Union's broader debates on migration, climate and labour regulation.",
+      "body": "<h3>A Historic Majority and What It Means</h3><p>The People&#x27;s Party emerged as the strongest force in Spain&#x27;s general election, with Vox rising to 52 seats from 33 previously. Together, the two parties secured a reported 186 seats in the 350-seat Congress of Deputies, surpassing the 176 needed for an outright majority. The result marks the first time since the restoration of democracy following the Franco era that a far-right party stands poised to enter national government.</p><p>PP and Vox supporters argue that voters delivered a clear mandate for change after eight years of Socialist governance. They point to the cost of living, housing pressures, corruption controversies and what they describe as an over-reliance on fragile regional alliances as the driving forces behind Sánchez&#x27;s defeat. The right presents its platform as one of stronger national authority, tighter migration controls and lower taxes.</p><p>High voter turnout across the country suggests the result reflects active mobilisation rather than passive discontent. Vox&#x27;s gains indicate that for a significant share of the electorate, frustration is now being channelled into sharper ideological choices rather than abstention or protest votes for smaller centrist formations.</p><h3>Housing and Purchasing Power: Growth That Did Not Reach Ordinary Households</h3><p>Beneath the electoral shift lies a structural economic complaint that neither left nor right has fully resolved. Spain combined relatively robust economic activity and falling unemployment in recent years with rapidly rising housing costs and persistent pressure on household budgets. For many voters, GDP figures and employment statistics offered little comfort when rents and house prices consumed an ever-larger share of their incomes.</p><p>The Bank of Spain has warned explicitly that housing supply is not keeping pace with demand and that worsening affordability risks damaging wellbeing, labour mobility and medium-term economic growth. Its analysis attributes rising real house prices to a widening gap between new housing construction and household formation, a structural problem that targeted interventions have so far failed to close. The International Monetary Fund has echoed these concerns, warning that rapid house-price growth is eroding both affordability and worker mobility across the country.</p><p>Trade unions and the left opposition argued throughout the campaign that headline growth is insufficient when food, energy and housing absorb a growing portion of household income. While inflationary pressures have eased gradually, according to Bank of Spain projections, easing inflation does not mean prices have returned to earlier levels or that homes have become affordable. The evidence points to a Spain of macro stability alongside significant household stress — a combination that proved politically toxic for the incumbent government.</p><h3>The Coalition&#x27;s Test and Europe&#x27;s Wider Reckoning</h3><p>The PP–Vox bloc now faces a defining challenge: whether it can address the material causes of discontent through housing supply expansion, wage growth and affordability measures, or whether cultural conflict and migration rhetoric will substitute for structural reform. Claims that immigration is the primary driver of Spain&#x27;s housing and economic problems are not supported by the available evidence. The Bank of Spain and the IMF identify strong demand, population growth, constrained construction and rigid housing supply as interacting factors, with no single cause dominant.</p><p>The practical consequences for Spanish citizens will depend heavily on the final coalition agreement, ministerial appointments and policy priorities, none of which have been settled. Changes to migration rules, regional relations, employment protections and social spending all remain live questions. Trade unions have signalled they will resist any rollback of labour reforms secured in recent years, and the parliamentary left will seek to frame Vox&#x27;s influence as a threat to democratic norms and social cohesion.</p><p>For the European Union, Spain&#x27;s result extends a pattern in which mainstream conservative parties increasingly depend on radical-right formations to build governing majorities. That dynamic carries implications for EU-level debates on asylum policy, climate regulation, labour standards and the pace of European integration. Spain&#x27;s housing crisis also resonates beyond its borders: the Bank of Spain&#x27;s warnings mirror a wider European problem in which population growth, constrained construction and high demand are pushing housing beyond the reach of ordinary earners. If economic growth consistently fails to improve living standards for renters, younger households and lower-income families, Spain&#x27;s election may offer an early signal of further electoral turbulence across the continent.</p>",
+      "keywords": "Spain election, People's Party, Vox, Pedro Sánchez, PP-Vox coalition, far-right, housing affordability, purchasing power, Bank of Spain, IMF, European politics, migration policy, labour reform, Spanish economy, political realignment",
+      "sources": "Bank of Spain housing supply and affordability analysis; Bank of Spain inflation and economic projections; International Monetary Fund Spain housing and labour mobility assessment; Spain general election official results reporting; European Parliament and EU policy context reporting",
+      "pubDate": "2026-12-01",
+      "chartData": {
+        "values": [
+          52.0,
+          33.0,
+          186.0,
+          176.0
+        ],
+        "labels": [
+          "Vox seats (current)",
+          "Vox seats (previous)",
+          "PP-Vox combined seats",
+          "Majority threshold"
+        ]
+      }
+    },
     {
       "id": "article-ee83cbd",
       "title": "Portugal's Minority Government Faces Budget Rebellion and Housing Fury",
@@ -17306,6 +17332,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261201-spain",
+      "title": "Spain's Rightward Shift Exposes the Gap Between Growth and Living Standards · 01 Dec",
+      "categories": [
+        "cat-afrit6a"
+      ],
+      "duration": "8:27",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_01/Spain_Episode_2026_12_01.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 354,
+      "keywords": "Spain election, People's Party, Vox, Pedro Sánchez, PP-Vox coalition, far-right, housing affordability, purchasing power, Bank of Spain, IMF, European politics, migration policy, labour reform, Spanish economy, political realignment",
+      "notes": "Spain's conservative People's Party and the far-right Vox have secured a combined parliamentary majority, ending eight years of Socialist-led government. Their victory reflects widespread frustration over housing costs, purchasing power and accumulated dissatisfaction with Prime Minister Pedro Sánchez's governing alliances. The result carries consequences not only for Spanish domestic policy but for the European Union's broader debates on migration, climate and labour regulation.",
+      "pubDate": "2026-12-01",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_01/Spain_Episode_2026_12_01.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_01/Spain_Short_2026_12_01.mp4"
+    },
     {
       "id": "episode-20261201-portugal",
       "title": "Portugal's Minority Government Faces Budget Rebellion and Housing Fury · 01 Dec",
