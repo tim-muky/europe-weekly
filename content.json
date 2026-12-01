@@ -1,5 +1,5 @@
 {
-  "version": 1796018934640,
+  "version": 1796104944807,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-ee83cbd",
+      "title": "Portugal's Minority Government Faces Budget Rebellion and Housing Fury",
+      "categories": [
+        "cat-bt20cny"
+      ],
+      "excerpt": "Portugal's minority government has approved its 2027 budget, but opposition-backed amendments have turned a projected surplus into a deficit and triggered a constitutional standoff over food tax relief. At the same time, housing protests outside Parliament signal that the dispute over fiscal policy is rooted in a deeper affordability crisis that is reshaping Portuguese politics. The two pressures together raise fundamental questions about whether a minority government can deliver coherent economic policy in an era of acute household stress.",
+      "body": "<h3>A &quot;Frankenstein Budget&quot; and a VAT Standoff</h3><p>Portugal&#x27;s minority government, led by Prime Minister Luís Montenegro, secured parliamentary approval of its 2027 budget last week, but the victory came at a significant cost. Opposition-backed amendments, most notably a provision for temporary zero VAT on a basket of essential foods, shifted the fiscal outlook from a projected surplus of 0.1 percent of GDP to a deficit of 0.2 percent. The episode, already described in Portuguese political circles as a &quot;Frankenstein budget,&quot; has exposed the fragility of governing without a parliamentary majority and reignited a long-running debate about whether legislators can reshape a government&#x27;s finances without bearing responsibility for the consequences.</p><p>The immediate flashpoint is a constitutional and political dispute: does the government have an obligation to implement measures that Parliament has approved? The opposition says yes. Montenegro&#x27;s administration says the zero-VAT amendment does not directly impose a tax exemption but merely instructs the government to compile a list of eligible products. On that reading, the government argues it is entitled to decline to draw up the list, effectively neutralising the measure before it reaches consumers. The provision had been intended to apply from January through March 2027.</p><p>The Socialist Party has pushed back firmly, arguing that an executive cannot claim legitimacy from a budget it has partially refused to execute. Support from Chega, the right-wing opposition party, adds cross-spectrum pressure on the government. Critics argue that the standoff sets a troubling precedent: a minority government selecting which parliamentary votes to honour and which to set aside on the grounds of fiscal prudence or legal ambiguity.</p><h3>Housing Protests Bring a Deeper Crisis to Parliament&#x27;s Doorstep</h3><p>The budget confrontation did not unfold in isolation. While legislators debated spending and tax measures inside Parliament, housing campaigners staged encampments and demonstrations outside, demanding affordable homes, stronger tenant protections and curbs on investment funds acquiring residential property. The protests underscored a broader social reality: the budget fight over food prices is the visible surface of a structural affordability crisis that has been building for years.</p><p>Opposition parties and housing advocates argue that market-led solutions have consistently failed to protect those most exposed to price pressures. Their central claim is that households facing unaffordable rents today cannot wait several years for new supply to arrive. Workers, they argue, are being priced out of the cities where they are employed, deepening inequality between property owners and renters and undermining labour mobility across key public and private sectors. Trade unions have connected the housing shortage directly to wage stagnation, arguing that when rent consumes an excessive share of income, the economic value of any pay increase is effectively negated.</p><p>The government&#x27;s position is that durable solutions require increased supply, reformed planning processes and the effective deployment of EU Recovery and Resilience Plan funding, and that abrupt restrictions on landlords or investors risk reducing the rental stock further. That argument may be defensible in economic theory, but the scale and persistence of street protests suggest it has largely failed to satisfy a public that has grown sceptical of gradualist promises. Housing has moved from a marginal campaign issue to what analysts describe as a primary source of political delegitimisation for whoever holds office.</p><h3>Outlook: Constitutional Test, Investor Confidence and the Social Contract</h3><p>The immediate question is whether Portugal&#x27;s Constitutional Court will be asked to adjudicate the government&#x27;s refusal to implement the zero-VAT measure. If the dispute escalates to the courts, it could delay any consumer relief until well into 2027 and deepen the perception that Portugal&#x27;s minority government is governing by obstruction rather than by negotiation. Planned industrial action affecting schools, hospitals and public offices, reported in connection with broader social frustrations, suggests the budget confrontation could widen into a more sustained period of social unrest.</p><p>For financial markets and European institutions, the episode illustrates a recurring tension in fragmented parliaments across the EU: how to maintain fiscal credibility when opposition blocs can alter budget arithmetic without assuming executive accountability. Portugal has worked hard to restore its reputation with investors since the sovereign debt crisis of the early 2010s, and Montenegro&#x27;s government is acutely sensitive to any signal that fiscal discipline is weakening. The shift to a 0.2 percent deficit, while small in absolute terms, matters symbolically in a political environment where budgetary prudence is a marker of governing competence.</p><p>Longer term, housing is the issue most likely to define Portugal&#x27;s political cycle beyond this budget. If rents remain at levels that force young workers and families out of Lisbon, Porto and other urban centres, the political cost will compound regardless of which party holds office. For the broader European Union, Portugal&#x27;s predicament is a local variant of a continent-wide conflict between tourism revenues, foreign capital inflows and the right of existing residents to remain in their own communities at a bearable cost. The next test will come when Parliament reconvenes and both sides must decide whether to negotiate a workable compromise or escalate a confrontation that neither can easily afford.</p>",
+      "keywords": "Portugal, 2027 budget, Luís Montenegro, minority government, VAT, food prices, housing crisis, opposition, Socialist Party, Chega, fiscal policy, tenant rights, EU, cost of living, parliamentary democracy",
+      "sources": "Portuguese government budget documentation and Prime Minister Montenegro statements on fiscal balance and VAT implementation, as cited in dossier source [1]; Opposition Socialist Party and Chega parliamentary statements on zero-VAT amendment and executive accountability, dossier sources [1][2][3]; Trade union statements and planned industrial action reports, dossier source [3]; Housing protest and encampment reporting outside the Portuguese Parliament, dossier source [4]",
+      "pubDate": "2026-12-01",
+      "chartData": {
+        "values": [
+          0.1,
+          0.2
+        ],
+        "labels": [
+          "Projected Surplus (before amendments)",
+          "Resulting Deficit (after amendments)"
+        ]
+      }
+    },
     {
       "id": "article-621bcb8",
       "title": "Ireland's Surplus Illusion: Fiscal Pressures and EU Tax Tensions Test Dublin's Economic Model",
@@ -17284,6 +17306,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261201-portugal",
+      "title": "Portugal's Minority Government Faces Budget Rebellion and Housing Fury · 01 Dec",
+      "categories": [
+        "cat-bt20cny"
+      ],
+      "duration": "8:47",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_01/Portugal_Episode_2026_12_01.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 353,
+      "keywords": "Portugal, 2027 budget, Luís Montenegro, minority government, VAT, food prices, housing crisis, opposition, Socialist Party, Chega, fiscal policy, tenant rights, EU, cost of living, parliamentary democracy",
+      "notes": "Portugal's minority government has approved its 2027 budget, but opposition-backed amendments have turned a projected surplus into a deficit and triggered a constitutional standoff over food tax relief. At the same time, housing protests outside Parliament signal that the dispute over fiscal policy is rooted in a deeper affordability crisis that is reshaping Portuguese politics. The two pressures together raise fundamental questions about whether a minority government can deliver coherent economic policy in an era of acute household stress.",
+      "pubDate": "2026-12-01",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_01/Portugal_Episode_2026_12_01.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_01/Portugal_Short_2026_12_01.mp4"
+    },
     {
       "id": "episode-20261130-ireland",
       "title": "Ireland's Surplus Illusion: Fiscal Pressures and EU Tax Tensions Test… · 30 Nov",
