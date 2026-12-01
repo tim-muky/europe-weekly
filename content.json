@@ -1,5 +1,5 @@
 {
-  "version": 1796105187204,
+  "version": 1796105312941,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,32 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-41a162d",
+      "title": "Greece's Growth Story Meets a Cost-of-Living Reality Check",
+      "categories": [
+        "cat-ft8hclh"
+      ],
+      "excerpt": "Greece is posting some of its strongest macroeconomic figures in years, with GDP expanding faster than the euro-area average and public debt on a downward trajectory. Yet a surge in inflation and persistent questions over political accountability are complicating the government's narrative ahead of what analysts expect to be a fiercely contested electoral cycle. The gap between headline statistics and household experience is emerging as the defining fault line in Greek politics.",
+      "body": "<h3>An Economy Expanding, but Households Still Squeezed</h3><p>Greece&#x27;s economy grew 0.7% quarter-on-quarter in the third quarter of 2026, according to Eurostat, with annual growth running at 2.3% — a pace that outstripped the broader euro area. The government of Prime Minister Kyriakos Mitsotakis has pointed to these figures, alongside falling unemployment and rising wages, as evidence that the country has moved decisively from crisis management into a more durable growth model. Officials also cite a commitment to push the minimum wage above 1,000 euros by early 2028 and recent pension increases as proof that recovery is reaching working households.</p><p>The data on wages provide partial support for that argument. Labour cost figures from the second quarter of 2026 showed a 3.9% year-on-year increase, suggesting that nominal pay is rising. Public finances have also improved markedly: the Bank of Greece reported that public debt had fallen to 135.1% of GDP in the third quarter of 2026, a significant decline from the ratios that defined the crisis years.</p><p>Trade unions and opposition parties argue, however, that nominal improvement is not the same as improved living standards. The critical complication is inflation. Greece&#x27;s harmonised inflation rate accelerated to 5.7% year-on-year in October 2026, up from 5.1% in September, and running well above the euro-area average of 3.9% reported in the same official release. Consumer prices rose a further 0.7% in October alone. At that rate, wage growth of 3.9% does not automatically translate into stronger purchasing power — and even if inflation slows in coming months, prices already paid do not revert to earlier levels. It is this arithmetic, rather than any dispute about GDP, that drove trade unions to call nationwide strike action.</p><h3>A Ministerial Resignation Sharpens the Accountability Debate</h3><p>Alongside the cost-of-living dispute, the government faces a more politically sensitive challenge: allegations of misuse of public contracts that led to the resignation of a minister whose name has been linked to procurement controversies. The government has sought to frame the resignation as a demonstration of accountability — an official stepping back when scrutiny intensified, rather than clinging to office. That argument has some surface plausibility, but opposition parties and civic groups have rejected it as insufficient.</p><p>For the opposition, resignation is a political consequence, not evidence that institutional safeguards functioned correctly. It is pushing for formal parliamentary investigations, disclosure of relevant contracts and, ultimately, judicial findings on whether public funds were improperly directed. The specific corruption allegations remain unproven at this stage and should be treated as disputed pending any formal investigation or court ruling. Nevertheless, the political damage is real: in a country still associated internationally with the governance failures of its debt crisis, any perception of opacity in public contracting carries disproportionate weight.</p><p>The government&#x27;s strongest rebuttal lies in the bond market. The official Greek debt bulletin reported an average funding cost of 2.46% at the end of March 2026, reflecting borrowing conditions that would have seemed implausible a decade ago. Officials argue that investors — who scrutinise institutional quality closely — would not extend credit at such rates to a state they considered unreformed. Critics respond that market confidence and public trust are distinct measures, and that citizens evaluating hospitals, schools and infrastructure procurement are applying a different standard than sovereign bond traders.</p><h3>A Pre-Election Landscape Defined by Competing Narratives</h3><p>The convergence of these two debates — cost of living versus growth, and credibility versus accountability — is shaping what most analysts expect will be an unusually charged political period. Greece&#x27;s public mood, as reflected in strike participation and polling commentary, appears to combine active frustration with a layer of fatalistic resignation: citizens are aware that the state&#x27;s finances have improved, but many do not feel that improvement in their own budgets. That psychological gap is historically fertile ground for opposition parties.</p><p>For the government, the strategic challenge is to demonstrate that macroeconomic gains are being distributed broadly and that institutions are strong enough to handle scrutiny without political protection. It has the stronger argument on fiscal data: a debt ratio declining toward 135% of GDP and borrowing costs below 2.5% represent genuine achievements by any post-crisis measure. Its vulnerability lies in the inflation figure. At 5.7% year-on-year — nearly one and a half percentage points above the euro-area rate — Greece&#x27;s households are absorbing a price-level shock that official wage data do not yet show being fully offset.</p><p>For the EU, the stakes extend beyond one member state&#x27;s electoral calendar. Greece&#x27;s recovery has frequently been presented in Brussels and Frankfurt as evidence that post-crisis reforms can produce lasting institutional improvements, not merely temporary fiscal adjustment. If that narrative is complicated by sustained inflation divergence or unresolved questions about public-contract transparency, it raises broader questions about whether the instruments of European economic governance are producing the institutional depth they were designed to encourage. The next electoral test, whenever it arrives, will in effect be a verdict on whether the Greek state has changed in ways that citizens as well as markets can verify.</p>",
+      "keywords": "Greece, cost of living, inflation, GDP growth, public debt, minimum wage, trade unions, strike, political accountability, ministerial resignation, euro area, European economy, Greek politics, fiscal policy, sovereign debt",
+      "sources": "Eurostat, GDP flash estimate Q3 2026; Eurostat, Harmonised Index of Consumer Prices, October 2026; Bank of Greece, Public Debt Bulletin Q3 2026; Greek Ministry of Finance, Debt Management Agency funding cost data, March 2026; Eurostat, Labour Cost Index Q2 2026",
+      "pubDate": "2026-12-01",
+      "chartData": {
+        "values": [
+          2.3,
+          5.7,
+          3.9,
+          135.1
+        ],
+        "labels": [
+          "GDP Growth YoY (%)",
+          "Harmonised Inflation Oct 2026 (%)",
+          "Wage Cost Growth YoY (%)",
+          "Public Debt (% of GDP)"
+        ]
+      }
+    },
     {
       "id": "article-7306d3f",
       "title": "Italy's Fiscal Milestone Masks Deeper Debt and Growth Concerns",
@@ -17358,6 +17384,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261201-greece",
+      "title": "Greece's Growth Story Meets a Cost-of-Living Reality Check · 01 Dec",
+      "categories": [
+        "cat-ft8hclh"
+      ],
+      "duration": "8:31",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_01/Greece_Episode_2026_12_01.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 356,
+      "keywords": "Greece, cost of living, inflation, GDP growth, public debt, minimum wage, trade unions, strike, political accountability, ministerial resignation, euro area, European economy, Greek politics, fiscal policy, sovereign debt",
+      "notes": "Greece is posting some of its strongest macroeconomic figures in years, with GDP expanding faster than the euro-area average and public debt on a downward trajectory. Yet a surge in inflation and persistent questions over political accountability are complicating the government's narrative ahead of what analysts expect to be a fiercely contested electoral cycle. The gap between headline statistics and household experience is emerging as the defining fault line in Greek politics.",
+      "pubDate": "2026-12-01",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_01/Greece_Episode_2026_12_01.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_01/Greece_Short_2026_12_01.mp4"
+    },
     {
       "id": "episode-20261201-italy",
       "title": "Italy's Fiscal Milestone Masks Deeper Debt and Growth Concerns · 01 Dec",
