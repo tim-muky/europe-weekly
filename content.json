@@ -1,5 +1,5 @@
 {
-  "version": 1796105312941,
+  "version": 1796277724317,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-333957f",
+      "title": "Bulgaria Caught Between EU Fiscal Pressure and a Deepening Cost-of-Living Crisis",
+      "categories": [
+        "cat-5zyoo2c"
+      ],
+      "excerpt": "Bulgaria faces a dual squeeze as it struggles to bring its budget deficit toward EU limits while households contend with annual inflation running at 6 percent and sharply rising energy costs. The country is already under an excessive-deficit procedure in Brussels, leaving the government with limited room to cushion citizens from rising prices. The coming months will test whether fiscal discipline and social stability can be managed simultaneously.",
+      "body": "<h3>Inflation Rises for Fifth Straight Month, Outpacing Euro-Area Average</h3><p>Bulgaria&#x27;s annual harmonised inflation reached 6 percent in November 2026, its fifth consecutive monthly increase, according to official data. That figure stands well above the euro-area estimate of 3.7 percent for the same period, highlighting the particular intensity of price pressures in one of the bloc&#x27;s lower-income member states.</p><p>The government and energy regulators have pointed to a modest easing in the monthly rate, which slowed from 0.7 percent in October to 0.2 percent in November, as evidence that the worst of the surge may be stabilising. However, economists and opposition parties argue that this framing is misleading. A slower pace of new price increases does not reverse the accumulated cost burden that households already carry, and annual inflation continued to worsen throughout the period.</p><p>Regulated natural-gas prices rose sharply alongside broader inflation, intensifying pressure on heating bills as winter set in. For low-income families, the cost of keeping homes warm has become a defining economic anxiety. Trade unions have called for targeted compensation and faster wage adjustments, warning that purchasing power is eroding even as the government insists the broader macroeconomic picture remains manageable.</p><h3>A Budget Still Out of Line With EU Rules, Despite Planned Cuts</h3><p>Bulgaria&#x27;s fiscal position adds a structural dimension to the household squeeze. The country is operating under an excessive-deficit procedure imposed by the European Commission, which requires a credible path back toward the EU&#x27;s reference value of 3 percent of gross domestic product. The government&#x27;s draft budget plan projects a deficit of approximately 4.3 percent of GDP in 2027, down from a projected 5 percent in 2026. The Commission&#x27;s own forecast is slightly more optimistic, placing the 2027 figure at around 4.0 percent.</p><p>Officials argue that consolidation is essential to preserve Bulgaria&#x27;s credibility with EU institutions and to protect the country&#x27;s ability to borrow at sustainable rates. The government&#x27;s approach relies on improved tax collection, a set of temporary revenue measures and targeted spending reforms, rather than broad tax increases or cuts to social security contributions. Ministers have framed this as a balanced path that avoids harming households already under pressure from inflation.</p><p>The opposition and labour unions offer a sharper assessment. Even under the most optimistic projections, the deficit will remain above the EU threshold through 2027, meaning the fiscal problem is not resolved but merely reduced. Critics question whether growth assumptions underlying the plan are realistic and whether one-off revenue measures can substitute for structural reform. For public-sector workers, the concern is more immediate: fiscal restraint could translate into weaker wage growth, tighter benefit conditions or deferred investment in healthcare and social services.</p><h3>An Uncomfortable Intersection: Fiscal Rules Meet Household Hardship</h3><p>The convergence of EU fiscal oversight and domestic inflation creates an uncomfortable political and economic bind for Sofia. The government cannot easily deploy large compensatory spending to offset rising energy costs without worsening the deficit figures it has committed to reducing. At the same time, prolonged inaction on household hardship risks fuelling public discontent at a moment when patience is already wearing thin.</p><p>The practical consequences extend beyond individual budgets. Higher energy costs feed into business operating expenses, municipal heating systems and public-transport fares, linking household hardship to broader economic competitiveness. Investor confidence, too, is sensitive to whether Bulgaria demonstrates a credible fiscal trajectory, since persistent deviation from EU norms can affect the terms attached to future oversight and access to EU structural funds.</p><p>Looking ahead, Brussels will closely monitor whether Bulgaria&#x27;s 2027 budget delivers the promised adjustment or whether optimistic projections give way to slippage. If the deficit remains above 4 percent, pressure for more demanding consolidation measures will intensify, narrowing the government&#x27;s room for social spending further. For citizens, the central question is whether wages and pensions can keep pace with prices long enough for the fiscal adjustment to run its course — a timeline that official forecasts measure in years, not months.</p>",
+      "keywords": "Bulgaria, inflation, cost of living, EU budget rules, excessive deficit procedure, energy prices, natural gas, fiscal consolidation, European Commission, household finances, pensions, wages, euro-area inflation",
+      "sources": "European Commission excessive-deficit procedure documentation for Bulgaria; European Commission fiscal forecast for Bulgaria 2026–2027; Eurostat harmonised index of consumer prices, November 2026; Euro-area inflation estimate, November 2026",
+      "pubDate": "2026-12-03",
+      "chartData": {
+        "values": [
+          6.0,
+          3.7
+        ],
+        "labels": [
+          "Bulgaria Annual Inflation (Nov 2026)",
+          "Euro-Area Annual Inflation (Nov 2026)"
+        ]
+      }
+    },
     {
       "id": "article-41a162d",
       "title": "Greece's Growth Story Meets a Cost-of-Living Reality Check",
@@ -17384,6 +17406,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261203-bulgaria",
+      "title": "Bulgaria Caught Between EU Fiscal Pressure and a Deepening Cost-of-Living… · 03 Dec",
+      "categories": [
+        "cat-5zyoo2c"
+      ],
+      "duration": "8:47",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_03/Bulgaria_Episode_2026_12_03.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 357,
+      "keywords": "Bulgaria, inflation, cost of living, EU budget rules, excessive deficit procedure, energy prices, natural gas, fiscal consolidation, European Commission, household finances, pensions, wages, euro-area inflation",
+      "notes": "Bulgaria faces a dual squeeze as it struggles to bring its budget deficit toward EU limits while households contend with annual inflation running at 6 percent and sharply rising energy costs. The country is already under an excessive-deficit procedure in Brussels, leaving the government with limited room to cushion citizens from rising prices. The coming months will test whether fiscal discipline and social stability can be managed simultaneously.",
+      "pubDate": "2026-12-03",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_03/Bulgaria_Episode_2026_12_03.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_03/Bulgaria_Short_2026_12_03.mp4"
+    },
     {
       "id": "episode-20261201-greece",
       "title": "Greece's Growth Story Meets a Cost-of-Living Reality Check · 01 Dec",
