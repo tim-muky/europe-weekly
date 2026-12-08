@@ -1,5 +1,5 @@
 {
-  "version": 1796277724317,
+  "version": 1796709722675,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,32 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-c404e48",
+      "title": "Portugal's Budget Crisis Pits Executive Power Against Parliamentary Will as Households Feel the Squeeze",
+      "categories": [
+        "cat-bt20cny"
+      ],
+      "excerpt": "Portugal's minority government has refused to implement several measures approved by parliament in the 2027 budget, triggering a constitutional confrontation that could leave the country operating under the previous year's spending plan. The standoff coincides with sustained pressure on household finances, with inflation running at 3.4 percent in the third quarter of 2026 and food prices continuing to rise. The dispute raises broader questions about how minority governments function within the euro area and whether executive authority can override parliamentary legislation.",
+      "body": "<h3>A Government Refuses Parliament&#x27;s Instructions</h3><p>Prime Minister Luís Montenegro&#x27;s government has declared that it will not implement several opposition-backed provisions inserted into the 2027 budget bill, including zero VAT on essential foods, changes to pension calculations and rent-related tax measures. If the standoff is not resolved, Portugal could enter 2027 operating under the 2026 budget by default, an outcome that would delay tax relief, freeze planned spending adjustments and create significant uncertainty for public institutions and financial markets.</p><p>The government argues that it cannot be compelled to execute measures it regards as unconstitutional or fiscally irresponsible, citing precedents from rulings by Portugal&#x27;s Constitutional Court involving earlier administrations. In the government&#x27;s reading, budgetary responsibility rests with the executive, not with the legislature alone.</p><p>Opposition parties reject that position, arguing that parliament has the sovereign authority to legislate and to set spending priorities. Blocking provisions that cleared a parliamentary vote, they contend, amounts to an executive veto over elected representatives and, in the case of food and pension measures, leaves ordinary households without relief the legislature intended to provide. Legal analysts say the government&#x27;s constitutional argument is plausible but not conclusively supported by the available evidence; not every disputed measure has been shown to meet the threshold for executive non-implementation.</p><h3>Food Prices and Pay Settlements Keep Households Under Pressure</h3><p>Beneath the institutional conflict lies a cost-of-living squeeze that has been building throughout 2026. According to Banco de Portugal, inflation rose from 2.2 percent in the first quarter of 2026 to 3.4 percent in the third quarter, with a projected peak of 3.6 percent in the final quarter of the year. The central bank forecasts a gradual easing to around 3.1 percent for the full year 2026, declining further to approximately 2.4 percent in 2027. Crucially, that moderation means prices will rise more slowly, not that they will fall back toward earlier levels.</p><p>Food costs have continued to climb. Harmonised index data show prices for food and non-alcoholic beverages rising from 101.78 in January 2026 to 103.41 in October, an increase of roughly 1.6 percent over that period, compounding gains already recorded in previous years. Consumer organisations have cited even sharper increases in representative shopping baskets, though methodological differences make direct comparisons difficult. What is not in dispute is the direction: food prices kept rising through the year.</p><p>The government says it is providing targeted support without permanently expanding public expenditure. Measures include an extraordinary pension supplement, a minimum public-sector pay rise of 2.3 percent or €60.52, whichever is higher, and improved meal and travel allowances. Trade unions have rejected that settlement as insufficient to compensate workers for the purchasing power lost over the past two years, and have warned of further industrial action. The opposition argues that one-off pension payments, while welcome, do not change monthly household budgets in any lasting way.</p><h3>An Institutional and Political Test With Wider Implications</h3><p>Portugal&#x27;s confrontation is simultaneously a legal dispute and a political one, and the two dimensions reinforce each other. The government may ultimately secure a favourable constitutional ruling on some or all of the contested measures. But the political cost of being seen to block food VAT relief and pension improvements, at a moment when households remain under real financial pressure, is likely to sustain the opposition&#x27;s narrative regardless of the legal outcome.</p><p>The standoff also carries implications beyond Lisbon. If a minority government within the euro area can routinely decline to implement parliamentary budget amendments after they have been voted through, it sets a precedent that could be tested elsewhere. The question of where executive authority ends and parliamentary sovereignty begins is not unique to Portugal, and the Constitutional Court&#x27;s eventual ruling, if the matter reaches it, will be watched by governments and legal scholars across the European Union.</p><p>For Portugal&#x27;s citizens, the immediate stakes are more concrete. Zero VAT on a basket of essential foods would reduce weekly shopping costs for lower-income households. Permanent pension adjustments would change monthly income for retirees in a way that one-off supplements do not. Public-sector workers facing another year of real-wage erosion are unlikely to be satisfied by statistical assurances that inflation is projected to ease in 2027. The budget crisis is the institutional story; the cost-of-living squeeze is the political energy behind it, and neither is likely to be resolved quickly.</p>",
+      "keywords": "Portugal, budget 2027, Luís Montenegro, minority government, parliamentary sovereignty, constitutional court, inflation, cost of living, food prices, VAT, pensions, public sector pay, trade unions, euro area, fiscal policy",
+      "sources": "Banco de Portugal inflation and economic forecasts, 2026; Harmonised Index of Consumer Prices, food and non-alcoholic beverages, January–October 2026; Portuguese government budget documentation and ministerial statements, 2026; Portuguese parliamentary records on the 2027 budget; Constitutional Court of Portugal precedent citations provided by government",
+      "pubDate": "2026-12-08",
+      "chartData": {
+        "values": [
+          2.2,
+          3.4,
+          3.6,
+          2.4
+        ],
+        "labels": [
+          "Q1 2026",
+          "Q3 2026",
+          "Q4 2026 (projected)",
+          "2027 (projected)"
+        ]
+      }
+    },
     {
       "id": "article-333957f",
       "title": "Bulgaria Caught Between EU Fiscal Pressure and a Deepening Cost-of-Living Crisis",
@@ -17406,6 +17432,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261208-portugal",
+      "title": "Portugal's Budget Crisis Pits Executive Power Against Parliamentary Will · 08 Dec",
+      "categories": [
+        "cat-bt20cny"
+      ],
+      "duration": "7:55",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_08/Portugal_Episode_2026_12_08.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 358,
+      "keywords": "Portugal, budget 2027, Luís Montenegro, minority government, parliamentary sovereignty, constitutional court, inflation, cost of living, food prices, VAT, pensions, public sector pay, trade unions, euro area, fiscal policy",
+      "notes": "Portugal's minority government has refused to implement several measures approved by parliament in the 2027 budget, triggering a constitutional confrontation that could leave the country operating under the previous year's spending plan. The standoff coincides with sustained pressure on household finances, with inflation running at 3.4 percent in the third quarter of 2026 and food prices continuing to rise. The dispute raises broader questions about how minority governments function within the euro area and whether executive authority can override parliamentary legislation.",
+      "pubDate": "2026-12-08",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_08/Portugal_Episode_2026_12_08.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_08/Portugal_Short_2026_12_08.mp4"
+    },
     {
       "id": "episode-20261203-bulgaria",
       "title": "Bulgaria Caught Between EU Fiscal Pressure and a Deepening Cost-of-Living… · 03 Dec",
