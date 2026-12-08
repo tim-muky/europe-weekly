@@ -1,5 +1,5 @@
 {
-  "version": 1796709964741,
+  "version": 1796710081849,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-becd57b",
+      "title": "Greece's Growth Paradox: Rising GDP, Falling Confidence as Households and Farmers Face the Squeeze",
+      "categories": [
+        "cat-ft8hclh"
+      ],
+      "excerpt": "Greece's economy continues to expand and its public finances are improving, yet millions of citizens — from urban households to rural farmers — say they feel little benefit. With inflation running above the euro-area average, real wages still below pre-pandemic levels, and a new wave of agricultural protests expected in January, the gap between macroeconomic indicators and lived experience is becoming a defining political challenge for the government of Prime Minister Kyriakos Mitsotakis.",
+      "body": "<h3>A Recovery That Looks Better on Paper Than at the Checkout</h3><p>The European Commission forecasts real GDP growth of 1.8 percent for Greece in 2026, and the government has used faster-than-expected debt repayments to argue that the country has earned genuine fiscal credibility after years of crisis. Investment supported by EU structural funds is rising, and inflation did ease, falling from a harmonised rate of 5.7 percent in October 2026 to 4.5 percent in November, according to official data.</p><p>Opposition parties and trade unions, however, argue that falling inflation is not the same as falling prices. Prices are still rising — just more slowly — and Greece&#x27;s inflation rate remains well above the euro-area average of 3.7 percent. More critically, real wages in Greece have not returned to their 2019 levels, according to Eurostat data cited in a European Council document, meaning that workers are earning less in real terms than they were before the pandemic, even as the economy grows. Strikes demanding higher wages and better-funded public services have become a recurring feature of Greek public life.</p><p>The most accurate characterisation of Greece&#x27;s current situation is not collapse, but it is not broad-based recovery either. It is growth with continuing purchasing-power pressure — a distinction that matters enormously to citizens weighing up rent, food, energy, and healthcare costs against salaries that have not kept pace.</p><h3>Farmers Threaten January Blockades as Subsidies and Costs Collide</h3><p>The urban household squeeze has a rural mirror image. Farmers, livestock producers, fishers, and beekeepers are preparing for renewed nationwide protests, with January action increasingly likely unless talks with the government produce concrete and durable commitments. Their grievances are specific and well-documented: expensive fuel, fertiliser, electricity, and animal feed; losses caused by livestock diseases; disputes over compensation; and persistent uncertainty over the long-term future of EU agricultural subsidies under the Common Agricultural Policy.</p><p>The Mitsotakis government has moved to contain the unrest, releasing subsidy payments to hundreds of thousands of beneficiaries ahead of the Christmas period and inviting agricultural representatives for direct talks with the Prime Minister. Officials have also cautioned that road blockades of the kind deployed in earlier protests would cause wider economic damage and disrupt public mobility.</p><p>Agricultural groups appear willing to enter dialogue, but their simultaneous preparation for January action reflects a limited trust in promises alone. Independent reporting confirms that the core problems — rising production costs, delayed subsidy payments, disease-related income losses, and intensifying competition from imports — have not been resolved by the announced payments, which address immediate cash-flow difficulties rather than the underlying profitability crisis facing Greek farming.</p><h3>Political and European Implications of a Two-Speed Economy</h3><p>The two pressures — urban purchasing-power erosion and rural agricultural distress — are connected by the same underlying dynamic: high costs and wages or incomes that have not kept pace. Together, they present a political test that GDP growth figures alone cannot answer. If the people producing Greece&#x27;s food cannot remain economically viable, and if urban workers continue to find that growth does not translate into improved living standards, the government&#x27;s economic narrative will face mounting credibility problems ahead of any future electoral cycle.</p><p>At EU level, Greece&#x27;s situation illustrates a tension that extends well beyond Athens. Fiscal consolidation and rising investment may improve a country&#x27;s headline indicators and strengthen its standing with Brussels and bond markets, while failing to resolve the economic insecurity felt by citizens. That disconnect, visible across several member states, risks feeding political disillusionment with both national governments and European institutions.</p><p>The immediate calendar is clear. Farmers have signalled that January is the likely deadline for assessing whether government commitments are substantive. Trade unions have made no indication that wage demands will be withdrawn in the absence of measurable progress. For the Mitsotakis government, the months ahead will determine whether a recovery built on fiscal discipline and investment can be reframed — in policy as well as messaging — as a recovery that reaches the people who have yet to feel its benefits.</p>",
+      "keywords": "Greece economy, GDP growth, inflation, real wages, purchasing power, farmer protests, agricultural subsidies, Kyriakos Mitsotakis, European Commission, euro area, Common Agricultural Policy, strikes, fiscal policy, EU funds",
+      "sources": "European Commission economic forecast for Greece, 2026; European Council document citing Eurostat data on Greek real wages; Greek government statements on subsidy payments and farmer talks; Independent reporting on agricultural protests and production costs, 2026; Harmonised inflation data for Greece, October–November 2026",
+      "pubDate": "2026-12-08",
+      "chartData": {
+        "values": [
+          4.5,
+          3.7
+        ],
+        "labels": [
+          "Greece Inflation (Nov 2026)",
+          "Euro-Area Inflation Average"
+        ]
+      }
+    },
     {
       "id": "article-5c9acac",
       "title": "Italy Walks a Fiscal Tightrope as Energy Costs and Debt Pressures Collide",
@@ -17482,6 +17504,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261208-greece",
+      "title": "Greece's Growth Paradox: Rising GDP, Falling Confidence · 08 Dec",
+      "categories": [
+        "cat-ft8hclh"
+      ],
+      "duration": "8:47",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_08/Greece_Episode_2026_12_08.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 361,
+      "keywords": "Greece economy, GDP growth, inflation, real wages, purchasing power, farmer protests, agricultural subsidies, Kyriakos Mitsotakis, European Commission, euro area, Common Agricultural Policy, strikes, fiscal policy, EU funds",
+      "notes": "Greece's economy continues to expand and its public finances are improving, yet millions of citizens — from urban households to rural farmers — say they feel little benefit. With inflation running above the euro-area average, real wages still below pre-pandemic levels, and a new wave of agricultural protests expected in January, the gap between macroeconomic indicators and lived experience is becoming a defining political challenge for the government of Prime Minister Kyriakos Mitsotakis.",
+      "pubDate": "2026-12-08",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_08/Greece_Episode_2026_12_08.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_08/Greece_Short_2026_12_08.mp4"
+    },
     {
       "id": "episode-20261208-italy",
       "title": "Italy Walks a Fiscal Tightrope as Energy Costs and Debt Pressures Collide · 08 Dec",
