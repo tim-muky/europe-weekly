@@ -1,5 +1,5 @@
 {
-  "version": 1796709722675,
+  "version": 1796709837733,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,30 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-1bbee0d",
+      "title": "Spain's Right-Wing Coalition Takes Power Amid Housing Crisis and Migration Tensions",
+      "categories": [
+        "cat-afrit6a"
+      ],
+      "excerpt": "Spain's conservative PP and far-right Vox have secured a parliamentary majority, marking the country's sharpest rightward shift in decades. The incoming government faces an immediate collision between Vox's restrictive migration agenda and the economy's structural dependence on foreign workers. Meanwhile, housing costs remain the dominant public concern, with a shortfall of roughly 750,000 homes underlining a supply crisis that no single election result can quickly resolve.",
+      "body": "<h3>A Clear Mandate, a Contested Agenda</h3><p>Spain&#x27;s snap general election has delivered a working parliamentary majority to the Partido Popular and Vox, ending eight years of Socialist-led government and reshaping the country&#x27;s political landscape. The PP won approximately 33 percent of the vote and 134 seats, while Vox secured around 16 percent and 52 seats. Together, and with the support of the Navarrese UPN alliance, the bloc clears the 176-seat threshold required to govern, according to official results.</p><p>The scale of Vox&#x27;s advance is the most significant variable in the equation. The far-right party gained 19 seats compared with its 2023 performance, giving it substantial leverage over coalition negotiations and the eventual governing programme. That leverage is likely to be felt most acutely in immigration policy, public-order legislation, regional governance, and the rollback of several measures associated with former Prime Minister Pedro Sánchez. Turnout approached 80 percent, lending the result a democratic weight that coalition architects will cite when facing domestic and European critics.</p><p>Yet the mandate has clear limits. PSOE, while losing government, still received nearly 29 percent of the vote and remains the second-largest force in the Cortes Generales. Describing the result as a wholesale rejection of the Socialist programme would overstate what the data show. The more defensible reading is that voters prioritized political change, with economic anxieties and immigration concerns providing the strongest tailwinds for the right-wing bloc.</p><h3>Housing Tops Public Concern as Economic Tensions Mount</h3><p>Whatever governing arrangement emerges, it will face an economic challenge that no coalition can resolve through political will alone. In the latest Centro de Investigaciones Sociológicas barometer, 55.7 percent of respondents named housing as Spain&#x27;s leading national problem. Immigration ranked second at 20.9 percent and the general economic situation third at 20.3 percent. The order of priorities is significant: housing, not migration, is the issue most directly felt by Spanish households.</p><p>The Bank of Spain has estimated a cumulative shortfall of roughly 750,000 homes built between 2021 and 2025, a structural gap that explains the persistent upward pressure on rents and purchase prices across major cities and tourist regions. Spain&#x27;s harmonised inflation rate stood at 4.1 percent in November 2026, down from the prior month but still more than double the European Central Bank&#x27;s 2 percent medium-term target. For renters and mortgage holders, the month-on-month decline offers little comfort: the higher price level is already embedded in household budgets.</p><p>Vox is expected to argue that high immigration intensifies competition for housing and strains public services, framing the supply crisis in demographic terms. Housing activists and left-wing parties reject that framing, pointing instead to insufficient construction, expensive rents, speculative demand, and stagnant real wages as the structural causes. Economists broadly support the supply-side diagnosis, though the political debate is unlikely to follow that distinction cleanly.</p><h3>The Coalition&#x27;s Durability and Its European Implications</h3><p>The most immediate tension the new government must manage is the gap between Vox&#x27;s restrictive migration programme and the economy&#x27;s functional dependence on foreign workers. Sectors including agriculture, hospitality, construction, and care work rely heavily on migrant labor to fill vacancies that the domestic workforce does not cover. Employers&#x27; associations are likely to resist any sharp curtailment of legal migration pathways, warning that labor shortages would raise costs for businesses and consumers alike. The PP, historically attentive to business interests, will face pressure to moderate Vox&#x27;s demands. How that internal negotiation resolves will be one of the clearest early tests of the coalition&#x27;s coherence.</p><p>Trade unions and civil-society organizations are preparing a parallel line of opposition, focused on migrant protections, gender-equality legislation, and regional autonomy arrangements that Vox has explicitly targeted. PSOE and Sumar have signaled that they intend to use their combined presence in the Cortes to contest any moves against existing rights frameworks. The result is a governing environment likely to be defined by sustained institutional friction rather than the rapid legislative progress the PP had promised during the campaign.</p><p>Spain&#x27;s experience carries relevance well beyond its own borders. The country&#x27;s election is part of a broader European trend toward stronger conservative and anti-immigration parties, with potential consequences for EU-level debates on asylum, border management, fiscal rules, and climate policy. At the same time, the collision between housing affordability, wage stagnation, and migration politics captures a dilemma shared across the bloc: economies need workers and growth, while citizens face costs that have not fallen in line with easing headline inflation. How Madrid chooses to navigate that contradiction in the coming months will be watched closely in Brussels, Berlin, and Rome alike.</p>",
+      "keywords": "Spain, PP, Vox, Pedro Sánchez, PSOE, coalition government, housing crisis, migration, inflation, European politics, far-right, labor market, Bank of Spain, CIS barometer, EU",
+      "sources": "CIS Barometer (Centro de Investigaciones Sociológicas), Spain general election official results; Bank of Spain housing construction estimates 2021–2025; Eurostat harmonised inflation data, November 2026",
+      "pubDate": "2026-12-08",
+      "chartData": {
+        "values": [
+          55.7,
+          20.9,
+          20.3
+        ],
+        "labels": [
+          "Housing",
+          "Immigration",
+          "Economic Situation"
+        ]
+      }
+    },
     {
       "id": "article-c404e48",
       "title": "Portugal's Budget Crisis Pits Executive Power Against Parliamentary Will as Households Feel the Squeeze",
@@ -17432,6 +17456,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261208-spain",
+      "title": "Spain's Right-Wing Coalition Takes Power Amid Housing Crisis and Migration… · 08 Dec",
+      "categories": [
+        "cat-afrit6a"
+      ],
+      "duration": "8:03",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_08/Spain_Episode_2026_12_08.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 359,
+      "keywords": "Spain, PP, Vox, Pedro Sánchez, PSOE, coalition government, housing crisis, migration, inflation, European politics, far-right, labor market, Bank of Spain, CIS barometer, EU",
+      "notes": "Spain's conservative PP and far-right Vox have secured a parliamentary majority, marking the country's sharpest rightward shift in decades. The incoming government faces an immediate collision between Vox's restrictive migration agenda and the economy's structural dependence on foreign workers. Meanwhile, housing costs remain the dominant public concern, with a shortfall of roughly 750,000 homes underlining a supply crisis that no single election result can quickly resolve.",
+      "pubDate": "2026-12-08",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_08/Spain_Episode_2026_12_08.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_08/Spain_Short_2026_12_08.mp4"
+    },
     {
       "id": "episode-20261208-portugal",
       "title": "Portugal's Budget Crisis Pits Executive Power Against Parliamentary Will · 08 Dec",
