@@ -1,5 +1,5 @@
 {
-  "version": 1796796385143,
+  "version": 1796796503997,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,32 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-163fd0b",
+      "title": "Dutch Minority Government Faces Twin Test of Political Survival and Cost-of-Living Squeeze",
+      "categories": [
+        "cat-hwc886m"
+      ],
+      "excerpt": "Prime Minister Rob Jetten's minority cabinet is struggling to establish a stable governing footing as D66, CDA and VVD negotiate without a guaranteed parliamentary majority. At the same time, Dutch households remain under financial pressure despite easing inflation, with prices still rising and energy costs adding to a persistent sense of economic strain. Together, the two challenges define the most consequential moment for the Netherlands since its last prolonged period of political deadlock.",
+      "body": "<h3>A Government in Search of a Majority</h3><p>The most immediate question facing Dutch politics is whether Rob Jetten&#x27;s minority cabinet can govern at all. D66, CDA and VVD are attempting to stabilise the administration without possessing an automatic majority in parliament, forcing the government to negotiate legislation issue by issue in search of shifting coalitions of support. The arrangement is fragile by design, and the stakes are high: housing construction, infrastructure investment, nitrogen permitting and migration policy all require credible legislative action that a minority government cannot guarantee.</p><p>Supporters of the coalition argue that a minority cabinet need not be a paralysed one. In comparable European democracies, governments have passed meaningful reform programmes through negotiated majorities, securing support from different parliamentary partners depending on the policy in question. Proponents contend that another election would be more disruptive than a workable confidence-and-supply arrangement, particularly given the urgency of defence commitments, environmental permits and housing targets that have already been delayed by years of political turbulence.</p><p>Critics are less persuaded. Internal disagreement within the VVD over Senate leadership has reinforced doubts about discipline inside the prospective governing bloc, raising the prospect of legislative defeats at unpredictable moments. Opposition parties are well positioned to extract concessions on migration, spending levels and environmental regulation in exchange for their votes, making coherent long-term planning difficult. For the wider European Union, a weakened Dutch government could prove a less reliable partner in ongoing debates over defence spending, fiscal rules and industrial policy.</p><h3>Falling Inflation Has Not Ended the Cost-of-Living Crisis</h3><p>Dutch inflation fell to 3.4 percent in November from 3.7 percent in October, according to Statistics Netherlands, CBS. The harmonised European measure came in at 3.0 percent for the same month. The figures confirm a continuing downward trend, and the government has pointed to them as evidence that the worst of the price shock is passing. GDP grew 0.6 percent quarter on quarter in the third quarter, and negotiated wages rose 4.0 percent year on year over the same period, producing an estimated real wage gain of 0.8 percent.</p><p>Yet the relief is uneven and, for many households, still largely invisible. Falling inflation means prices are rising more slowly, not that they have returned to earlier levels. Families whose energy bills, rents and grocery costs surged over previous years may still be drawing on savings or making difficult spending choices even as the annual rate declines. The government&#x27;s decision to allocate 193 million euros to a winter support fund for vulnerable households is itself an acknowledgement that the pressure has not lifted. Trade unions have also cautioned that average wage growth does not translate uniformly into improved living standards for workers outside collective agreements or for renters facing acute shortages in the housing market.</p><p>The public mood reflects this complexity. Official data point toward a gradual macroeconomic recovery, but the experience on the ground is better described as persistent irritation than relief. Prices are rising more slowly than a year ago, yet everyday life remains expensive, and the anticipated increase in energy tariffs in January threatens to renew the sense of crisis that easing headline figures had begun to soften.</p><h3>The Road Ahead: Budgets, Ballots and Household Bills</h3><p>The two challenges are politically entangled. A minority government with an uncertain parliamentary base will find it harder to pass a credible budget, and fiscal unpredictability in turn makes energy and tax policy less reliable for the businesses and households that depend on them. If the cabinet fails to secure durable support for its spending programme, the fiscal headroom needed to extend household support measures or invest in housing and infrastructure could be put at risk.</p><p>The coming months will serve as the real test of whether the Jetten cabinet can convert fragile parliamentary arithmetic into workable governance. The budget process, nitrogen policy decisions and any new migration framework will each require the government to assemble different majority coalitions, leaving it exposed to defection at any stage. A single high-profile legislative defeat could trigger a confidence crisis and return the Netherlands to the electoral cycle it has only recently exited.</p><p>On the economic front, the trajectory remains cautiously positive but conditional. If wage growth continues to outpace inflation into the first quarter of next year and energy prices stabilise, households may begin to feel a more tangible recovery. If energy costs spike again or global trade conditions deteriorate, the modest gains in real wages could be erased quickly. For policymakers, the lesson of the current moment is that statistical improvement and lived experience can diverge sharply, and that the political cost of that gap can be severe.</p>",
+      "keywords": "Netherlands, Dutch politics, minority government, Rob Jetten, D66, CDA, VVD, Dutch inflation, cost of living, CBS, wage growth, housing policy, nitrogen policy, migration, EU fiscal policy, Dutch economy",
+      "sources": "Statistics Netherlands (CBS), CPI flash estimate November; CBS, GDP quarterly release Q3; CBS, negotiated wage index Q3; Dutch government winter support fund announcement; D66-CDA-VVD coalition talks reporting",
+      "pubDate": "2026-12-09",
+      "chartData": {
+        "values": [
+          3.7,
+          3.4,
+          4.0,
+          0.8
+        ],
+        "labels": [
+          "Inflation Oct (%)",
+          "Inflation Nov (%)",
+          "Wage Growth Q3 (%)",
+          "Real Wage Growth Q3 (%)"
+        ]
+      }
+    },
     {
       "id": "article-0b21811",
       "title": "Belgium's €10 Billion Budget Battle Tests Coalition Survival and Social Contract",
@@ -17574,6 +17600,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261209-netherlands",
+      "title": "Netherlands: Dutch Minority Government Faces Twin Test of Political Survival and… · 09 Dec",
+      "categories": [
+        "cat-hwc886m"
+      ],
+      "duration": "8:35",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_09/Netherlands_Episode_2026_12_09.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 365,
+      "keywords": "Netherlands, Dutch politics, minority government, Rob Jetten, D66, CDA, VVD, Dutch inflation, cost of living, CBS, wage growth, housing policy, nitrogen policy, migration, EU fiscal policy, Dutch economy",
+      "notes": "Prime Minister Rob Jetten's minority cabinet is struggling to establish a stable governing footing as D66, CDA and VVD negotiate without a guaranteed parliamentary majority. At the same time, Dutch households remain under financial pressure despite easing inflation, with prices still rising and energy costs adding to a persistent sense of economic strain. Together, the two challenges define the most consequential moment for the Netherlands since its last prolonged period of political deadlock.",
+      "pubDate": "2026-12-09",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_09/Netherlands_Episode_2026_12_09.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_09/Netherlands_Short_2026_12_09.mp4"
+    },
     {
       "id": "episode-20261209-belgium",
       "title": "Belgium's €10 Billion Budget Battle Tests Coalition Survival and Social… · 09 Dec",
