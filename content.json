@@ -1,5 +1,5 @@
 {
-  "version": 1796796262197,
+  "version": 1796796385143,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,26 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-0b21811",
+      "title": "Belgium's €10 Billion Budget Battle Tests Coalition Survival and Social Contract",
+      "categories": [
+        "cat-d7jygr4"
+      ],
+      "excerpt": "Belgium's five-party coalition is locked in a defining confrontation over how to close a €10 billion fiscal gap by 2029, with disputes over austerity and wealth taxes pushing the government to the edge of collapse. Prime Minister Bart De Wever set a December 31 deadline for a deal, warning that failure could end his government. The standoff has already triggered a national strike, street protests, and a dramatic resignation attempt by De Wever himself, underscoring how much the dispute has moved beyond technical budget management into a fundamental question about who bears the cost of fiscal repair.",
+      "body": "<h3>A Decade of Savings in a Government Divided Against Itself</h3><p>Belgium&#x27;s federal government entered the final weeks of 2024 under acute fiscal pressure, tasked with identifying roughly €10 billion in savings or additional revenue before 2029, according to Reuters. The scale of the challenge is not in dispute. Net federal debt stood at €565.82 billion at the end of November, as reported by Belgium&#x27;s Federal Debt Agency, and policymakers across the political spectrum broadly acknowledge that some form of medium-term consolidation is necessary.</p><p>What is bitterly contested is the method. Prime Minister Bart De Wever, leading a five-party coalition, has argued that spending reductions and reforms to Belgium&#x27;s system of automatic wage indexation are essential to restoring control over public finances. His government has warned that postponing difficult decisions risks pushing up borrowing costs and eroding Belgium&#x27;s capacity to respond to future economic shocks.</p><p>That argument has met fierce resistance from within the coalition itself. Vooruit, the Flemish social-democratic party, has refused to accept an adjustment programme centred on healthcare, welfare, and wage protections, insisting instead that wealthier households and capital owners should contribute proportionally more. The internal divide means the government is not simply negotiating with an opposition it can outvote; it is trying to hold together a majority that is fundamentally split over the distributive logic of fiscal consolidation.</p><h3>Strikes, Protests, and a Resignation That Did Not Hold</h3><p>The political tension has spilled well beyond parliament. Trade unions organised a national strike to coincide with the budget negotiations, and public protests framed the proposed measures as a direct assault on purchasing power and social protections accumulated over decades. For many citizens, automatic wage indexation is not a macroeconomic instrument but a practical shield against inflation, and proposals to modify or weaken it have generated particular anger.</p><p>The crisis escalated sharply in early November when De Wever tendered his resignation, a move that prompted King Philippe to intervene and urge the coalition parties to avoid a prolonged political vacuum. De Wever subsequently remained in post, but the episode confirmed that the negotiations had moved far beyond routine budget bargaining. Repeated conclave sessions, failed talks, and a string of artificial deadlines have produced what analysts and observers describe as a government operating under conditions of permanent emergency.</p><p>Critics of the government&#x27;s approach, including trade union leaders and opposition parties, argue that the December 31 deadline functions less as a fiscal necessity and more as a political pressure tool, designed to force coalition partners into accepting unpopular measures by presenting governmental collapse as the only alternative. The government rejects that characterisation, arguing that the deadline reflects genuine urgency given Belgium&#x27;s debt trajectory and the expectations of European partners.</p><h3>EU Credibility, Market Confidence, and What Comes Next</h3><p>The stakes extend beyond Belgium&#x27;s borders. As home to the principal institutions of the European Union, Belgium&#x27;s fiscal standing carries symbolic and practical weight. A prolonged political deadlock, or a government collapse that triggers fresh elections and months of caretaker administration, could delay the structural reforms that European fiscal rules increasingly require of high-debt member states. Markets and EU institutions are watching whether a country with one of the bloc&#x27;s higher debt loads can reach a credible medium-term plan without fracturing politically in the process.</p><p>For Belgian citizens, the outcome of the budget fight will determine the shape of public services, the durability of welfare entitlements, the trajectory of wages, and the balance of taxation across income groups for years to come. Neither the government&#x27;s spending-cut agenda nor Vooruit&#x27;s wealth-tax alternative has been shown by available evidence to be sufficient on its own to close the full €10 billion gap, leaving the most likely resolution somewhere in the contested middle ground, if a resolution is reached at all.</p><p>With the year-end deadline approaching, the realistic near-term scenarios range from a last-minute coalition compromise, almost certainly requiring concessions from all parties, to a formal government collapse that would plunge Belgium into a fresh electoral cycle. The coalition&#x27;s ability to agree on who pays for fiscal repair will determine not only its own survival but also Belgium&#x27;s credibility as a stable anchor inside an already pressured euro area.</p>",
+      "keywords": "Belgium budget, Bart De Wever, fiscal consolidation, coalition crisis, wage indexation, wealth tax, Belgian debt, EU fiscal rules, national strike, Vooruit, euro area, austerity, public finances, political deadlock",
+      "sources": "Reuters, reporting on Belgium's budget negotiations and the €10 billion consolidation target; Belgian Federal Debt Agency figures as reported by The Brussels Times, net federal debt of €565.82 billion at end of November; Reuters, reporting on Prime Minister De Wever's resignation attempt and royal intervention by King Philippe; Reuters, reporting on the December 31 coalition deadline and government survival warning",
+      "pubDate": "2026-12-09",
+      "chartData": {
+        "values": [
+          565.82
+        ],
+        "labels": [
+          "Belgian Net Federal Debt November 2024 (€ billion)"
+        ]
+      }
+    },
     {
       "id": "article-e06b86b",
       "title": "France's Budget Crisis Lays Bare the Limits of Minority Rule and Economic Stagnation",
@@ -17554,6 +17574,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261209-belgium",
+      "title": "Belgium's €10 Billion Budget Battle Tests Coalition Survival and Social… · 09 Dec",
+      "categories": [
+        "cat-d7jygr4"
+      ],
+      "duration": "8:50",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_09/Belgium_Episode_2026_12_09.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 364,
+      "keywords": "Belgium budget, Bart De Wever, fiscal consolidation, coalition crisis, wage indexation, wealth tax, Belgian debt, EU fiscal rules, national strike, Vooruit, euro area, austerity, public finances, political deadlock",
+      "notes": "Belgium's five-party coalition is locked in a defining confrontation over how to close a €10 billion fiscal gap by 2029, with disputes over austerity and wealth taxes pushing the government to the edge of collapse. Prime Minister Bart De Wever set a December 31 deadline for a deal, warning that failure could end his government. The standoff has already triggered a national strike, street protests, and a dramatic resignation attempt by De Wever himself, underscoring how much the dispute has moved beyond technical budget management into a fundamental question about who bears the cost of fiscal repair.",
+      "pubDate": "2026-12-09",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_09/Belgium_Episode_2026_12_09.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_09/Belgium_Short_2026_12_09.mp4"
+    },
     {
       "id": "episode-20261209-france",
       "title": "France's Budget Crisis Lays Bare the Limits of Minority Rule and Economic… · 09 Dec",
