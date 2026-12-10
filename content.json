@@ -1,5 +1,5 @@
 {
-  "version": 1796882786659,
+  "version": 1796882921691,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,32 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-6e1f7b9",
+      "title": "Croatia's Growth Dividend Fails to Reach Households as Plenković Faces Political Wear",
+      "categories": [
+        "cat-kbuqz4q"
+      ],
+      "excerpt": "Croatia's economy continues to expand, but persistent affordability pressures are testing the limits of the government's political cushion. Prime Minister Andrej Plenković's HDZ party recorded its lowest polling figures of the current mandate, even as the government defends an expansionary budget designed to protect social spending. The central question for Zagreb is whether macroeconomic resilience can be converted into improvements that ordinary citizens can actually feel.",
+      "body": "<h3>An Expansionary Budget in a Squeeze Economy</h3><p>Croatia enters the second half of the decade with a paradox at the heart of its economic narrative: the country is growing, public spending is rising, and EU membership has brought higher wages and investment flows, yet many citizens report that everyday life remains expensive and uncertain. The government&#x27;s 2027 budget projects total expenditure of 41.5 billion euros against revenue of 37.3 billion euros, implying a planned deficit of 4.18 billion euros, while the official real GDP growth forecast stands at 2.1 percent.</p><p>The budget is genuinely expansionary. Expenditure is set to rise by 2.2 percent while revenue grows by a narrower 1.9 percent, leaving the state with a widening gap that the government argues is necessary to sustain investment in pensions, healthcare, education, infrastructure and defence. Officials point to forecasts from the Croatian National Bank suggesting inflation will ease toward roughly 3 percent as evidence that current price pressures are temporary rather than structural.</p><p>Critics, however, argue that the macroeconomic picture flatters the lived experience of workers, pensioners and renters. Trade unions have noted that nominal wage increases do not automatically restore purchasing power when food, housing, services and tourism-related costs continue rising faster than take-home pay. A worker may earn more euros than before while still finding childcare, groceries and rent increasingly difficult to afford. For this segment of the population, GDP growth is an abstraction; the weekly shopping bill is not.</p><h3>Plenković&#x27;s Ratings Signal Accumulated Frustration</h3><p>The economic squeeze is now registering in the political numbers. A CRO Demoskop survey placed HDZ support at 24.7 percent, described as the lowest point of Plenković&#x27;s third term, while the prime minister&#x27;s positive personal rating fell to 13.7 percent and his negative rating climbed to 38.1 percent. The figures represent a meaningful signal of eroding confidence in a party that has dominated Croatian politics for much of the past three decades.</p><p>The government&#x27;s response is to point to methodological variation in polling. Separate surveys have recorded HDZ support at closer to 30 to 31 percent, with the party still leading all competitors by a significant margin. Officials argue that one monthly poll does not constitute an electoral verdict, and that Croatia&#x27;s continued growth trajectory, rising public spending and EU-backed investment demonstrate competent economic stewardship. From this perspective, the governing coalition retains both organisational strength and a credible pro-European brand.</p><p>The opposition frames the data differently. The argument advanced by rival parties and trade unions is not that HDZ is on the verge of losing power, but that its long period of dominance is becoming more vulnerable to economic grievances. Housing affordability, labour shortages, migration pressures and the perceived unequal distribution of Croatia&#x27;s growth dividend are all cited as drivers of voter dissatisfaction. The most defensible reading of the available evidence is one of political erosion rather than collapse: HDZ leads, but with less comfort and more scrutiny than at the start of the current mandate.</p><h3>Structural Pressures and the Road Ahead</h3><p>The political and economic challenges Croatia faces are not easily separated. The government&#x27;s budgetary ambition depends on sustaining growth, containing the deficit and translating EU funds into visible public improvements, all while managing an economy with structural vulnerabilities that pre-date the current mandate. Tourism dependence, reliance on non-EU foreign workers to fill labour gaps, and a housing market increasingly out of reach for younger Croatians represent medium-term problems that fiscal expansion alone is unlikely to solve.</p><p>For the European Union, Croatia functions as a useful stress test of a broader post-pandemic dilemma. Member states are simultaneously expected to increase defence spending, absorb the costs of demographic change, fund green and digital transitions, and keep deficits within manageable bounds, all while shielding citizens from inflation that has not yet fully retreated. A projected inflation rate of 3 percent, should it materialise, would represent an improvement on recent peaks, but it still means prices continue rising, just more slowly. Real household purchasing power may not have fully recovered.</p><p>The coming months are likely to sharpen the political stakes. If inflation remains above wage growth and housing costs continue climbing, the government will face intensifying pressure to move beyond headline spending figures toward more targeted interventions on rents, energy costs and consumer prices. A failure to do so risks allowing accumulated frustration to harden into electoral opposition ahead of the next electoral cycle. For now, Croatia&#x27;s story is neither crisis nor comfort: it is a country growing at a measured pace, governed by a party that retains its lead but can no longer rely on economic momentum to substitute for tangible improvements in daily life.</p>",
+      "keywords": "Croatia, HDZ, Andrej Plenković, cost of living, inflation, GDP growth, Croatian budget, EU membership, polling, political erosion, housing, trade unions, fiscal policy, European affairs",
+      "sources": "CRO Demoskop survey, HDZ polling data cited in research dossier; Croatian government 2027 budget projections; Croatian National Bank inflation forecast",
+      "pubDate": "2026-12-10",
+      "chartData": {
+        "values": [
+          24.7,
+          31.0,
+          13.7,
+          38.1
+        ],
+        "labels": [
+          "HDZ Low Poll (CRO Demoskop)",
+          "HDZ Alternate Poll",
+          "Plenković Positive Rating",
+          "Plenković Negative Rating"
+        ]
+      }
+    },
     {
       "id": "article-9957616",
       "title": "Romania's Fiscal Tightrope: Pension Promises and Fragile Growth Collide Ahead of 2027 Budget",
@@ -17672,6 +17698,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261210-croatia",
+      "title": "Croatia's Growth Dividend Fails to Reach Households · 10 Dec",
+      "categories": [
+        "cat-kbuqz4q"
+      ],
+      "duration": "8:50",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_10/Croatia_Episode_2026_12_10.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 369,
+      "keywords": "Croatia, HDZ, Andrej Plenković, cost of living, inflation, GDP growth, Croatian budget, EU membership, polling, political erosion, housing, trade unions, fiscal policy, European affairs",
+      "notes": "Croatia's economy continues to expand, but persistent affordability pressures are testing the limits of the government's political cushion. Prime Minister Andrej Plenković's HDZ party recorded its lowest polling figures of the current mandate, even as the government defends an expansionary budget designed to protect social spending. The central question for Zagreb is whether macroeconomic resilience can be converted into improvements that ordinary citizens can actually feel.",
+      "pubDate": "2026-12-10",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_10/Croatia_Episode_2026_12_10.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_10/Croatia_Short_2026_12_10.mp4"
+    },
     {
       "id": "episode-20261210-romania",
       "title": "Romania's Fiscal Tightrope: Pension Promises and Fragile Growth Collide Ahead… · 10 Dec",
