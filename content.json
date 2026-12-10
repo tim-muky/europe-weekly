@@ -1,5 +1,5 @@
 {
-  "version": 1796796503997,
+  "version": 1796882540890,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,30 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-47b4946",
+      "title": "Bulgaria Faces Twin Crises as Budget Deficit Fears and Sofia Heating Failures Grip the Country",
+      "categories": [
+        "cat-5zyoo2c"
+      ],
+      "excerpt": "Bulgaria's government is under pressure from two directions simultaneously: a draft 2027 budget projecting a deficit of 3.5% of GDP has drawn fire from fiscal conservatives and trade unions alike, while thousands of Sofia residents have spent weeks without reliable heating amid repeated breakdowns at the capital's ageing district heating utility. Together, the crises expose a central tension in Bulgarian public life: whether the state can protect citizens from a cost-of-living squeeze when both its finances and its infrastructure are under strain. The disputes carry implications not only for ordinary Bulgarians but for the country's credibility with European institutions and financial markets.",
+      "body": "<h3>A Budget That Pleases Nobody</h3><p>The Bulgarian government&#x27;s draft 2027 budget, presented in recent weeks, combines a proposed minimum wage of €660 per month, a 5% increase in public-sector wages, a 7.5% rise for teachers, and pension uprating under the Swiss rule. The package is designed to respond to real economic pressure on households. But the fiscal cost is substantial: the projected cash deficit stands at approximately 3.5% of GDP, equivalent to around €4.9 billion, a figure that has alarmed opposition parties and independent watchdogs.</p><p>Democratic Bulgaria, the main opposition grouping, has proposed reducing the deficit to 2.8% through roughly €2 billion in spending cuts, arguing that fiscal consolidation should take priority over broad social commitments. The Fiscal Council and employer organisations have echoed that concern, warning that a combination of higher taxes, increased social-security contributions, and expanded spending risks being self-defeating if it feeds inflation and crowds out private investment. The opposition&#x27;s argument carries weight on the numbers: the 3.5% figure sits above the 3% ceiling that has become the reference point in domestic political debate.</p><p>Yet the government&#x27;s critics from the left are no less pointed. The trade union Podkrepa has argued that the budget is not sufficiently social, warning that a nominal 5% public-sector pay rise may deliver little or no real improvement in living standards if prices continue to rise. Podkrepa has not ruled out protests. The government thus finds itself in an uncomfortable position, criticised simultaneously for spending too much by the opposition and too little by organised labour. For workers and pensioners, the practical question is straightforward: will the announced increases actually improve purchasing power, or will rising costs absorb them before they are felt?</p><h3>Cold Homes and a Political Blame Game in the Capital</h3><p>While the budget dispute plays out in parliament, thousands of Sofia residents have spent much of the winter without consistent heating or hot water. Repeated breakdowns at Toplofikatsiya Sofia, the capital&#x27;s municipal district heating company, left 805 of the city&#x27;s 17,985 substations without supply on 8 December alone. Schools, apartment blocks, and elderly residents dependent on centralised heating have all been affected. The national government established an emergency coordination centre, deploying state and private specialists, but the operational failures have continued.</p><p>The crisis has rapidly become a vehicle for partisan confrontation. GERB and former prime minister Boyko Borissov have called for the resignation of Sofia Mayor Vasil Terziev, arguing that the municipal administration has failed in its basic duty to maintain an essential public service. GERB has also floated the idea of transferring Toplofikatsiya to private management. Terziev and his party, Democratic Bulgaria, have pushed back, arguing that the utility&#x27;s ageing infrastructure and accumulated financial problems cannot be solved at the municipal level alone. The mayor has stated that the government has not followed through on the municipality&#x27;s request for €100 million in state support, receiving instead equipment and coordination but no direct financing.</p><p>The available evidence supports a finding of shared responsibility rather than a single point of failure. Toplofikatsiya is a municipal company, but the government&#x27;s direct involvement in emergency management and its rejection of the requested funding means national authorities cannot plausibly stand apart from the crisis. The privatisation proposal, meanwhile, has drawn a pointed warning from Podkrepa leader Dimitar Manolov, who argued that replacing a public monopoly with a private one could result in higher consumer prices and increased pressure on households to convert their heating systems entirely, an expensive undertaking that many Sofia residents could not easily afford.</p><h3>Structural Pressures and the European Dimension</h3><p>The two crises are connected by a common thread: the difficulty of delivering reliable public services and credible economic policy at the same time, in a country where both are under strain. Bulgaria&#x27;s minimum wage increase and pension uprating are being pursued against a backdrop of persistent inflation. Even if the annual rate has eased from recent peaks, households continue to face elevated costs for food, energy, and heating, meaning that nominal income gains can quickly be eroded in real terms. That dynamic is precisely what makes the budget debate politically explosive and what makes the heating crisis feel so acute.</p><p>For European institutions, the fiscal picture carries its own significance. Bulgaria&#x27;s ability to manage its public finances credibly matters not only domestically but in the context of the country&#x27;s convergence trajectory and its ambitions regarding eurozone accession. A budget that combines large social commitments with a deficit above the 3% reference value, at a moment when European fiscal rules are being re-evaluated more broadly, is likely to attract closer scrutiny from Brussels and from bond markets. The Fiscal Council&#x27;s criticism and the opposition&#x27;s consolidation proposals reflect awareness of that external dimension.</p><p>On the heating crisis, the European dimension is different but no less real. Sofia&#x27;s experience illustrates a wider challenge across Central and Eastern Europe: ageing district heating infrastructure that requires substantial capital investment, municipal finances that cannot carry the burden alone, and political structures in which national and local authorities share responsibility in ways that allow each to deflect blame while residents bear the consequences. The unresolved question of whether Toplofikatsiya should be restructured, recapitalised, or privatised will define the terms of Sofia&#x27;s heating supply for years to come. No decision is expected before the winter ends, leaving affected residents to manage as best they can in the meantime.</p>",
+      "keywords": "Bulgaria, 2027 budget, fiscal deficit, minimum wage, pensions, Toplofikatsiya Sofia, heating crisis, Sofia municipality, Democratic Bulgaria, GERB, Podkrepa, cost of living, inflation, public services, eurozone, fiscal consolidation",
+      "sources": "Bulgarian government draft 2027 budget documentation [1]; Sofia Municipal Council reporting on Toplofikatsiya Sofia [2]; Fiscal deficit reference figures cited in parliamentary debate [3]; Fiscal Council and employer organisation statements [4]; Government emergency coordination centre communications [5]; GERB party statements on Sofia municipality [7]; National statistical office inflation data release [8]; Toplofikatsiya substation outage reporting, 8 December [10]",
+      "pubDate": "2026-12-10",
+      "chartData": {
+        "values": [
+          3.5,
+          2.8,
+          3.0
+        ],
+        "labels": [
+          "Government Deficit Target (%)",
+          "Democratic Bulgaria Proposal (%)",
+          "Opposition Ceiling (%)"
+        ]
+      }
+    },
     {
       "id": "article-163fd0b",
       "title": "Dutch Minority Government Faces Twin Test of Political Survival and Cost-of-Living Squeeze",
@@ -17600,6 +17624,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261210-bulgaria",
+      "title": "Bulgaria Faces Twin Crises as Budget Deficit Fears and Sofia Heating Failures… · 10 Dec",
+      "categories": [
+        "cat-5zyoo2c"
+      ],
+      "duration": "9:03",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_10/Bulgaria_Episode_2026_12_10.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 366,
+      "keywords": "Bulgaria, 2027 budget, fiscal deficit, minimum wage, pensions, Toplofikatsiya Sofia, heating crisis, Sofia municipality, Democratic Bulgaria, GERB, Podkrepa, cost of living, inflation, public services, eurozone, fiscal consolidation",
+      "notes": "Bulgaria's government is under pressure from two directions simultaneously: a draft 2027 budget projecting a deficit of 3.5% of GDP has drawn fire from fiscal conservatives and trade unions alike, while thousands of Sofia residents have spent weeks without reliable heating amid repeated breakdowns at the capital's ageing district heating utility. Together, the crises expose a central tension in Bulgarian public life: whether the state can protect citizens from a cost-of-living squeeze when both its finances and its infrastructure are under strain. The disputes carry implications not only for ordinary Bulgarians but for the country's credibility with European institutions and financial markets.",
+      "pubDate": "2026-12-10",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_10/Bulgaria_Episode_2026_12_10.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_10/Bulgaria_Short_2026_12_10.mp4"
+    },
     {
       "id": "episode-20261209-netherlands",
       "title": "Netherlands: Dutch Minority Government Faces Twin Test of Political Survival and… · 09 Dec",
