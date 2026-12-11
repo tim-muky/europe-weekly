@@ -118,6 +118,7 @@ def build_title(ep: dict) -> str:
 # collection's feedUrl matches europe-weekly.eu/podcast-feed.xml.
 APPLE_URL   = "https://podcasts.apple.com/podcast/id1887259406"
 SPOTIFY_URL = "https://open.spotify.com/show/033F48yA1ix56SYyDQ6zc2"
+SUPPORT_URL = "https://ko-fi.com/europeweekly"
 
 
 def build_description(ep: dict, social: dict) -> str:
@@ -130,7 +131,7 @@ def build_description(ep: dict, social: dict) -> str:
         lines.append("")
 
     lines.append(
-        "Europe Weekly is a daily briefing for curious Europeans: every weekday we "
+        "Europe Weekly is a daily briefing for curious Europeans: Monday to Saturday we "
         "cover four European countries, so you can follow the whole continent — "
         "not just your own corner of it.")
     lines.append("")
@@ -150,6 +151,8 @@ def build_description(ep: dict, social: dict) -> str:
     lines.append(
         "\U0001f4e1 Podcast RSS: https://europe-weekly.eu/podcast-feed.xml"
     )
+    lines.append("")
+    lines.append(f"\u2615 Support Europe Weekly: {SUPPORT_URL}")
 
     instagram = social.get("instagram", "").strip()
     x_link    = social.get("x", "").strip()
