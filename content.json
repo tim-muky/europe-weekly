@@ -1,5 +1,5 @@
 {
-  "version": 1796970023466,
+  "version": 1796970438489,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,30 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-fe4baa8",
+      "title": "Austria's Fragile Recovery Leaves Workers Behind as Reform Pact Promises Structural Overhaul",
+      "categories": [
+        "cat-edscj6n"
+      ],
+      "excerpt": "Austria has returned to modest economic growth, but the rebound is failing to lift employment or meaningfully ease the cost of living for ordinary households. At the same time, a proposed federal-provincial-municipal reform pact is raising questions about whether political cooperation can translate into practical improvements in public services, or merely redistribute responsibility without resolving underlying problems.",
+      "body": "<h3>Growth Returns, but Jobs and Prices Tell a Harder Story</h3><p>Austria&#x27;s economy expanded by 0.2 percent quarter-on-quarter in the third quarter of 2026, marking a return to positive territory after a slight contraction in the second quarter. The government has pointed to this trajectory as evidence that the country is moving out of stagnation, with ministers also citing a fall in headline inflation from 3.6 percent in October to a preliminary 3.2 percent in November as a sign that price pressures are gradually easing.</p><p>The picture is considerably less reassuring when viewed from a labour-market perspective. Statistics Austria reported 4,502,400 employed people in the third quarter, a figure down year-on-year, meaning that employment continued to decline even as the economy grew. That divergence between output and hiring is the clearest indicator that Austria&#x27;s recovery remains fragile and unevenly distributed.</p><p>Trade unions and opposition parties have been quick to draw a line between slowing inflation and genuine relief for consumers. A 3.2 percent annual inflation rate still represents prices rising at a pace well above the European Central Bank&#x27;s 2 percent target. The fact that wholesale prices were 8.7 percent higher year-on-year in November adds further complexity: businesses are absorbing significant cost increases, creating conditions in which employer resistance to wage demands intensifies even as workers seek to protect purchasing power. The ongoing dispute in Austria&#x27;s information technology sector is one visible expression of that tension.</p><h3>Reform Pact Promises Cooperation, but Accountability Remains Unclear</h3><p>Alongside the economic data, Austria&#x27;s federal government, provinces and municipalities have reportedly agreed to a coordinated reform framework spanning healthcare, education, energy, public administration and constitutional arrangements. The government&#x27;s stated rationale is that Austria&#x27;s historically divided responsibilities between levels of government have created duplication, delays and a persistent absence of clear accountability when services underperform.</p><p>The political logic of the pact is to replace inter-institutional friction with shared ownership of structural change. Federal, provincial and municipal leaders agreeing on a common framework could, in principle, accelerate decisions on infrastructure and energy that have long been stalled by jurisdictional disputes, while clarifying which tier of government funds and delivers specific services in healthcare and education.</p><p>Scepticism, however, is well founded. The available evidence describes a proposed or reported coordination framework rather than enacted legislation with published funding commitments and measurable deadlines. Opposition lawmakers and municipal representatives have raised concerns that responsibilities may be shifted downward to local authorities without the financing needed to fulfil them. Trade unions have questioned whether administrative reform serves as a code for service reductions, outsourcing or increased workloads for public-sector staff. The central question is not who has signed a framework document, but who pays, who decides and who is held accountable when citizens experience service failures.</p><h3>Outlook: Political Pressure Likely to Build if Recovery Does Not Broaden</h3><p>Austria&#x27;s near-term trajectory will be shaped by whether GDP growth strengthens enough to reverse the decline in employment and whether inflation continues to moderate toward levels that households can absorb without real wage erosion. Official forecasts suggest improvement is possible in the period ahead, but forecasts have yet to become household-level outcomes. If employment continues to weaken despite positive quarterly growth figures, demand for more direct government intervention in labour markets and wage setting is likely to intensify.</p><p>The reform pact represents a potentially significant political development, but its credibility will be determined by legislative follow-through rather than the announcement itself. Austrians have experienced years of frustration with fragmented bureaucracy and unclear responsibilities, according to analysts familiar with the country&#x27;s federal structure. Public confidence in the initiative will depend on visible service improvements within a reasonable timeframe, not on the existence of an intergovernmental agreement.</p><p>Austria&#x27;s experience carries relevance well beyond its borders. For the broader European Union, the country illustrates a problem common to several member states: headline economic recovery metrics can stabilise before citizens feel materially better off, and the resulting political frustration can be difficult to manage. Its attempt to rationalise divided governmental responsibilities is equally instructive for EU peers grappling with decentralised authority over key public services. If the pact produces clear accountabilities and reliable financing, it may offer a replicable model. If it produces new committees and blurred responsibilities, it will add weight to the growing body of evidence that institutional cooperation is easier to announce than to deliver.</p>",
+      "keywords": "Austria, economic recovery, GDP, employment, inflation, labour market, wage negotiations, federal reform, provincial government, municipal government, public services, healthcare, education, European Union, fiscal federalism",
+      "sources": "Statistics Austria, GDP and employment data, Q3 2026; Statistics Austria, Consumer Price Index, October and November 2026 (preliminary); Statistics Austria, Wholesale Price Index, November 2026; Austrian federal government communications on the Partnership for Reforms framework (secondary report, unconfirmed by official legislative sources)",
+      "pubDate": "2026-12-11",
+      "chartData": {
+        "values": [
+          0.2,
+          3.2,
+          8.7
+        ],
+        "labels": [
+          "GDP Growth Q3 2026 (% QoQ)",
+          "Consumer Inflation Nov 2026 (% YoY)",
+          "Wholesale Prices Nov 2026 (% YoY)"
+        ]
+      }
+    },
     {
       "id": "article-99602a5",
       "title": "Hungary's New Government Faces Twin Tests of Fiscal Discipline and Energy Sovereignty",
@@ -17774,6 +17798,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261211-austria",
+      "title": "Austria's Fragile Recovery Leaves Workers Behind · 11 Dec",
+      "categories": [
+        "cat-edscj6n"
+      ],
+      "duration": "8:49",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_11/Austria_Episode_2026_12_11.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 373,
+      "keywords": "Austria, economic recovery, GDP, employment, inflation, labour market, wage negotiations, federal reform, provincial government, municipal government, public services, healthcare, education, European Union, fiscal federalism",
+      "notes": "Austria has returned to modest economic growth, but the rebound is failing to lift employment or meaningfully ease the cost of living for ordinary households. At the same time, a proposed federal-provincial-municipal reform pact is raising questions about whether political cooperation can translate into practical improvements in public services, or merely redistribute responsibility without resolving underlying problems.",
+      "pubDate": "2026-12-11",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_11/Austria_Episode_2026_12_11.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_11/Austria_ShortIllustrated_2026_12_11.mp4"
+    },
     {
       "id": "episode-20261211-hungary",
       "title": "Hungary's New Government Faces Twin Tests of Fiscal Discipline and Energy… · 11 Dec",
