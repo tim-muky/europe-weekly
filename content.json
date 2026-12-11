@@ -1,5 +1,5 @@
 {
-  "version": 1796969558638,
+  "version": 1796970023466,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,32 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-99602a5",
+      "title": "Hungary's New Government Faces Twin Tests of Fiscal Discipline and Energy Sovereignty",
+      "categories": [
+        "cat-no95m3z"
+      ],
+      "excerpt": "Prime Minister Péter Magyar's administration is attempting a sweeping economic reset, combining a state-led investment programme with a fundamental review of Hungary's Russian-backed nuclear expansion at Paks II. Both ambitions collide with the same hard constraint: a government deficit running well above European Union limits. The outcome will shape not only Hungarian living standards but also how Central Europe navigates the competing pulls of Russian energy ties, Chinese industrial capital, and EU fiscal rules.",
+      "body": "<h3>A &quot;New Deal&quot; With an Old Problem: Too Little Fiscal Room</h3><p>The centrepiece of Magyar&#x27;s economic programme is a proposed &quot;Hungarian New Deal,&quot; intended to channel public money, EU structural funds, and potentially household savings into infrastructure, housing, green energy, and industrial jobs by 2027. The plan represents a deliberate turn toward interventionist economics, framing the state as the principal architect of a growth revival after years of sluggish expansion.</p><p>The government&#x27;s diagnosis has genuine support in the data. Hungary&#x27;s economy has underperformed relative to regional peers, and investment gaps in infrastructure and housing are widely acknowledged. The recent announcement by Chinese electric-vehicle manufacturer BYD that it will expand its Komárom bus factory and deepen cooperation with local Hungarian suppliers gives the government a tangible example of industrial momentum. Meanwhile, the statutory minimum wage is set to rise by 7.5 percent, from HUF 322,800 to HUF 347,000, with accompanying tax relief aimed at increasing disposable income for lower-paid workers.</p><p>Yet critics argue that the fiscal starting point makes an expansive spending drive difficult to justify. According to Eurostat, Hungary recorded a government deficit of 4.7 percent of GDP in 2025, following deficits of 5.1 percent in 2024 and 7.0 percent in 2023. All three figures breach the EU&#x27;s 3 percent reference value by a significant margin. Opposition voices and independent economists warn that routing public and household savings through state-controlled investment vehicles could shift financial risk onto citizens while doing little to improve underlying productivity. Trade unions have added a further note of caution, recommending an additional 5 percent general salary increase for financially stable private companies, though this remains advisory rather than binding, and argue that headline wage gains may be eroded by persistent price pressures, housing costs, and strained public services.</p><h3>Paks II Under Review: Energy Security Meets Geopolitical Risk</h3><p>Alongside the economic reset, the government has announced a formal review of the Paks II nuclear expansion, a project backed by Russia&#x27;s state nuclear company Rosatom and estimated to cost approximately 12.5 billion euros. A final decision has been deferred until at least 2027. Energy Minister István Kapitány has stated that Hungary now has a broader range of options, including renewables and battery storage, while maintaining that nuclear power will remain part of the country&#x27;s long-term energy mix.</p><p>The reassessment is strategically defensible. The original Paks II agreement was concluded in a markedly different geopolitical environment, before Russia&#x27;s full-scale invasion of Ukraine reshaped European energy calculations. Existing reactors at the Paks site are expected to remain operational into the 2050s, meaning a delay or redesign of the expansion does not immediately compromise baseload capacity. Proponents of the review argue it also gives Hungary greater leverage to negotiate costs, assess construction timelines honestly, and reduce its exposure to a single foreign supplier at a time of heightened sanctions risk.</p><p>Rosatom and domestic supporters of the project have pushed back sharply. The Russian company has stated that Hungary lacks legal grounds to abandon the contract and has signalled the possibility of substantial financial penalties. Supporters also argue that nuclear power offers reliable, low-carbon generation at a scale that intermittent renewables cannot yet replicate without major grid and storage investment, and that affordable electricity is essential for the energy-intensive battery and electric-vehicle manufacturing Hungary is actively courting. The government&#x27;s own fiscal constraints complicate the picture further: with the deficit at 4.7 percent of GDP, any decision to continue, cancel, or redesign Paks II must demonstrate credible financing and a clear assessment of long-term returns to public funds.</p><h3>A Difficult Transition With EU-Wide Implications</h3><p>Taken together, the New Deal and the Paks II review represent something more specific than a simple change of political direction. They reflect an attempt to transition away from the model that defined Viktor Orbán&#x27;s governments, one anchored in centralised state control, privileged ties with Moscow for energy, and large-scale foreign industrial investment with limited domestic linkages, toward a model that retains state activism but promises greater accountability, diversification, and strategic autonomy. Whether that transition is achievable at current deficit levels, and without triggering legal or financial penalties on Paks II, is the central question hanging over Magyar&#x27;s first term.</p><p>The public mood, according to analysts tracking Hungarian opinion, is best described as cautiously watchful rather than enthusiastic. Higher wages and visible investment projects are welcome, but years of fiscal turbulence, elevated household costs, and exposure to geopolitical shocks have left citizens more inclined toward skepticism than celebration. The BYD expansion and the wage agreement offer the government positive near-term narratives, but structural improvements in productivity, public services, and energy affordability will take longer to materialise.</p><p>Beyond Hungary&#x27;s borders, the dual test carries broader significance. Brussels will watch closely to see whether a member state already under fiscal surveillance can sustain an investment-led recovery without deepening its debt trajectory. Central European neighbours and EU energy policymakers are equally attentive to how Budapest resolves the Paks II question, since the outcome will shape regional debates over Russian nuclear technology, Chinese industrial capital, and the balance between energy security and decarbonisation. The next major milestones, the 2027 deadline for the New Deal&#x27;s launch and the deferred Paks II decision, will determine whether Hungary&#x27;s reset produces durable growth or simply a new cycle of overcommitment and correction.</p>",
+      "keywords": "Hungary, Péter Magyar, Hungarian New Deal, Paks II, energy security, Rosatom, BYD, fiscal deficit, EU fiscal rules, Central Europe, nuclear energy, industrial policy, minimum wage, Eurostat, economic reset",
+      "sources": "Eurostat, government deficit and debt data, 2023–2025; Hungarian government ministerial statements on the Hungarian New Deal and BYD investment expansion; Energy Minister István Kapitány, statements on Paks II review and renewables options; Rosatom, statements on contractual obligations and penalty warnings; Hungarian employer and trade union joint wage recommendation, 2025; Hungarian minimum wage legislation, effective 2025",
+      "pubDate": "2026-12-11",
+      "chartData": {
+        "values": [
+          7.0,
+          5.1,
+          4.7,
+          3.0
+        ],
+        "labels": [
+          "Hungary Deficit 2023",
+          "Hungary Deficit 2024",
+          "Hungary Deficit 2025",
+          "EU Reference Value"
+        ]
+      }
+    },
     {
       "id": "article-56d5aea",
       "title": "Slovakia's Fiscal Gamble: Tax Cuts, Pension Promises, and the Cost of Weak Growth",
@@ -17748,6 +17774,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261211-hungary",
+      "title": "Hungary's New Government Faces Twin Tests of Fiscal Discipline and Energy… · 11 Dec",
+      "categories": [
+        "cat-no95m3z"
+      ],
+      "duration": "8:22",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_11/Hungary_Episode_2026_12_11.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 372,
+      "keywords": "Hungary, Péter Magyar, Hungarian New Deal, Paks II, energy security, Rosatom, BYD, fiscal deficit, EU fiscal rules, Central Europe, nuclear energy, industrial policy, minimum wage, Eurostat, economic reset",
+      "notes": "Prime Minister Péter Magyar's administration is attempting a sweeping economic reset, combining a state-led investment programme with a fundamental review of Hungary's Russian-backed nuclear expansion at Paks II. Both ambitions collide with the same hard constraint: a government deficit running well above European Union limits. The outcome will shape not only Hungarian living standards but also how Central Europe navigates the competing pulls of Russian energy ties, Chinese industrial capital, and EU fiscal rules.",
+      "pubDate": "2026-12-11",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_11/Hungary_Episode_2026_12_11.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_11/Hungary_ShortIllustrated_2026_12_11.mp4"
+    },
     {
       "id": "episode-20261211-slovakia",
       "title": "Slovakia's Fiscal Gamble: Tax Cuts, Pension Promises · 11 Dec",
