@@ -1,5 +1,5 @@
 {
-  "version": 1796969113392,
+  "version": 1796969558638,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,32 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-56d5aea",
+      "title": "Slovakia's Fiscal Gamble: Tax Cuts, Pension Promises, and the Cost of Weak Growth",
+      "categories": [
+        "cat-lqlzgi3"
+      ],
+      "excerpt": "Slovakia's government is trying to close a widening budget deficit while simultaneously scrapping a contentious transaction tax and accelerating pension payments — a combination that critics say prioritises electoral appeal over fiscal credibility. With the Slovak National Bank projecting growth of just 0.5% in 2026 and a deficit approaching 4.5% of GDP, the room for manoeuvre is narrow. The choices Bratislava makes in the coming months will affect household finances, business confidence, and Slovakia's standing within the European Union.",
+      "body": "<h3>A €450 Million Question at the Heart of Slovak Fiscal Policy</h3><p>Slovakia&#x27;s parliament has approved the abolition of a bank and business transaction tax, taking effect from 2028, in a decision the finance ministry estimates will remove roughly 450 million euros in annual revenue. At the same time, the government is pushing for an accelerated payment of the so-called 13th pension — a supplementary benefit for retirees — framing the two measures together as relief for businesses burdened by unnecessary costs and for pensioners squeezed by elevated living expenses.</p><p>The government argues the transaction tax has suppressed investment and hurt liquidity across the corporate and banking sectors. Its removal, ministers say, is a pro-growth move that could improve competitiveness and attract capital. The 13th pension, meanwhile, is presented as proof that fiscal consolidation will not fall disproportionately on the most vulnerable.</p><p>Opposition parties are not persuaded. They acknowledge the transaction tax is unpopular but argue that abolishing it without a credible replacement revenue source amounts to fiscal irresponsibility. Critics describe the package as a politically convenient combination of targeted generosity for key voter groups alongside pain distributed more broadly through higher contributions and reduced public services — timed, they note, with elections in view.</p><h3>The National Bank&#x27;s Warning: Fragile Finances, Downside Risks</h3><p>The opposition&#x27;s arithmetic finds support in independent assessments. The Slovak National Bank projects a 2026 fiscal deficit in the range of 4.3 to 4.5% of GDP, with public debt currently around 63% of GDP and on a path to exceed 65% by 2028 absent additional consolidation measures. These are not figures that leave much margin for a large unfinanced revenue loss.</p><p>Economic growth offers little cushion. The central bank expects the economy to expand by approximately 0.5% in 2026, a pace at which tax receipts grow slowly and spending pressures are difficult to contain. The National Bank has stated that consolidation itself is acting as a drag on demand, creating a bind in which the medicine of deficit reduction simultaneously slows the recovery it is meant to enable.</p><p>Inflation has moderated — harmonised consumer price growth stood at around 2.2% year on year as of late 2026, according to Eurostat-linked data — but that figure describes a slower rate of increase, not a reversal of the price rises that accumulated during earlier energy shocks. Slovak households continue to feel the weight of that accumulated cost, even as headline numbers improve, and the National Bank has flagged ongoing upside risks to the inflation outlook.</p><h3>Energy Dependence and EU Alignment: A Second Front of Uncertainty</h3><p>Underlying both the fiscal and growth debates is a deeper structural question about Slovakia&#x27;s energy strategy and its relationship with Brussels. The government has defended continued access to Russian gas and investment in nuclear power as practical necessities for a small, energy-intensive economy, arguing that a rapid shift away from established supply chains would raise household heating bills and accelerate deindustrialisation in an already-fragile manufacturing sector.</p><p>The opposition frames that position differently, arguing that reliance on a single geopolitical supplier creates strategic vulnerability that no short-term cost saving can justify. Its broader case is that Slovakia&#x27;s long-term competitiveness depends more on access to European investment, clean technology, and integrated markets than on preserving low-cost fossil fuel arrangements that the rest of the EU is moving away from.</p><p>Neither argument is definitively resolved by the available evidence. The Slovak National Bank attributes the country&#x27;s weak growth not primarily to energy policy choices but to a combination of subdued external demand, fiscal consolidation dampening domestic consumption, and deteriorating industrial competitiveness across the board. That diagnosis suggests the energy debate, while politically charged and genuinely consequential for households and industry, is one dimension of a broader structural challenge that neither side has fully answered. For the wider EU, Slovakia&#x27;s position on Russian energy supplies, common sanctions, and climate investment has implications that extend well beyond Bratislava — touching the political cohesion of the bloc at a moment when that cohesion is already under strain.</p><h3>Outlook: Hard Choices Deferred or Decisions in the Making</h3><p>The coming months will test whether the government can present a consolidated budget framework that satisfies both domestic political demands and the expectations of EU fiscal rules. The 450-million-euro revenue gap left by the transaction tax abolition will need to be addressed, either through identified alternative revenues, structural spending reductions, or a revision of the consolidation timeline — each of which carries its own political and economic costs.</p><p>Public mood, according to analysts tracking the debate, is best described as angry and resigned among businesses that resented the transaction tax but are sceptical of the government&#x27;s overall economic coherence, and anxious among households caught between still-elevated prices, potential cuts to public services, and an energy debate framed increasingly in the language of geopolitical risk rather than household budgets.</p><p>The central question heading into the next electoral cycle is whether Slovakia is pursuing a coherent medium-term economic strategy — one that links fiscal consolidation, growth, energy security, and EU alignment into a sustainable whole — or whether it is sequencing popular measures now and deferring the hardest choices until after voters have been consulted. The Slovak National Bank&#x27;s projections suggest the fiscal arithmetic will not wait.</p>",
+      "keywords": "Slovakia, fiscal consolidation, transaction tax, 13th pension, Slovak National Bank, budget deficit, GDP growth, Russian gas, energy security, EU alignment, inflation, public debt, Bratislava, European Union, economic competitiveness",
+      "sources": "Slovak National Bank macroeconomic projections 2026 (deficit, debt, growth outlook);Slovak National Bank monetary policy assessments (inflation risks and consolidation drag);Slovak public media reporting on finance ministry transaction tax revenue estimate (€450 million);Eurostat-linked harmonised inflation data for Slovakia, November 2026 (2.2% year on year)",
+      "pubDate": "2026-12-11",
+      "chartData": {
+        "values": [
+          4.4,
+          0.5,
+          63.0,
+          2.2
+        ],
+        "labels": [
+          "Projected Deficit % GDP 2026",
+          "GDP Growth % 2026",
+          "Public Debt % GDP",
+          "Harmonised Inflation % Nov 2026"
+        ]
+      }
+    },
     {
       "id": "article-76cedcd",
       "title": "Czech Government Faces Twin Test as Fiscal Squeeze Meets Defence Disarray",
@@ -17722,6 +17748,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261211-slovakia",
+      "title": "Slovakia's Fiscal Gamble: Tax Cuts, Pension Promises · 11 Dec",
+      "categories": [
+        "cat-lqlzgi3"
+      ],
+      "duration": "8:13",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_11/Slovakia_Episode_2026_12_11.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 371,
+      "keywords": "Slovakia, fiscal consolidation, transaction tax, 13th pension, Slovak National Bank, budget deficit, GDP growth, Russian gas, energy security, EU alignment, inflation, public debt, Bratislava, European Union, economic competitiveness",
+      "notes": "Slovakia's government is trying to close a widening budget deficit while simultaneously scrapping a contentious transaction tax and accelerating pension payments — a combination that critics say prioritises electoral appeal over fiscal credibility. With the Slovak National Bank projecting growth of just 0.5% in 2026 and a deficit approaching 4.5% of GDP, the room for manoeuvre is narrow. The choices Bratislava makes in the coming months will affect household finances, business confidence, and Slovakia's standing within the European Union.",
+      "pubDate": "2026-12-11",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_11/Slovakia_Episode_2026_12_11.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_11/Slovakia_Short_2026_12_11.mp4"
+    },
     {
       "id": "episode-20261211-czechia",
       "title": "Czechia: Czech Government Faces Twin Test as Fiscal Squeeze Meets Defence Disarray · 11 Dec",
