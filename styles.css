@@ -1484,3 +1484,12 @@ html[data-theme="light"] .progress-track      { background: #c5daea; }
 html[data-theme="light"] .article-preview     { background: #fff; }
 html[data-theme="light"] canvas               { filter: none; }
 
+
+/* ===== SUPPORT (Ko-fi) ===== */
+.footer-support { font-weight: 700; margin-right: auto; white-space: nowrap; }
+.episode-support {           /* sits on the blue player panel in both themes */
+  margin: 12px 0 14px;
+  font-size: 0.92rem;
+  color: #dbe7f0;
+}
+.episode-support a { color: inherit; font-weight: 700; text-decoration: underline; }

@@ -437,6 +437,40 @@ function renderFooter(data) {
   socialEl.innerHTML = links.join('');
 }
 
+// ── SUPPORT (Ko-fi) ───────────────────────────
+// One place for the support link on every page: home nav, the hamburger menu
+// on inner pages, and the footer. The episode page adds a line under the
+// player (see initEpisodePage).
+
+const SUPPORT_URL = 'https://ko-fi.com/europeweekly';
+
+function _supportLink(cls, text) {
+  const a = document.createElement('a');
+  a.href = SUPPORT_URL;
+  a.target = '_blank';
+  a.rel = 'noopener';
+  a.className = cls;
+  a.textContent = text;
+  return a;
+}
+
+function addSupportLinks() {
+  if (document.body?.classList.contains('admin-page')) return;
+  const nav = document.querySelector('.site-header .nav-links');
+  if (nav && !nav.querySelector('.nav-support'))
+    nav.appendChild(_supportLink('nav-main-link nav-support', 'SUPPORT'));
+  const menu = document.getElementById('main-menu-dropdown');
+  if (menu && !menu.querySelector('.nav-support'))
+    menu.appendChild(_supportLink('nav-support', 'SUPPORT'));
+  const footer = document.querySelector('.site-footer');
+  if (footer && !footer.querySelector('.footer-support'))
+    footer.insertBefore(_supportLink('footer-support', '☕ Support Europe Weekly'),
+                        footer.firstChild);
+}
+
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', addSupportLinks);
+else addSupportLinks();
+
 // ── BAR CHART ─────────────────────────────────
 
 function drawBarChart(canvasId, values, labels) {
@@ -1002,7 +1036,17 @@ async function initEpisodePage() {
   }
 
   const wrap = document.getElementById('episode-player-wrap');
-  if (wrap) { wrap.innerHTML = playerHTML('ep-single-'); initPlayer(ep.duration, 'ep-single-', ep.audioUrl); }
+  if (wrap) {
+    wrap.innerHTML = playerHTML('ep-single-'); initPlayer(ep.duration, 'ep-single-', ep.audioUrl);
+    if (!document.querySelector('.episode-support')) {
+      const p = document.createElement('p');
+      p.className = 'episode-support';
+      p.append('Europe Weekly is independent. If it’s useful to you, ');
+      p.appendChild(_supportLink('', '☕ support it on Ko-fi'));
+      p.append('.');
+      wrap.after(p);
+    }
+  }
 
   const kwEl = document.getElementById('episode-keywords');
   if (kwEl) {

@@ -78,6 +78,13 @@ def escape_xml(text: str) -> str:
     )
 
 
+# Support link: the <podcast:funding> tag for apps that show a button, and a
+# line in every episode's notes for Apple Podcasts and Spotify, which ignore it.
+SUPPORT_URL  = "https://ko-fi.com/europeweekly"
+SUPPORT_LINE = ("\n\nEurope Weekly is independent. If it's useful to you, "
+                f"you can support it on Ko-fi: {SUPPORT_URL}")
+
+
 def generate_rss(data: dict) -> str:
     settings = data.get("settings", {})
     pod = settings.get("podcast", {})
@@ -125,6 +132,8 @@ def generate_rss(data: dict) -> str:
         f"    <author>{email} ({escape_xml(title)})</author>",
         f"    <managingEditor>{email} ({escape_xml(title)})</managingEditor>",
         f"    <podcast:guid>{show_guid()}</podcast:guid>",
+        # Podcasting 2.0 support button (Podcast Addict, Fountain, Podverse …)
+        f'    <podcast:funding url="{SUPPORT_URL}">Support Europe Weekly</podcast:funding>',
         "    <itunes:type>episodic</itunes:type>",
         f'    <itunes:category text="{escape_xml(category)}">',
         '      <itunes:category text="Politics"/>',
@@ -153,7 +162,7 @@ def generate_rss(data: dict) -> str:
         lines += [
             "    <item>",
             f"      <title>{escape_xml(ep.get('title', ''))}</title>",
-            f"      <description>{escape_xml(notes or ep.get('title', ''))}</description>",
+            f"      <description>{escape_xml((notes or ep.get('title', '')) + SUPPORT_LINE)}</description>",
             f'      <enclosure url="{tracked}" length="{size}" type="audio/mpeg"/>',
             f"      <guid isPermaLink=\"false\">{ep['id']}</guid>",
             f"      <pubDate>{pub}</pubDate>",
