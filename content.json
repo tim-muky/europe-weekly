@@ -1,5 +1,5 @@
 {
-  "version": 1796882921691,
+  "version": 1796969113392,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,30 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-76cedcd",
+      "title": "Czech Government Faces Twin Test as Fiscal Squeeze Meets Defence Disarray",
+      "categories": [
+        "cat-p4f2tu7"
+      ],
+      "excerpt": "The Czech government is simultaneously navigating a contested fiscal-consolidation package and a public confrontation between President Petr Pavel and Defence Minister Jaromír Zůna that has exposed fault lines within the ruling coalition. Both crises carry consequences beyond domestic politics, touching on household living standards, NATO credibility and Czechia's role as a supporter of Ukraine. The disputes together reveal a government straining to demonstrate competence at home while maintaining trust abroad.",
+      "body": "<h3>A Fiscal Promise and Its Discontents</h3><p>The Czech government is pressing ahead with a fiscal-consolidation agenda it says will improve state finances by more than 100 billion Czech crowns by 2028, framing the effort as a necessary correction after years of deficit spending. Among the measures under discussion is a temporary extraordinary levy on oil refining, presented by ministers as a targeted contribution from an industry operating under unusually favourable conditions rather than a general tax rise. Officials argue that tighter fiscal discipline will reduce borrowing costs, protect the economy from external shocks and create space for future investment.</p><p>The macroeconomic backdrop offers the government some shelter. Czech GDP grew by 1.7 percent in 2026, according to available data, and the central bank recorded annual inflation of 2.4 percent in November, unchanged from October. Ministers are likely to cite those figures as evidence that the economy is on a stable footing and that consolidation can proceed without endangering recovery. That argument is economically plausible, but central bank data complicates the simpler narrative: core inflation, which strips out volatile items such as fuel, rose from 3.1 percent to 3.3 percent in the same period, suggesting that underlying domestic price pressures have not disappeared.</p><p>Opposition parties and trade unions are pushing back with a sharper message. Critics argue the package shifts the burden onto consumers and taxpayers rather than addressing inefficiencies in public spending or structural weaknesses in productivity. Union leaders are expected to focus less on the headline inflation figure and more on what years of elevated prices have done to purchasing power, particularly in housing, services and energy. The distinction matters politically: disinflation means prices are rising more slowly, not that they have fallen. For many households, the economy still feels expensive, and no macroeconomic statistic is likely to change that perception quickly.</p><h3>Pavel Takes Aim at the Defence Ministry</h3><p>While the fiscal debate plays out in parliamentary committees and union halls, a sharper and more volatile conflict has erupted at the intersection of the presidency, the prime minister&#x27;s office and the defence portfolio. President Petr Pavel publicly criticised Defence Minister Jaromír Zůna, accusing him of damaging the ministry and weakening trust within the armed forces. Reports indicate the dispute centred on the handling of senior military personnel and the management of the army chief&#x27;s planned visit to Ukraine, though the precise sequence of events remains contested.</p><p>Pavel&#x27;s standing lends his criticism unusual weight. As a former senior NATO military leader, he is considered an authoritative voice on the operational requirements of a defence ministry, and his argument that political interference can damage military credibility resonates within alliance circles. His broader point is that Czechia cannot credibly present itself as a reliable NATO member and consistent supporter of Ukraine if its defence establishment is visibly divided. For European partners watching Czech policy, the optics of an open presidential rebuke directed at a serving defence minister are difficult to ignore.</p><p>Prime Minister Andrej Babiš responded with criticism of Zůna but stopped short of dismissal, while SPD leader Tomio Okamura flatly rejected any suggestion that the minister should be removed. Zůna and his coalition backers argue that elected governments, not presidents or military hierarchies, must set defence policy, and they portray Pavel&#x27;s intervention as an overreach by an unelected head of state. That constitutional argument has merit as far as it goes, but it does not resolve the practical question of whether the ministry is functioning effectively. What the available evidence does not yet establish is whether Zůna&#x27;s decisions objectively harmed national security or whether the dispute constitutes a constitutional crisis, as opposed to a serious management failure.</p><h3>Coalition Stability and Geopolitical Stakes</h3><p>Taken together, the two crises expose the central dilemma facing the Czech government as it moves toward the next political cycle. The fiscal package demands that citizens accept limited short-term pain in exchange for the promise of a sounder long-term budget, a trade-off that is difficult to sell when household pressures remain real and when the savings have not yet been independently and publicly costed. The defence dispute demands that the coalition demonstrate it can manage a sensitive portfolio while remaining a credible partner within NATO and toward Ukraine, something harder to achieve when senior figures within the government are openly contradicting one another.</p><p>For the broader European Union, Czechia&#x27;s difficulties are not purely domestic. The country is a significant manufacturing economy embedded in European supply chains, and its fiscal trajectory affects its ability to meet EU fiscal rules and absorb future shocks. Its defence posture matters to partners who depend on Central European reliability within NATO and to the collective effort supporting Ukraine. A prolonged dispute over ministerial competence or a consolidation package that loses political legitimacy could have ripple effects beyond Prague.</p><p>The immediate calendar will test both fronts. The fiscal measures will need to clear parliament, where opposition resistance and coalition arithmetic could force modifications. On defence, Zůna&#x27;s position in cabinet appears fragile but not yet untenable, and the question of whether Babiš moves to replace him or allows the standoff to drag on will shape both coalition dynamics and the government&#x27;s credibility on security. For citizens already resigned to the slow grind of high living costs, the spectacle of a government divided over national defence is unlikely to improve confidence. The next weeks will reveal whether the coalition can contain both pressures or whether one of them gives way first.</p>",
+      "keywords": "Czech Republic, fiscal consolidation, Petr Pavel, Jaromír Zůna, defence policy, NATO, Ukraine, inflation, Czech economy, coalition politics, SPD, Andrej Babiš, cost of living, EU fiscal rules, Central Europe",
+      "sources": "Radio Prague International, reporting on Pavel criticism of Zůna and Babiš response; Czech National Bank, November inflation data including core inflation figures; Coalition and SPD statements on ministerial accountability; Government fiscal-consolidation programme documentation; Reports on army chief Ukraine visit dispute",
+      "pubDate": "2026-12-11",
+      "chartData": {
+        "values": [
+          2.4,
+          3.3,
+          1.7
+        ],
+        "labels": [
+          "Headline Inflation Nov (%)",
+          "Core Inflation Nov (%)",
+          "GDP Growth 2026 (%)"
+        ]
+      }
+    },
     {
       "id": "article-6e1f7b9",
       "title": "Croatia's Growth Dividend Fails to Reach Households as Plenković Faces Political Wear",
@@ -17698,6 +17722,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261211-czechia",
+      "title": "Czechia: Czech Government Faces Twin Test as Fiscal Squeeze Meets Defence Disarray · 11 Dec",
+      "categories": [
+        "cat-p4f2tu7"
+      ],
+      "duration": "8:53",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_11/Czechia_Episode_2026_12_11.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 370,
+      "keywords": "Czech Republic, fiscal consolidation, Petr Pavel, Jaromír Zůna, defence policy, NATO, Ukraine, inflation, Czech economy, coalition politics, SPD, Andrej Babiš, cost of living, EU fiscal rules, Central Europe",
+      "notes": "The Czech government is simultaneously navigating a contested fiscal-consolidation package and a public confrontation between President Petr Pavel and Defence Minister Jaromír Zůna that has exposed fault lines within the ruling coalition. Both crises carry consequences beyond domestic politics, touching on household living standards, NATO credibility and Czechia's role as a supporter of Ukraine. The disputes together reveal a government straining to demonstrate competence at home while maintaining trust abroad.",
+      "pubDate": "2026-12-11",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_11/Czechia_Episode_2026_12_11.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_11/Czechia_Short_2026_12_11.mp4"
+    },
     {
       "id": "episode-20261210-croatia",
       "title": "Croatia's Growth Dividend Fails to Reach Households · 10 Dec",
