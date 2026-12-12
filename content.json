@@ -1,5 +1,5 @@
 {
-  "version": 1797055994314,
+  "version": 1797056392118,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,30 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-01ebca2",
+      "title": "Lithuania Faces Twin Tests on Fiscal Discipline and Labour Migration Ahead of EU Council Presidency",
+      "categories": [
+        "cat-oifdqv9"
+      ],
+      "excerpt": "Lithuania's parliament has postponed a critical budget vote as a projected deficit threatens to breach EU limits, while a parallel dispute over foreign-worker quotas has exposed deep divisions over migration and wages. Both debates will shape how Vilnius presents itself when it assumes the EU Council presidency in the first half of 2027. The government argues that tax increases and higher labour quotas are unavoidable; critics say both measures carry economic and social risks that have not been adequately addressed.",
+      "body": "<h3>A Postponed Budget and a Growing Deficit</h3><p>Lithuania&#x27;s parliament failed to pass a final budget on schedule after lawmakers could not resolve disagreements over proposed tax measures and the trajectory of public borrowing. The government&#x27;s draft projects a deficit of 3.8 percent of GDP and public debt of 48.2 percent of GDP, figures that already represent a significant deterioration from recent years. The European Commission, however, forecasts an even steeper deficit of 4.3 percent in 2027, rising to 5.1 percent in 2028, suggesting the fiscal pressure may be more severe than the government&#x27;s own projections acknowledge.</p><p>The numbers place Lithuania in uncomfortable territory without yet triggering a formal EU response. Public debt at 48.2 percent of GDP remains well below the EU&#x27;s 60 percent reference value, and the Commission has not launched an excessive-deficit procedure. Nevertheless, the direction of travel is clear and politically sensitive, particularly as Lithuania prepares to chair the EU Council. A government that arrives in Brussels promoting European competitiveness and fiscal resilience while managing a widening domestic deficit risks undermining its own credibility as a presidency host.</p><p>The sharpest business opposition has focused on a proposed windfall tax. The head of Orlen Lietuva, a major refinery operator, warned that such a levy could threaten the company&#x27;s solvency and trigger mass layoffs. Independent economists and the government have not confirmed those projections, and the warning should be read as a contested forecast rather than a verified outcome. Even so, the episode illustrates the political difficulty of raising revenue in a small, open economy where large employers carry considerable weight in public debate.</p><h3>The Quota Battle: Labour Shortages Meet Migration Politics</h3><p>Simultaneously, Lithuania&#x27;s government approved an increase in the annual quota for workers from outside the European Union, setting the 2027 ceiling at 25,500, up from 24,700 in 2026 and above an initial proposal of 24,400. The decision has crystallised a broader dispute about whether Lithuania is managing migration as a policy tool or ceding control over its labour market to employer demand.</p><p>The government&#x27;s case rests on a concrete data point: the 2026 quota was exhausted on September 7, weeks before the end of the year. That early depletion indicates that employer demand for non-EU workers outstripped the permitted supply, providing the clearest available evidence of a genuine labour shortage. Advocates of a higher quota argue that demographic decline and decades of emigration have reduced the domestic workforce to the point where many sectors cannot fill vacancies locally, and that restricting labour supply would slow growth, delay projects and push up costs for consumers.</p><p>Conservative opponents counter that the quota expansion treats migration as a substitute for the more demanding work of raising wages, improving training and activating underemployed segments of Lithuania&#x27;s existing workforce. They argue that a ceiling of 24,400 would have been more appropriate, and they raise concerns about housing pressure, public service capacity and long-term social cohesion. The evidence supports the existence of labour-market pressure, but it does not by itself determine whether 25,500 is the right number, nor does it resolve whether employers have genuinely exhausted domestic recruitment options before turning to non-EU candidates.</p><h3>Converging Pressures and the Presidency Dimension</h3><p>What links the budget dispute and the quota fight is a common underlying question: who bears the costs of sustaining Lithuania&#x27;s economic and security model, and who provides the labour needed to maintain it. The government faces a situation in which rising defence expenditure, an ageing workforce and EU fiscal rules are all pressing simultaneously, leaving little room to avoid difficult choices on either taxation or spending.</p><p>That context matters beyond Lithuania&#x27;s borders. During its EU Council presidency in the first half of 2027, Vilnius has indicated it will prioritise competitiveness, migration management, social security, resilience and European security. Those themes map almost exactly onto the domestic disputes now playing out in parliament and in employer associations. Lithuania will be expected to broker agreements among member states on the very questions it has not yet resolved at home, a tension that diplomats and observers are likely to notice.</p><p>In the near term, parliament must return to the budget and reach a final decision, while the quota figure will take effect as set unless a legal challenge succeeds. For Lithuanian households and businesses, the practical stakes are immediate: whether fiscal adjustment arrives through higher taxes, reduced services or slower wage growth, or through some combination of all three, will determine living standards over the next two to three years. The political temperature in Vilnius is anxious rather than panicked, but with the presidency clock already running, the window for orderly resolution is narrowing.</p>",
+      "keywords": "Lithuania, EU Council presidency, budget deficit, fiscal policy, windfall tax, foreign worker quota, labour migration, Orlen Lietuva, European Commission, Vilnius, labour shortages, public debt, EU fiscal rules, migration politics, defence spending",
+      "sources": "European Commission fiscal forecast for Lithuania, 2025; Lithuanian parliament budget proceedings, 2025; Orlen Lietuva statement on windfall taxation; Lithuanian government decree on 2027 non-EU worker quota; Lithuanian EU Council Presidency programme priorities, 2026–2027",
+      "pubDate": "2026-12-12",
+      "chartData": {
+        "values": [
+          1.8,
+          4.3,
+          5.1
+        ],
+        "labels": [
+          "2025 Deficit (% GDP)",
+          "2027 EC Forecast (% GDP)",
+          "2028 EC Forecast (% GDP)"
+        ]
+      }
+    },
     {
       "id": "article-3f6e06d",
       "title": "Latvia Faces a Double Squeeze: Austerity at Home and a Security-Driven Trade Rupture With the East",
@@ -17846,6 +17870,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261212-lithuania",
+      "title": "Lithuania Faces Twin Tests on Fiscal Discipline and Labour Migration Ahead of… · 12 Dec",
+      "categories": [
+        "cat-oifdqv9"
+      ],
+      "duration": "8:21",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_12/Lithuania_Episode_2026_12_12.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 376,
+      "keywords": "Lithuania, EU Council presidency, budget deficit, fiscal policy, windfall tax, foreign worker quota, labour migration, Orlen Lietuva, European Commission, Vilnius, labour shortages, public debt, EU fiscal rules, migration politics, defence spending",
+      "notes": "Lithuania's parliament has postponed a critical budget vote as a projected deficit threatens to breach EU limits, while a parallel dispute over foreign-worker quotas has exposed deep divisions over migration and wages. Both debates will shape how Vilnius presents itself when it assumes the EU Council presidency in the first half of 2027. The government argues that tax increases and higher labour quotas are unavoidable; critics say both measures carry economic and social risks that have not been adequately addressed.",
+      "pubDate": "2026-12-12",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_12/Lithuania_Episode_2026_12_12.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_12/Lithuania_ShortIllustrated_2026_12_12.mp4"
+    },
     {
       "id": "episode-20261212-latvia",
       "title": "Latvia Faces a Double Squeeze: Austerity at Home and a Security-Driven Trade… · 12 Dec",
