@@ -1,5 +1,5 @@
 {
-  "version": 1797055572024,
+  "version": 1797055994314,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-3f6e06d",
+      "title": "Latvia Faces a Double Squeeze: Austerity at Home and a Security-Driven Trade Rupture With the East",
+      "categories": [
+        "cat-jszfyjk"
+      ],
+      "excerpt": "Latvia is entering a period of acute fiscal pressure as the final tranche of European Union pandemic-recovery funding draws to a close, leaving the government to reconcile public-sector pay restraint with mounting defence and security obligations. At the same time, Riga is tightening trade and border controls with Russia and Belarus, pushing economic policy into territory once reserved for national-security planners. Together, the two pressures expose a tension that extends well beyond Latvia: how to finance public services and long-term growth when geopolitics increasingly dictates the shape of the economy.",
+      "body": "<h3>The EU Money Is Gone. Now Latvia Must Pay Its Own Way.</h3><p>The European Commission confirmed this month that Latvia has received the final €503.7 million payment from the EU Recovery and Resilience Facility, completing a total disbursement of €1.97 billion in grants. The funds financed housing upgrades, rail electrification, disaster-management centres, flood protection, and the renovation of schools and hospitals. For Riga, the milestone is a point of genuine political pride: the full allocation was unlocked only after the government demonstrated it had implemented the required reforms and investments.</p><p>The pride, however, is already giving way to discomfort. Latvia is preparing to enter 2027 under a provisional technical budget that caps expenditure at approximately €17.91 billion and limits the government&#x27;s room to alter spending until a full budget is adopted. Proposals for public-sector pay restraint are adding to the unease. Ministers argue that fiscal discipline is a natural corollary to the end of extraordinary EU-supported spending, and that the technical budget guarantees continuity for state and local services rather than signalling retreat. What it cannot do is conceal the central question: who bears the cost of the transition from EU-funded expansion to nationally financed consolidation.</p><p>Trade unions and opposition parties are framing the answer in blunt terms. A nominal spending freeze can still represent a real-terms pay cut for teachers, nurses and emergency workers if wages fail to keep pace with prices. Union representatives have argued that restraint of this kind risks accelerating recruitment and retention problems in precisely the services that households depend on most. The political critique is sharpest on a point the government has not fully answered: citizens were told that EU recovery money was a transformational success, and are now being asked to accept weaker public finances once it ends.</p><h3>Security Logic Takes Over Trade Policy</h3><p>Alongside the fiscal adjustment, Latvia is pursuing a systematic economic decoupling from Russia and Belarus that is reshaping its trade, logistics and border administration. Expanded restrictions on food imports from both countries are already in place. Proposals for bans on grain transit and mandatory full scanning of vehicles entering from Russia would, if implemented, add further friction to what remains of cross-border commercial activity. Riga&#x27;s stated rationale is unambiguous: economic exposure to regimes classified as hostile creates strategic vulnerabilities, and accepting some inefficiency is a reasonable price for greater resilience.</p><p>The security argument is broadly consistent with Latvia&#x27;s strategic posture and with broader EU sanctions policy. Where it becomes contested is on the question of economic consequences. Latvia&#x27;s transport, storage and logistics sectors were already among the weaker parts of the domestic economy before the latest round of measures, and further restrictions are likely to concentrate pressure on border-region businesses, transit operators and companies that built supply chains around eastern routes. Opponents and affected industries are not necessarily arguing for the restoration of old trade links; their more credible objection is that security policy of this scale requires a funded transition plan, including replacement markets, retraining programmes, compensation mechanisms and stable enforcement rules, none of which has been clearly articulated.</p><p>The public mood, according to analysts tracking the issue, is described as hardened rather than resistant. Most Latvians appear to accept that normal economic relations with Russia and Belarus are not returning soon. Anxiety about security and acceptance of disruption coexist, but anger is sharpest in border communities and among workers in affected industries who feel they are absorbing costs that the wider population and the state are not sharing equitably.</p><h3>A Frontline Test for the Whole of Europe</h3><p>Latvia&#x27;s predicament is not unique, but it is unusually concentrated. Few EU member states face simultaneously the end of large recovery-fund inflows, pressure to increase defence spending, public-sector wage demands and the economic fallout of a hard security border with Russia and Belarus. The combination creates a fiscal arithmetic that is genuinely difficult to resolve without either raising taxes, cutting services, increasing borrowing or accepting slower growth.</p><p>The broader European relevance is significant. The Recovery and Resilience Facility was designed to finance specific reforms and investments, not to substitute permanently for national revenue. Latvia&#x27;s transition from EU-funded activity to domestically financed priorities will be watched closely by other member states facing similar cliff edges as their own RRF allocations expire. The question of whether grants leave lasting institutional capacity or merely delay underlying structural problems is one that Brussels will need to answer, and Latvia may supply some early evidence.</p><p>On the security-trade front, Latvia functions as a live experiment in what the EU&#x27;s broader decoupling agenda looks like in practice at the external border. Sanctions are easier to design in Brussels than to administer in Riga, and the costs of enforcement fall unevenly on frontier economies. If Latvia can demonstrate that tight controls and reduced eastern exposure are compatible with economic stability and social cohesion, that case will strengthen the hand of those pushing for deeper EU-wide restrictions. If the adjustment proves damaging and poorly managed, it will give ammunition to those who argue that security policy needs to come with a credible and funded economic strategy. The answer will depend heavily on decisions made in the next budget cycle, and on whether the government can move beyond the language of fiscal prudence to offer something more tangible to those bearing the greatest costs.</p>",
+      "keywords": "Latvia, fiscal policy, austerity, EU Recovery and Resilience Facility, RRF, technical budget, public sector pay, Russia, Belarus, trade restrictions, border controls, sanctions, national security, economic decoupling, Baltic states, European Union, logistics, transit, defence spending",
+      "sources": "European Commission, Recovery and Resilience Facility final payment confirmation for Latvia; Latvian government budget framework documents, 2027 technical budget proposal; Latvian Ministry of Finance expenditure ceiling data; EU sanctions and border-control policy documentation on Russia and Belarus trade restrictions",
+      "pubDate": "2026-12-12",
+      "chartData": {
+        "values": [
+          1970.0,
+          503.7
+        ],
+        "labels": [
+          "Previous RRF Grants (EUR million)",
+          "Final RRF Payment (EUR million)"
+        ]
+      }
+    },
     {
       "id": "article-f6a76f0",
       "title": "Poland's Institutional Crisis Deepens as Central-Bank Battle and Presidential Vetoes Paralyse Reform",
@@ -17824,6 +17846,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261212-latvia",
+      "title": "Latvia Faces a Double Squeeze: Austerity at Home and a Security-Driven Trade… · 12 Dec",
+      "categories": [
+        "cat-jszfyjk"
+      ],
+      "duration": "7:52",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_12/Latvia_Episode_2026_12_12.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 375,
+      "keywords": "Latvia, fiscal policy, austerity, EU Recovery and Resilience Facility, RRF, technical budget, public sector pay, Russia, Belarus, trade restrictions, border controls, sanctions, national security, economic decoupling, Baltic states, European Union, logistics, transit, defence spending",
+      "notes": "Latvia is entering a period of acute fiscal pressure as the final tranche of European Union pandemic-recovery funding draws to a close, leaving the government to reconcile public-sector pay restraint with mounting defence and security obligations. At the same time, Riga is tightening trade and border controls with Russia and Belarus, pushing economic policy into territory once reserved for national-security planners. Together, the two pressures expose a tension that extends well beyond Latvia: how to finance public services and long-term growth when geopolitics increasingly dictates the shape of the economy.",
+      "pubDate": "2026-12-12",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_12/Latvia_Episode_2026_12_12.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_12/Latvia_ShortIllustrated_2026_12_12.mp4"
+    },
     {
       "id": "episode-20261212-poland",
       "title": "Poland's Institutional Crisis Deepens · 12 Dec",
