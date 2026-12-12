@@ -1,5 +1,5 @@
 {
-  "version": 1796970438489,
+  "version": 1797055572024,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,32 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-f6a76f0",
+      "title": "Poland's Institutional Crisis Deepens as Central-Bank Battle and Presidential Vetoes Paralyse Reform",
+      "categories": [
+        "cat-9s0v3r9"
+      ],
+      "excerpt": "Poland's governing coalition is simultaneously pursuing a case that could remove the central-bank governor and fighting a war of attrition with a veto-wielding president, creating a double institutional crisis that threatens investor confidence and EU credibility. The disputes over monetary-policy accountability and democratic legitimacy have fused into a single question about whether Warsaw can govern effectively. The practical consequences extend from mortgage rates and the zloty to Poland's standing in Brussels and its capacity to shape EU policy on Ukraine.",
+      "body": "<h3>A Central Bank in the Crosshairs</h3><p>Poland&#x27;s parliamentary majority is pursuing a case to bring National Bank of Poland Governor Adam Glapiński before the State Tribunal, alleging constitutional violations related to the bank&#x27;s pandemic-era asset purchases and claims that monetary policy was politicised under the previous nationalist government. The government argues that central-bank independence protects monetary policy from day-to-day political interference, but does not place the governor above constitutional scrutiny. From its perspective, the proceedings are about accountability, not control.</p><p>The opposition, alongside senior NBP officials, counters that the proceedings themselves constitute the threat. The European Central Bank has previously warned that suspending Poland&#x27;s central-bank governor could face legal challenge before the EU&#x27;s Court of Justice, a signal that the case carries implications well beyond domestic politics. NBP officials have argued that the process conflicts with both constitutional and EU-level protections for central-bank autonomy.</p><p>The fact-check verdict, based on available evidence, is that while the parliamentary committee has identified specific allegations rather than making an entirely unsupported claim, the institutional-risk argument is better supported. Any proceedings, analysts say, must be narrowly legal, procedurally independent and insulated from political retaliation if they are to avoid doing more damage than the original alleged misconduct. The difference between accountability and pressure is, in this case, procedural—and the distinction matters enormously for markets.</p><h3>Economic Stability Masks Longer-Term Risks</h3><p>Poland&#x27;s current economic indicators do not point to an immediate crisis. The NBP held its reference rate at 3.75 percent, and projections place 2026 inflation at approximately 3.1 to 3.2 percent. GDP growth is forecast between 3.2 and 4.1 percent, a solid performance for a large Central European economy navigating a difficult regional environment.</p><p>However, stable headline figures do not eliminate the longer-term costs of political uncertainty around monetary institutions. A sustained erosion of central-bank credibility could manifest gradually through a weaker zloty, higher sovereign borrowing costs, or reduced appetite from foreign investors who treat institutional stability as a prerequisite for large-scale capital allocation. Poland&#x27;s economy is growing, but its institutional framework is simultaneously being stress-tested in ways that could raise the cost of that growth.</p><h3>Presidential Vetoes and the Limits of Electoral Mandates</h3><p>The central-bank dispute does not exist in isolation. Prime Minister Donald Tusk&#x27;s coalition controls parliament and the government, but President Karol Nawrocki, aligned with the opposition, has vetoed dozens of government bills according to Reuters. The measures blocked include legislation on abortion restrictions and the status of judges, covering some of the most politically sensitive terrain in Polish public life. Tusk has described the presidency as a &quot;veto machine,&quot; framing Nawrocki&#x27;s conduct as obstruction of a democratic mandate rather than the exercise of a legitimate constitutional power.</p><p>The president and the opposition hold the opposing view: that the veto is precisely what constitutional checks are designed for, particularly when a government moves rapidly on reforms affecting courts, rights and state institutions. They argue that an electoral majority does not equal permission to control every institution, and that coalition overreach justifies resistance. Both sides have a defensible constitutional argument. The obstruction, as a political fact, is documented. Whether it is constitutionally responsible or abusive depends on the substance of each individual bill, not simply the cumulative number of vetoes.</p><p>The confrontation is further complicated by the government&#x27;s use of the Pegasus surveillance investigation to accuse the previous nationalist government of illegal monitoring of political opponents. The opposition disputes the interpretation. The combined effect of vetoes, surveillance allegations and unresolved judicial disputes transforms routine lawmaking into a contest over democratic legitimacy itself. For ordinary Poles, the practical result is policy paralysis: court disputes that remain unresolved, rights legislation that stalls before it can take effect, and persistent uncertainty over which government promises can actually become law.</p><h3>Implications for the EU and the Road Ahead</h3><p>Poland&#x27;s troubles carry weight beyond its borders. Warsaw&#x27;s credibility inside the EU depends not only on its emphatically pro-European foreign policy but also on the functioning of its domestic institutions. A prolonged executive–presidential deadlock, compounded by a central-bank controversy that draws in the ECJ, risks weakening Poland&#x27;s influence on some of the most consequential files currently before EU institutions, including Ukraine support, rule-of-law negotiations and the bloc&#x27;s internal cohesion agenda.</p><p>The near-term calendar sharpens the stakes. The State Tribunal proceedings against Glapiński, if they advance, will be watched closely in Frankfurt and Brussels as a test case for how member-state governments treat independent monetary institutions. Presidential elections or further legislative confrontations could either ease or deepen the executive–presidential impasse. For investors, policymakers and citizens alike, the central question is whether Poland&#x27;s institutions can absorb this level of simultaneous stress—or whether the dual crisis will begin to extract an economic and diplomatic cost that the headline growth figures currently obscure.</p>",
+      "keywords": "Poland, central bank independence, Adam Glapiński, National Bank of Poland, State Tribunal, Donald Tusk, Karol Nawrocki, presidential veto, judicial reform, EU rule of law, Polish economy, zloty, inflation, GDP growth, Pegasus surveillance, institutional crisis, Central Europe",
+      "sources": "Reuters, reporting on presidential vetoes and Pegasus investigation [1]; National Bank of Poland, statements on institutional independence [2][8]; Polish parliamentary committee proceedings on State Tribunal referral [4][9]; NBP monetary policy projections for 2026 [5][6]; European Central Bank, prior warnings on central-bank governor suspension [2]; EU rule-of-law context and Poland EU relations reporting [7][10]",
+      "pubDate": "2026-12-12",
+      "chartData": {
+        "values": [
+          3.75,
+          3.15,
+          3.7,
+          4.1
+        ],
+        "labels": [
+          "NBP Reference Rate (%)",
+          "Projected 2026 Inflation (%)",
+          "GDP Growth Lower Bound (%)",
+          "GDP Growth Upper Bound (%)"
+        ]
+      }
+    },
     {
       "id": "article-fe4baa8",
       "title": "Austria's Fragile Recovery Leaves Workers Behind as Reform Pact Promises Structural Overhaul",
@@ -17798,6 +17824,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261212-poland",
+      "title": "Poland's Institutional Crisis Deepens · 12 Dec",
+      "categories": [
+        "cat-9s0v3r9"
+      ],
+      "duration": "9:02",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_12/Poland_Episode_2026_12_12.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 374,
+      "keywords": "Poland, central bank independence, Adam Glapiński, National Bank of Poland, State Tribunal, Donald Tusk, Karol Nawrocki, presidential veto, judicial reform, EU rule of law, Polish economy, zloty, inflation, GDP growth, Pegasus surveillance, institutional crisis, Central Europe",
+      "notes": "Poland's governing coalition is simultaneously pursuing a case that could remove the central-bank governor and fighting a war of attrition with a veto-wielding president, creating a double institutional crisis that threatens investor confidence and EU credibility. The disputes over monetary-policy accountability and democratic legitimacy have fused into a single question about whether Warsaw can govern effectively. The practical consequences extend from mortgage rates and the zloty to Poland's standing in Brussels and its capacity to shape EU policy on Ukraine.",
+      "pubDate": "2026-12-12",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_12/Poland_Episode_2026_12_12.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_12/Poland_ShortIllustrated_2026_12_12.mp4"
+    },
     {
       "id": "episode-20261211-austria",
       "title": "Austria's Fragile Recovery Leaves Workers Behind · 11 Dec",
