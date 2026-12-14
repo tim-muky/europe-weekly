@@ -1,5 +1,5 @@
 {
-  "version": 1797228344398,
+  "version": 1797228745227,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-76c34f0",
+      "title": "Denmark's Political Right Surges as Energy Costs Strain Household Budgets",
+      "categories": [
+        "cat-xlbr9em"
+      ],
+      "excerpt": "The Danish People's Party has recorded its strongest polling result since 2019, raising questions about whether economic frustration is reshaping the country's political landscape. Even as official forecasts describe a broadly healthy economy, rising energy prices are squeezing household budgets and eroding confidence in mainstream parties. The convergence of cost-of-living pressure and electoral discontent is testing the government's ability to hold its political center.",
+      "body": "<h3>A Polling Surge That Demands Explanation</h3><p>The Danish People&#x27;s Party, known by its Danish initials DF, has climbed to 14.9 percent support in the latest Voxmeter poll, up sharply from the 9.1 percent it recorded at the March general election. The result, based on interviews with 1,004 adults conducted between November 30 and December 6, marks the party&#x27;s strongest showing in a Voxmeter survey since 2019 and has reignited debate about whether Denmark is undergoing a durable rightward shift or simply experiencing a moment of protest-driven volatility.</p><p>DF argues that the numbers vindicate its core message: that mainstream parties have failed to address immigration, integration, and what the party describes as the erosion of national sovereignty. The opposition frames its rise not as a niche phenomenon but as a broad signal that voters want a harder line and a clearer national-interest agenda. The government, by contrast, argues that Denmark already operates one of the most restrictive immigration regimes in the European Union and that a single poll should not be read as proof of a settled political realignment.</p><p>The practical stakes are significant. A sustained DF recovery could reshape coalition arithmetic, pull centrist parties toward tougher immigration and identity positions, and complicate Copenhagen&#x27;s relationship with EU rules on migration and human rights. For many voters, however, the deeper concern may be less about identity politics and more about whether political energy is being diverted away from wages, welfare, and the cost of living.</p><h3>An Economy That Looks Strong From a Distance</h3><p>Denmark&#x27;s macroeconomic position is, by most standard measures, enviable. Employment is high, unemployment remains low, and public finances are in surplus. Danmarks Nationalbank projects headline inflation of 1.7 percent in 2026, rising modestly to 2.4 percent in 2027 before easing again to 2.1 percent in 2028. The central bank has described the Danish economy as fundamentally in good balance, a characterization the government has been keen to amplify.</p><p>Yet those aggregate figures obscure a more uncomfortable reality at the household level. Even as annual inflation has moderated compared with the acute energy crisis of 2021 and 2022, prices have not returned to their pre-crisis levels. A slower rate of increase means bills are growing less rapidly, not that they have fallen. Danmarks Nationalbank has itself identified higher energy prices as an upside risk to inflation and expects them to exert additional pressure on consumer prices over the winter months, a warning that sits awkwardly alongside official reassurances.</p><p>There is also a measurement complication that matters for how the public experiences official statistics. A temporary electricity-tax reduction is expected to lower Denmark&#x27;s headline inflation figure, while core inflation, which strips out volatile energy prices and other transitory effects, remains closer to underlying price trends. The result is that a favorable headline number and genuine household frustration can coexist, leaving many citizens feeling that official optimism describes an abstract national economy rather than their monthly energy and heating bills.</p><h3>Where Economics and Politics Converge</h3><p>The connection between cost-of-living pressure and DF&#x27;s polling recovery is not coincidental. Across Europe, the post-pandemic energy shock has demonstrated repeatedly that macroeconomic success, measured in GDP growth, export performance, or fiscal surpluses, does not automatically translate into political stability. Denmark&#x27;s pharmaceutical sector, dominated by global exporters, has contributed to strong national output figures that benefit the balance of payments without compensating a household facing a steep electricity bill.</p><p>Trade unions have been among the clearest voices articulating this gap. Union representatives are expected to push back against reassurance grounded in aggregate indicators, arguing instead for wage growth, targeted relief measures, and stronger protections against energy-driven losses in purchasing power. They have also raised concerns about labor-market integration and wage dumping, issues that occupy territory between the economic and immigration debates and that neither mainstream parties nor DF have fully resolved.</p><p>Looking ahead, the government faces a dual test. It must demonstrate that its economic stewardship benefits ordinary households, not just national balance sheets, while also responding to an opposition energized by polling momentum. If energy prices continue to push inflation above forecast levels this winter, the gap between official optimism and lived experience will widen, providing fresh fuel for parties that trade on dissatisfaction with the establishment. The next set of polling data and the winter energy bills arriving in Danish homes over the coming weeks may together determine whether DF&#x27;s surge is a durable shift or a temporary spike.</p>",
+      "keywords": "Denmark, Danish People's Party, DF, Voxmeter, polling, immigration, energy prices, inflation, cost of living, Danmarks Nationalbank, EU migration policy, populism, European politics, household budgets, coalition politics",
+      "sources": "Voxmeter poll, 1,004 adults, November 30 to December 6; Danmarks Nationalbank inflation forecasts and economic assessment; Danmarks Nationalbank energy price risk commentary; Danish government public finance and employment data",
+      "pubDate": "2026-12-14",
+      "chartData": {
+        "values": [
+          9.1,
+          14.9
+        ],
+        "labels": [
+          "DF March Election Result",
+          "DF December Voxmeter Poll"
+        ]
+      }
+    },
     {
       "id": "article-003b389",
       "title": "Sweden's Minority Government Faces a Double Test: Political Survival and Economic Credibility",
@@ -17920,6 +17942,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261214-denmark",
+      "title": "Denmark's Political Right Surges as Energy Costs Strain Household Budgets · 14 Dec",
+      "categories": [
+        "cat-xlbr9em"
+      ],
+      "duration": "8:25",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_14/Denmark_Episode_2026_12_14.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 379,
+      "keywords": "Denmark, Danish People's Party, DF, Voxmeter, polling, immigration, energy prices, inflation, cost of living, Danmarks Nationalbank, EU migration policy, populism, European politics, household budgets, coalition politics",
+      "notes": "The Danish People's Party has recorded its strongest polling result since 2019, raising questions about whether economic frustration is reshaping the country's political landscape. Even as official forecasts describe a broadly healthy economy, rising energy prices are squeezing household budgets and eroding confidence in mainstream parties. The convergence of cost-of-living pressure and electoral discontent is testing the government's ability to hold its political center.",
+      "pubDate": "2026-12-14",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_14/Denmark_Episode_2026_12_14.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_14/Denmark_ShortIllustrated_2026_12_14.mp4"
+    },
     {
       "id": "episode-20261214-sweden",
       "title": "Sweden's Minority Government Faces a Double Test · 14 Dec",
