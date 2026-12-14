@@ -1,5 +1,5 @@
 {
-  "version": 1797229083136,
+  "version": 1797229476599,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,32 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-7ddc2ed",
+      "title": "Rich Country, Strained Households: Ireland's Cost-of-Living Squeeze and the Neutrality Debate It Cannot Avoid",
+      "categories": [
+        "cat-r212kti"
+      ],
+      "excerpt": "Ireland is posting strong public finances and near-full employment, yet households continue to face sharp increases in housing, energy and transport costs that the macroeconomic data does not fully capture. At the same time, the Government has pushed through legislation altering the so-called triple lock on overseas military deployments, reopening one of the most charged debates in Irish political life. Together, the two issues raise a single pointed question: is Ireland's evident prosperity and institutional confidence shared by its citizens?",
+      "body": "<h3>A Surplus in the Accounts, a Shortfall at the Door</h3><p>Ireland&#x27;s Exchequer figures are, by most measures, the envy of comparable European economies. Tax revenues remain robust, unemployment is low, and the state retains significant fiscal headroom for public investment. The Government has pointed to these indicators as evidence that the economy is fundamentally resilient, and in narrow macroeconomic terms, that argument holds.</p><p>The problem is what the aggregate figures obscure. Ireland&#x27;s headline inflation rate edged down only marginally, from 4.3 percent in October to 4.2 percent in November 2026, according to official data. That fractional decline does not mean prices are retreating; it means they are rising slightly less quickly than before. For households, the distinction is not academic. Housing, water, electricity and gas costs rose by 10.2 percent year-on-year, while transport increased by 8.5 percent. Even stripping out energy and unprocessed food, underlying inflation stood at 3.3 percent, well above levels that would signal genuine relief.</p><p>Opposition parties and trade unions have been direct in their response. The Government, they argue, is confusing macroeconomic strength with household wellbeing. A large Exchequer surplus demonstrates capacity, not delivery. Whether that capacity translates into lower rents, more affordable energy or expanded infrastructure depends entirely on political choices about spending and supply — choices that, critics say, have so far failed to close the gap between national prosperity and lived experience.</p><h3>Triple Lock Reform Triggers Coalition Tensions and Democratic Questions</h3><p>The second fault line is less immediate but potentially more consequential in the long run. The Dáil has advanced legislation to alter the triple lock, the mechanism that has historically required a United Nations Security Council or General Assembly mandate before Irish Defence Forces can be deployed overseas in numbers exceeding a small threshold. The Government frames the change as a sovereignty measure, arguing that Ireland should not allow any external institution to constrain decisions made by its own elected parliament. Supporters add that the reform brings Ireland&#x27;s arrangements in line with the security realities of a changed geopolitical environment.</p><p>Opponents are not persuaded. Removing the UN element, they argue, weakens the most significant institutional constraint on executive discretion in matters of overseas deployment. Critics, including neutrality advocates and sections of the opposition, have raised two distinct concerns. The first is substantive: without the UN requirement, the bar for deploying Irish troops could effectively be lowered, moving Ireland closer in practice to European or Western security structures even if formal neutrality is nominally preserved. The second is procedural: if the substance of neutrality is being altered, the case for a referendum rather than ordinary legislation is difficult to dismiss. A change of this magnitude, opponents argue, warrants a direct public mandate.</p><p>Trade unions have drawn a further connection, asking whether deeper defence commitments could over time compete with investment in housing, healthcare and infrastructure. That link is speculative at present, but it reflects a wider anxiety that shifts in security posture carry fiscal and political opportunity costs that are not being openly debated. The most accurate characterisation of the reform is not that neutrality has ended, but that the safeguards around it have been materially changed — a distinction the Government has not always been careful to make.</p><h3>Outlook: Two Pressures That Could Define the Government&#x27;s Term</h3><p>The two issues are not unrelated in political terms. Both test whether the Government&#x27;s evident institutional confidence — expressed in its management of public finances and its willingness to reform security arrangements — is matched by a sufficient sensitivity to public unease. On cost of living, the trajectory of essential prices suggests that household frustration will persist well into 2027 unless housing supply accelerates meaningfully or energy costs moderate. The mood, according to those monitoring public sentiment, is not one of panic, given strong employment, but of a growing and increasingly focused anger that national wealth is visible in government accounts rather than in rent or utility bills.</p><p>On neutrality and defence, the political dynamics are more volatile. The reform has exposed fractures within the coalition and placed the Government in the position of defending a significant constitutional and foreign-policy shift without the explicit popular mandate that a referendum would have provided. For the European Union, the development is notable: Ireland&#x27;s posture in debates on European strategic autonomy and defence cooperation could shift in ways that make Dublin a more flexible partner but that simultaneously deepen domestic divisions over sovereignty.</p><p>The coming months will test whether the Government can sustain both arguments — that it is managing the economy responsibly and that it is acting within its democratic mandate on security — against an opposition that has found traction on both fronts. The next budget cycle, alongside any further legislative steps on defence cooperation, will be the most immediate indicators of which way those arguments are resolved. For Irish households, the more pressing deadline is simpler: whether the costs of housing, energy and transport begin to ease before political patience runs out.</p>",
+      "keywords": "Ireland, cost of living, inflation, housing costs, energy prices, triple lock, neutrality, defence policy, Irish Defence Forces, Dáil, Exchequer, EU security, coalition politics, public finances",
+      "sources": "Irish Central Statistics Office, Harmonised Index of Consumer Prices, November 2026; Irish Central Statistics Office, Consumer Price Index detail, November 2026; Irish Exchequer returns, November 2026; Dáil Éireann legislative record, triple lock amendment proceedings",
+      "pubDate": "2026-12-14",
+      "chartData": {
+        "values": [
+          4.2,
+          10.2,
+          8.5,
+          3.3
+        ],
+        "labels": [
+          "Headline Inflation",
+          "Housing/Water/Energy",
+          "Transport",
+          "Underlying Inflation (ex-energy/unprocessed food)"
+        ]
+      }
+    },
     {
       "id": "article-ee6a9fb",
       "title": "Finland Faces Twin Pressures as Austerity Drive Meets Expanding Security State",
@@ -17964,6 +17990,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261214-ireland",
+      "title": "Rich Country, Strained Households: Ireland's Cost-of-Living Squeeze and the… · 14 Dec",
+      "categories": [
+        "cat-r212kti"
+      ],
+      "duration": "8:09",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_14/Ireland_Episode_2026_12_14.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 381,
+      "keywords": "Ireland, cost of living, inflation, housing costs, energy prices, triple lock, neutrality, defence policy, Irish Defence Forces, Dáil, Exchequer, EU security, coalition politics, public finances",
+      "notes": "Ireland is posting strong public finances and near-full employment, yet households continue to face sharp increases in housing, energy and transport costs that the macroeconomic data does not fully capture. At the same time, the Government has pushed through legislation altering the so-called triple lock on overseas military deployments, reopening one of the most charged debates in Irish political life. Together, the two issues raise a single pointed question: is Ireland's evident prosperity and institutional confidence shared by its citizens?",
+      "pubDate": "2026-12-14",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_14/Ireland_Episode_2026_12_14.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_14/Ireland_ShortIllustrated_2026_12_14.mp4"
+    },
     {
       "id": "episode-20261214-finland",
       "title": "Finland Faces Twin Pressures as Austerity Drive Meets Expanding Security State · 14 Dec",
