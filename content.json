@@ -1,5 +1,5 @@
 {
-  "version": 1797056798259,
+  "version": 1797228344398,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,30 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-003b389",
+      "title": "Sweden's Minority Government Faces a Double Test: Political Survival and Economic Credibility",
+      "categories": [
+        "cat-5gtq4f2"
+      ],
+      "excerpt": "Sweden's centre-right government under Prime Minister Ulf Kristersson has passed a parliamentary budget framework for 2027, but the process exposed the fragility of its position. Forced to rely on a caretaker-style interim plan after the Sweden Democrats rejected its preferred finance bill, the administration now governs with a projected deficit of SEK 195.3 billion and an economic strategy still awaiting proof of concept. The episode raises a broader question relevant across Europe: can minority governments normalise far-right parliamentary support without ceding control of the policy agenda.",
+      "body": "<h3>A Budget Passed, but on Borrowed Terms</h3><p>The Riksdag approved a 2027 budget framework in recent weeks, recording expenditure of SEK 1,602.7 billion against projected revenue of SEK 1,407.4 billion. The numbers, however, tell only part of the story. The framework that passed was based largely on the outgoing caretaker government&#x27;s spending plan, not the full programme that Kristersson&#x27;s administration had sought to introduce. The Sweden Democrats, whose parliamentary support the minority government depends upon, refused to back the preferred finance bill in the days after the new government took office, forcing an interim solution that avoided a governance crisis without resolving the underlying political arithmetic.</p><p>The government&#x27;s formal position is that the outcome demonstrates functional cooperation. Officials argue that the Sweden Democrats are a parliamentary partner rather than a governing party, and that their conditional support reflects the balance of seats in the Riksdag rather than any cession of executive authority. The Sweden Democrats, for their part, can credibly claim that their refusal to wave through the original bill proved that support must be negotiated, not assumed. For the opposition and many trade unions, that is precisely the problem: a finance minister whose budget can be blocked within days of taking office is a finance minister who does not fully control the national accounts.</p><p>The more accurate characterisation, supported by the available evidence, is that the government is operational but vulnerable. Parliament did pass a framework, and the state will function. But the episode has established a template: major legislation requires a fresh round of bargaining with a party that sits outside the cabinet yet shapes what the cabinet can do.</p><h3>Tax Cuts and Energy Relief: Recovery Strategy or Political Stopgap</h3><p>Alongside the budget framework, the government has built its economic narrative around tax reductions, electricity support and fuel-tax relief. Kristersson has identified long-term growth and continued tax cuts as central priorities, projecting a growth rate of 2.5 percent for both 2026 and 2027. The argument is that lower taxes and reduced energy costs will strengthen purchasing power, improve business competitiveness and gradually lift Sweden out of its recent economic slowdown. Farmers, households facing high electricity bills and companies seeking to expand are the intended beneficiaries of a supply-side strategy designed to stimulate activity rather than direct state spending.</p><p>The opposition and trade unions offer a sharper critique. They argue that the relief measures are too targeted and too temporary to address the structural pressures weighing on Swedish households, including housing costs, childcare, transport and stagnant wages in parts of the labour market. Critics also challenge the assumption that tax cuts automatically generate broadly shared growth, calling instead for sustained investment in public services, active labour-market programmes and wage security. Their concern is that a deficit of SEK 195.3 billion could ultimately coexist with underfunded schools, stretched healthcare and reduced capacity to absorb future economic shocks.</p><p>The evidence does not yet support either triumphalism or alarm. The adopted budget is essentially a transitional document, an extension of existing policy rather than confirmation that a new growth strategy is working. Even if headline inflation is falling, that would mean prices are rising more slowly, not that they have returned to earlier levels. The government can legitimately claim it is offering relief; it cannot yet claim it has delivered durable growth or restored household purchasing power.</p><h3>What Comes Next, and Why the Rest of Europe Is Watching</h3><p>The immediate test for Kristersson is whether the government can convert an interim budget into a coherent multi-year programme. That will require sustained negotiation with the Sweden Democrats on each significant piece of legislation, from welfare reform to crime policy to energy investment. If those negotiations produce stable outcomes, the government may be able to present the arrangement as a workable model of parliamentary compromise. If they produce repeated confrontations, the administration risks appearing permanently hostage to its outside support partner, an impression that would damage its credibility with both domestic audiences and international markets.</p><p>The public mood, based on observable signals, appears resigned rather than volatile. Electricity support and fuel relief acknowledge real household pressure, and the avoidance of an immediate budget collapse has bought the government time. But the interim character of the settlement limits confidence. Citizens may welcome lower bills in the short term while remaining sceptical that tax cuts will resolve stagnant living standards, uneven public-service quality or longer-term uncertainty about employment. That combination of guarded acceptance and underlying anxiety is familiar across Europe, and it tends to persist until economic improvements become tangible rather than projected.</p><p>Beyond Sweden, the arrangement is being studied as a live test of a governance model that is spreading across the continent. Several European governments now rely on far-right parties for parliamentary majorities without formally including them in coalition cabinets. Sweden&#x27;s experience will help determine whether that model can deliver stable, coherent policy or whether it systematically shifts the centre of decision-making toward parties that bear no direct ministerial accountability. The 2027 budget cycle, still unfinished, will be one of the clearest data points available when that assessment is made.</p>",
+      "keywords": "Sweden, Ulf Kristersson, Sweden Democrats, minority government, 2027 budget, Swedish economy, Riksdag, tax cuts, electricity support, European politics, far-right parties, fiscal policy, household finances, political dependence, parliamentary majority",
+      "sources": "Swedish Riksdag budget framework documentation, 2027 fiscal year; Reuters reporting on Sweden Democrats' rejection of government finance bill; Prime Minister Ulf Kristersson public statements on growth strategy and tax priorities; Swedish government interim budget documentation; Riksdag vote records on 2027 expenditure framework",
+      "pubDate": "2026-12-14",
+      "chartData": {
+        "values": [
+          1602.7,
+          1407.4,
+          195.3
+        ],
+        "labels": [
+          "Expenditure (SEK bn)",
+          "Revenue (SEK bn)",
+          "Deficit (SEK bn)"
+        ]
+      }
+    },
     {
       "id": "article-8caeba9",
       "title": "Estonia Locks Its Russian Border and Bets Big on Defence While Households Bear the Cost",
@@ -17896,6 +17920,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261214-sweden",
+      "title": "Sweden's Minority Government Faces a Double Test · 14 Dec",
+      "categories": [
+        "cat-5gtq4f2"
+      ],
+      "duration": "8:45",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_14/Sweden_Episode_2026_12_14.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 378,
+      "keywords": "Sweden, Ulf Kristersson, Sweden Democrats, minority government, 2027 budget, Swedish economy, Riksdag, tax cuts, electricity support, European politics, far-right parties, fiscal policy, household finances, political dependence, parliamentary majority",
+      "notes": "Sweden's centre-right government under Prime Minister Ulf Kristersson has passed a parliamentary budget framework for 2027, but the process exposed the fragility of its position. Forced to rely on a caretaker-style interim plan after the Sweden Democrats rejected its preferred finance bill, the administration now governs with a projected deficit of SEK 195.3 billion and an economic strategy still awaiting proof of concept. The episode raises a broader question relevant across Europe: can minority governments normalise far-right parliamentary support without ceding control of the policy agenda.",
+      "pubDate": "2026-12-14",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_14/Sweden_Episode_2026_12_14.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_14/Sweden_ShortIllustrated_2026_12_14.mp4"
+    },
     {
       "id": "episode-20261212-estonia",
       "title": "Estonia Locks Its Russian Border and Bets Big on Defence While Households… · 12 Dec",
