@@ -1,5 +1,5 @@
 {
-  "version": 1797315848571,
+  "version": 1797316263344,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-2136557",
+      "title": "Spyware Scandal and Household Hardship Put Greece's Recovery Narrative Under Pressure",
+      "categories": [
+        "cat-ft8hclh"
+      ],
+      "excerpt": "Greece faces a dual crisis of institutional trust and economic credibility as court testimony linking the state intelligence service to Predator spyware dominates parliament, displacing a budget debate involving the country's final tranche of EU recovery funds. While Athens is set to receive the last €11.32 billion of its €35.95 billion Recovery and Resilience Facility allocation, opposition parties and civil society groups argue that macroeconomic gains have yet to reach ordinary households. Together, the two controversies pose a sharp question for Prime Minister Kyriakos Mitsotakis: can a government claim success when its institutions are under judicial scrutiny and its citizens do not feel the recovery?",
+      "body": "<h3>Spyware Allegations Overshadow Budget as Parliament&#x27;s Central Fight</h3><p>Court testimony alleging that Greece&#x27;s National Intelligence Service purchased and operated the Predator surveillance tool has thrust the country into one of its deepest political crises in years. The allegations, still being tested in judicial proceedings, implicate the chain of command linking private spyware operators, the intelligence service, and potentially political authority at the highest levels of government. Opposition parties have seized on the case to demand full disclosure of evidence, accountability for missing or unavailable records, and stronger parliamentary oversight of the security services.</p><p>The government has responded by arguing that individual court testimony does not automatically establish state responsibility and that formal legal procedures, rather than political pressure, should determine culpability. Officials point to the fact that the allegations are being examined through both judicial and parliamentary channels as evidence that Greece&#x27;s democratic institutions remain functional. That argument, however, has done little to quiet the opposition, which describes the case as not merely a question of one surveillance tool but of whether coercive state power was turned against journalists, political opponents, and whistle-blowers.</p><p>Civil liberties groups have amplified those concerns, arguing that weak oversight of intelligence activities threatens not only high-profile politicians but also labour organisers and ordinary citizens. The timing has sharpened the political stakes considerably: the spyware debate has effectively displaced the 2027 budget as the dominant controversy in parliament, arriving amid broader speculation about the electoral calendar and the government&#x27;s durability.</p><h3>Greece Secures Final EU Recovery Tranche, but Distributional Questions Persist</h3><p>Separate from the political turbulence, the European Commission has confirmed that Greece has met the milestones and targets required to access the final €11.32 billion in Recovery and Resilience Facility payments, completing the country&#x27;s full €35.95 billion allocation. The government has presented this as validation of its reform agenda, pointing to continued growth near a 2 percent annual rate, improved public finances, and sustained EU-backed investment in infrastructure and productivity. For the Mitsotakis administration, the funding represents tangible evidence of institutional competence at a moment when that competence is being challenged on other fronts.</p><p>The opposition concedes the headline figures but questions whether the gains are reaching those who need them most. High housing costs in Athens and other urban centres, persistent food and energy price pressures, and stagnant real wages for lower-income workers have left many households feeling poorer despite positive national indicators. Trade unions have been particularly pointed in their criticism, arguing that growth statistics can improve while workers&#x27; purchasing power deteriorates and access to affordable housing worsens for younger employees, pensioners, and renters.</p><p>The distributional critique carries empirical weight that the government cannot easily dismiss. Even as the annual inflation rate has moderated, prices remain substantially higher than they were before the post-pandemic surge, and household relief depends on wages rising faster than the cumulative cost of living. The European Commission&#x27;s confirmation of funding progress is solid evidence of reform delivery, but it does not, by itself, demonstrate that the average Greek household is materially better off when measured against rent, supermarket bills, energy costs, and borrowing expenses.</p><h3>Institutional Trust and Economic Credibility Define the Road Ahead</h3><p>The convergence of the spyware scandal and the economic debate creates a compounding political problem for the government. Each controversy would be manageable in isolation; together, they reinforce a narrative in which citizens are asked to trust institutions that are under judicial scrutiny and to feel a recovery that many cannot locate in their own budgets. Polling and civil society sentiment suggest a public mood that is simultaneously angry and distrustful over the surveillance allegations, and resigned but cautiously optimistic about the economy, an uncomfortable combination for any government seeking a renewed mandate.</p><p>The €11.32 billion final RRF payment will inject significant capital into the economy over the coming period, and its impact on employment and public infrastructure could gradually shift household perceptions. Much depends, however, on the speed and transparency of fund disbursement, as well as on whether investment reaches small businesses, renters, and workers in precarious employment rather than flowing primarily to larger companies and asset owners. The opposition has already flagged this as the central political test of the recovery programme&#x27;s legitimacy.</p><p>On the institutional front, the pace and outcome of judicial proceedings in the Predator case will determine how much continued damage the scandal inflicts on the government&#x27;s credibility. If courts establish a direct line of command to political authority, the consequences for Greece&#x27;s EU standing and domestic stability could be severe. If proceedings drag inconclusively, the opposition faces the challenge of sustaining public attention. What is already clear is that Greece&#x27;s near-term political trajectory will be defined less by its growth rate than by two harder questions: whether citizens trust the state, and whether they feel it is working for them.</p>",
+      "keywords": "Greece, Predator spyware, National Intelligence Service, Recovery and Resilience Facility, EU funds, Kyriakos Mitsotakis, democratic accountability, household living standards, inflation, housing costs, parliamentary oversight, civil liberties, judicial proceedings, European Commission",
+      "sources": "European Commission Recovery and Resilience Facility payment confirmation documents [1][10]; Greek parliamentary proceedings and opposition statements on the 2027 budget debate [7]; Court testimony records cited in connection with the Predator spyware investigation [7][9]",
+      "pubDate": "2026-12-15",
+      "chartData": {
+        "values": [
+          11.32,
+          24.63
+        ],
+        "labels": [
+          "Final RRF Tranche (€bn)",
+          "Previously Disbursed RRF Funds (€bn)"
+        ]
+      }
+    },
     {
       "id": "article-86b8e99",
       "title": "Italy's Budget and Building Amnesty Test Meloni's Fiscal Credibility Before 2027 Vote",
@@ -18054,6 +18076,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261215-greece",
+      "title": "Spyware Scandal and Household Hardship Put Greece's Recovery Narrative Under… · 15 Dec",
+      "categories": [
+        "cat-ft8hclh"
+      ],
+      "duration": "8:32",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_15/Greece_Episode_2026_12_15.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 385,
+      "keywords": "Greece, Predator spyware, National Intelligence Service, Recovery and Resilience Facility, EU funds, Kyriakos Mitsotakis, democratic accountability, household living standards, inflation, housing costs, parliamentary oversight, civil liberties, judicial proceedings, European Commission",
+      "notes": "Greece faces a dual crisis of institutional trust and economic credibility as court testimony linking the state intelligence service to Predator spyware dominates parliament, displacing a budget debate involving the country's final tranche of EU recovery funds. While Athens is set to receive the last €11.32 billion of its €35.95 billion Recovery and Resilience Facility allocation, opposition parties and civil society groups argue that macroeconomic gains have yet to reach ordinary households. Together, the two controversies pose a sharp question for Prime Minister Kyriakos Mitsotakis: can a government claim success when its institutions are under judicial scrutiny and its citizens do not feel the recovery?",
+      "pubDate": "2026-12-15",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_15/Greece_Episode_2026_12_15.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_15/Greece_ShortIllustrated_2026_12_15.mp4"
+    },
     {
       "id": "episode-20261215-italy",
       "title": "Italy's Budget and Building Amnesty Test Meloni's Fiscal Credibility Before… · 15 Dec",
