@@ -1,5 +1,5 @@
 {
-  "version": 1797314721012,
+  "version": 1797315229270,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,18 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-a3f7ce4",
+      "title": "Spain's New Government Faces an Immigration Dilemma That Could Define Its Economic Future",
+      "categories": [
+        "cat-afrit6a"
+      ],
+      "excerpt": "As Alberto Feijóo's People's Party moves toward a governing arrangement with the far-right Vox, Spain confronts a central tension: restricting immigration to satisfy a key coalition partner while risking damage to a labor market that depends on migrant workers. The dispute has already reached Brussels, where Spain's contested political transition forced a postponement of EU budget negotiations until January. The incoming government inherits both a political mandate for change and economic constraints that make rapid change costly.",
+      "body": "<h3>A Coalition Built on Immigration, an Economy Built on Migration</h3><p>Spain&#x27;s People&#x27;s Party won the most recent general election, but Alberto Feijóo&#x27;s path to government runs through Vox, the far-right party that has made immigration restrictions a defining political demand. The two parties are still negotiating the final terms of their arrangement, with Vox yet to decide whether to enter the cabinet or support a PP minority government from outside. Whatever the outcome, Vox&#x27;s influence over immigration policy is expected to be substantial.</p><p>Vox argues that Spain should tighten border controls, expand deportation capacity and curtail the flow of migrants it describes as a burden on public services and social cohesion. The PP, which previously held a more moderate position on migration, has moved toward this stricter stance to secure the parliamentary arithmetic it needs. The coalition programme, however, remains unsettled, leaving significant uncertainty about how far a PP-Vox administration would actually go.</p><p>The core tension is economic as much as political. Business groups argue that Spain depends on migrant workers to fill vacancies in agriculture, hospitality, construction, healthcare and care work. With an aging population and rising pension obligations, employers and economists warn that reducing legal migration would reduce labor supply, shrink the tax base and slow growth. Trade unions have made a related argument: rather than restricting migration, Spain should enforce labor standards and ensure migrants work under legal, properly paid contracts.</p><h3>An Unstable Handover Sends Ripples to Brussels</h3><p>The political uncertainty at home has already produced consequences abroad. Caretaker Prime Minister Pedro Sánchez said his transitional government could not commit Spain to a binding, long-term position before the new administration took office, prompting EU negotiators to postpone discussions on the bloc&#x27;s next seven-year budget until January. The delay has narrowed the window for Spain to protect its interests on agricultural subsidies, regional development funds and other spending priorities that have historically been central to Madrid&#x27;s position in Brussels.</p><p>Feijóo&#x27;s camp has argued that the outgoing government mismanaged the handover, withholding key information on Spain&#x27;s EU budget positions, spending commitments and foreign-policy obligations. The PP has demanded full access to the government&#x27;s files and negotiating positions, and a formal working group involving both the outgoing and incoming administrations, as well as Vox, has since been established to manage the transition. Critics, however, see the delay as evidence of political calculation dressed up as constitutional caution.</p><p>Sánchez&#x27;s defenders counter that a caretaker government has a sound institutional reason to avoid binding the country to a multi-year financial commitment it will not be responsible for implementing. That argument has legal logic on its side. It is also, as critics note, politically convenient. The practical result is the same either way: Spain arrives at a critical phase of EU budget negotiations with less preparation time and a reduced ability to shape a deal that will determine how hundreds of billions of euros are distributed across the bloc through the end of the decade.</p><h3>An Inheritance of Constraints</h3><p>The incoming government&#x27;s challenge is to reconcile a campaign built on political rupture with an economic inheritance that limits how sharply policy can turn. A blanket restriction on immigration, if pursued, would risk leaving key sectors short of workers at a moment when Spain&#x27;s demographic profile is already placing increasing strain on its pension system. The strongest evidence-based case is for a distinction between irregular and legal migration: tightening controls at the border while expanding managed, legal pathways for workers in sectors facing documented shortages. Whether Vox would accept such a distinction, and whether the PP would insist on it, remains to be seen.</p><p>On the EU side, the January resumption of budget talks will test whether Spain can recover the negotiating ground lost during the transition. Regional governments and farming associations, which depend heavily on EU structural and agricultural funds, will be watching closely. Any further delay, or a poorly prepared Spanish position, could result in a settlement less favorable to Madrid&#x27;s traditional interests.</p><p>The broader picture is of a new government entering office with a mandate shaped by cultural anxiety and a political base energized by identity issues, while governing an economy whose medium-term stability rests on labor supply, EU transfers and demographic management. How Feijóo and Vox resolve the gap between those two realities, on immigration as on the EU budget, will determine whether their coalition governs effectively or is consumed by the contradictions it inherits.</p>",
+      "keywords": "Spain, People's Party, Vox, immigration, labor market, EU budget, Alberto Feijóo, Pedro Sánchez, coalition, European Union, demographic challenge, Spanish politics, Brussels, migration policy, caretaker government",
+      "sources": "Dossier source reference [1]: PP-Vox coalition negotiations and transition reporting; Dossier source reference [3]: EU budget postponement reporting; Dossier source reference [4]: Vox participation and working group formation; Dossier source reference [5]: Caretaker government EU commitment deferral; Dossier source reference [7]: Spain labor market and demographic pressures; Dossier source reference [8]: PP demands on transition information",
+      "pubDate": "2026-12-15"
+    },
     {
       "id": "article-76d91e2",
       "title": "Portugal's Minority Government Faces Twin Battles Over Budget Discipline and TAP Airline Sale",
@@ -18016,6 +18028,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261215-spain",
+      "title": "Spain's New Government Faces an Immigration Dilemma That Could Define Its… · 15 Dec",
+      "categories": [
+        "cat-afrit6a"
+      ],
+      "duration": "8:21",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_15/Spain_Episode_2026_12_15.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 383,
+      "keywords": "Spain, People's Party, Vox, immigration, labor market, EU budget, Alberto Feijóo, Pedro Sánchez, coalition, European Union, demographic challenge, Spanish politics, Brussels, migration policy, caretaker government",
+      "notes": "As Alberto Feijóo's People's Party moves toward a governing arrangement with the far-right Vox, Spain confronts a central tension: restricting immigration to satisfy a key coalition partner while risking damage to a labor market that depends on migrant workers. The dispute has already reached Brussels, where Spain's contested political transition forced a postponement of EU budget negotiations until January. The incoming government inherits both a political mandate for change and economic constraints that make rapid change costly.",
+      "pubDate": "2026-12-15",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_15/Spain_Episode_2026_12_15.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_15/Spain_ShortIllustrated_2026_12_15.mp4"
+    },
     {
       "id": "episode-20261215-portugal",
       "title": "Portugal's Minority Government Faces Twin Battles Over Budget Discipline and… · 15 Dec",
