@@ -1,5 +1,5 @@
 {
-  "version": 1797315229270,
+  "version": 1797315848571,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,32 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-86b8e99",
+      "title": "Italy's Budget and Building Amnesty Test Meloni's Fiscal Credibility Before 2027 Vote",
+      "categories": [
+        "cat-brofdjc"
+      ],
+      "excerpt": "Italy's government is navigating a delicate balancing act, pushing tax relief and higher public spending while facing scrutiny from Brussels, financial markets and an increasingly frustrated electorate. A parallel proposal to regularise thousands of properties built in breach of planning rules has sharpened opposition accusations of electoral manoeuvring. Together, the two measures define the central tensions of Giorgia Meloni's economic agenda heading into the 2027 election cycle.",
+      "body": "<h3>A Budget Caught Between Household Relief and Fiscal Reality</h3><p>The Italian government has presented a budget package combining tax reductions for middle-income earners, increased allocations for healthcare and education, and new pension commitments, financed in part through levies on banks and insurers. Ministers argue that the package is designed to put more money in workers&#x27; pockets and stimulate an economy that has stalled for years, without imposing sweeping new taxes on households.</p><p>The macroeconomic backdrop, however, constrains the government&#x27;s room for manoeuvre. Banca d&#x27;Italia projections point to GDP growth of between roughly 0.5% and 0.9% in 2026, with similarly subdued figures expected in 2027. Inflation, far from disappearing as some government messaging implies, was revised sharply upward in October projections to 3.2% for 2026 before an expected easing to 2.4% in 2027, driven largely by energy prices. Rising costs continue to erode purchasing power even as the rate of increase fluctuates.</p><p>Opposition parties and trade unions argue that the budget is built on fragile foundations. The centre-left contends that one-off revenue sources, including proceeds from the building regularisation scheme, cannot substitute for a durable fiscal strategy, while unions say that modest tax cuts fall short of compensating for weak wages and deteriorating public services. For Brussels, the stakes are significant: Italy remains one of the eurozone&#x27;s most indebted economies, and a budget perceived as fiscally undisciplined risks renewed pressure from EU fiscal surveillance mechanisms.</p><h3>Building Amnesty Reignites Debate Over Rule of Law and Electoral Timing</h3><p>Running alongside the budget debate is a proposal to regularise properties whose planning violations were left unresolved under earlier amnesty schemes. The government says the measure is narrower than critics claim, targeting a backlog of outstanding applications rather than opening the door to unlimited new construction. Formal exclusions would apply to some areas at risk of landslides or flooding, and the scheme is projected to raise more than eight billion euros in fees for the state and municipalities.</p><p>Critics, however, argue that the fundamental problem is not the technical scope of the proposal but the message it sends. Regularising violations, even selectively, can create what analysts describe as a moral-hazard dynamic: if property owners anticipate that future infractions will eventually be forgiven, planning and safety regulations lose their deterrent force. The projected revenue, moreover, is a one-off payment rather than a structural fiscal gain, and opponents say it has been dressed up in budget terms partly to make the amnesty appear financially responsible.</p><p>The political dimension has proved impossible to separate from the administrative one. Property regularisation carries strong electoral resonance in southern Italy, a region where unresolved planning cases are widespread and where the governing coalition needs to consolidate support ahead of 2027. Critics across party lines have described the timing as deliberate, an interpretation the government disputes. What remains unresolved is whether Italian municipalities possess the staffing and technical capacity to conduct the safety inspections the scheme formally requires, a gap that safety advocates say renders assurances of rigorous oversight unreliable.</p><h3>An Electorate Resigned but Watchful Ahead of a Defining Political Cycle</h3><p>The public mood surrounding both measures is one of deep frustration rather than open revolt. Years of weak growth, high taxation relative to services received and recurring perceptions that the political system privileges connected interests have produced a resigned electorate that nonetheless reacts sharply when perceived unfairness becomes concrete. The building amnesty, combining property rights, public safety, environmental risk and electoral suspicion, has the sharper emotional charge of the two issues.</p><p>For ordinary Italians, the practical questions are immediate. Will the budget produce visible improvements in take-home pay, hospital waiting times and pension adequacy, or will headline announcements give way to marginal adjustments while public services continue to strain? For property owners caught in planning limbo, the amnesty could unlock frozen transactions; for neighbours and local communities in areas already prone to flooding or overcrowding, it represents an unquantified risk.</p><p>At the European level, both issues feed into a wider question about Italy&#x27;s institutional credibility. EU partners and financial markets will watch whether Rome can reconcile its fiscal commitments with the demands of a government that has staked its identity on resisting austerity. The 2027 election, still more than two years away, is already shaping legislative choices, compressing the space for technically sound but politically costly decisions. How that tension resolves will determine not only Meloni&#x27;s domestic standing but Italy&#x27;s weight in the EU&#x27;s ongoing debates over fiscal rules, disaster resilience and environmental enforcement.</p>",
+      "keywords": "Italy, Giorgia Meloni, Italian budget, coalition politics, building amnesty, fiscal policy, Banca d'Italia, EU fiscal rules, inflation, GDP growth, rule of law, 2027 election, property regularisation, trade unions, eurozone",
+      "sources": "Banca d'Italia macroeconomic projections, multiple forecast rounds including October update; Italian government budget documentation and coalition statements; reporting on the building regularisation proposal, including projected revenue figure of more than 8 billion euros and exclusion provisions",
+      "pubDate": "2026-12-15",
+      "chartData": {
+        "values": [
+          0.7,
+          3.2,
+          2.4,
+          0.9
+        ],
+        "labels": [
+          "GDP Growth 2026 (%)",
+          "Inflation 2026 (%)",
+          "Inflation 2027 (%)",
+          "GDP Growth 2027 (%)"
+        ]
+      }
+    },
     {
       "id": "article-a3f7ce4",
       "title": "Spain's New Government Faces an Immigration Dilemma That Could Define Its Economic Future",
@@ -18028,6 +18054,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261215-italy",
+      "title": "Italy's Budget and Building Amnesty Test Meloni's Fiscal Credibility Before… · 15 Dec",
+      "categories": [
+        "cat-brofdjc"
+      ],
+      "duration": "8:41",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_15/Italy_Episode_2026_12_15.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 384,
+      "keywords": "Italy, Giorgia Meloni, Italian budget, coalition politics, building amnesty, fiscal policy, Banca d'Italia, EU fiscal rules, inflation, GDP growth, rule of law, 2027 election, property regularisation, trade unions, eurozone",
+      "notes": "Italy's government is navigating a delicate balancing act, pushing tax relief and higher public spending while facing scrutiny from Brussels, financial markets and an increasingly frustrated electorate. A parallel proposal to regularise thousands of properties built in breach of planning rules has sharpened opposition accusations of electoral manoeuvring. Together, the two measures define the central tensions of Giorgia Meloni's economic agenda heading into the 2027 election cycle.",
+      "pubDate": "2026-12-15",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_15/Italy_Episode_2026_12_15.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_15/Italy_ShortIllustrated_2026_12_15.mp4"
+    },
     {
       "id": "episode-20261215-spain",
       "title": "Spain's New Government Faces an Immigration Dilemma That Could Define Its… · 15 Dec",
