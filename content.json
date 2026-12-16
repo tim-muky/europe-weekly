@@ -1,5 +1,5 @@
 {
-  "version": 1797316263344,
+  "version": 1797401128931,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,32 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-b8a7c25",
+      "title": "Germany Grows Again, But the Recovery Is Not Convincing Anyone",
+      "categories": [
+        "cat-q3xena4"
+      ],
+      "excerpt": "Germany's economy is returning to modest growth after a prolonged period of stagnation, but forecasts of rising inflation and a sluggish labour market suggest that most households will not feel the benefit for years. That gap between headline economics and lived experience is reshaping the country's politics, as the far-right Alternative für Deutschland crosses from protest movement to governing force in the east.",
+      "body": "<h3>A Recovery That Looks Better on Paper Than in Practice</h3><p>Germany&#x27;s economy is forecast to expand by 1.2 percent in 2026 and 1.1 percent in 2027, according to projections from the ifo Institute, Munich&#x27;s leading economic research body. After two years of contraction and stagnation, that counts as good news for Europe&#x27;s largest economy. The question being asked with increasing urgency in Berlin and beyond is whether growth at that pace is enough to restore the public&#x27;s confidence — and the answer, so far, is no.</p><p>The government has argued that targeted spending on energy relief, industrial support, and household measures has prevented a sharper downturn. With positive growth returning, Berlin believes it has bought time to pursue structural reforms without resorting to immediate austerity. The case has some merit: the alternative, a prolonged fiscal squeeze during a period of high energy costs, could have been considerably more damaging.</p><p>Yet the opposition and trade unions are pressing a harder argument, and the data broadly supports them. The ifo Institute projects that inflation, which stood at 2.6 percent year-on-year in November 2026, will not ease going forward — it will worsen, rising from 2.7 percent in 2026 to 3.3 percent in 2027. Energy prices are expected to increase by 10.2 percent in 2027 alone. The labour market, meanwhile, is not forecast to recover until 2028, with unemployment remaining at around 6.4 percent until then. Growth, in other words, is arriving without relief.</p><h3>The AfD Crosses a Threshold From Protest to Power</h3><p>The political consequences of that frustration became visible with unusual clarity in September, when the AfD won 43.8 percent of the vote in Saxony-Anhalt&#x27;s regional election — the largest vote share in the state&#x27;s post-reunification history — and secured a path into regional government. The result marks a qualitative shift for a party that has spent most of its existence as a vehicle for protest. It must now demonstrate that it can govern.</p><p>Mainstream parties, led by the CDU, have maintained what they call a democratic firewall against formal cooperation with the AfD, arguing that the party&#x27;s positions on migration, European integration, and democratic norms make it unfit for coalition government. That position, long treated as a firm red line, is coming under growing pressure as the AfD&#x27;s footprint expands. Critics within those same parties privately acknowledge that the firewall is easier to defend in opposition than in a situation where the AfD controls executive power in a German state.</p><p>The AfD frames its advance as democratic accountability in action. The established parties, it argues, have failed voters on migration, energy costs, and public services, and procedural barriers to cooperation simply deny citizens meaningful representation. National polling cited in German media has placed the party as high as 28 percent support nationwide, though those figures require corroboration across multiple independent surveys before firm conclusions can be drawn. What is not in dispute is that the AfD has crossed an important threshold: protest politics and governing performance are very different tests, and voters who backed the party on economic frustration may judge it on results.</p><h3>An Anchor Economy Under Pressure, With Consequences for the Whole of Europe</h3><p>The connection between the two stories is not incidental. Germany&#x27;s ifo forecasters are projecting growth, but of a kind that leaves most people&#x27;s day-to-day financial situation unchanged or worsened through at least 2027. When economic recovery feels abstract — visible in statistics but not in household budgets — the gap tends to be filled politically. The AfD&#x27;s rise is in substantial part a register of that gap, and the conditions producing it are not expected to ease quickly.</p><p>The implications extend well beyond Germany&#x27;s borders. As the EU&#x27;s largest economy and a major industrial exporter, Germany&#x27;s domestic struggles ripple outward. Weak German demand affects suppliers across Central and Eastern Europe. Higher energy costs compound the competitiveness problems of European manufacturers who already face pressure from cheaper American and Chinese rivals. And the fiscal choices Berlin makes on subsidies, energy pricing, and public investment will shape the broader European debate over industrial policy at a time when that debate is already fractious.</p><p>Politically, Germany has traditionally served as an anchor of EU stability. A governing AfD presence, even at regional level, is already complicating debates over migration policy, climate commitments, and relations with Brussels. If economic stagnation translates into sustained national polarisation, the consequences could extend to EU budget negotiations, common positions on sanctions, and the bloc&#x27;s capacity to act collectively on shared challenges. The next test will come in 2027, when the inflation and labour market forecasts are due to be reviewed — and when German voters will have had time to form a view on whether the AfD&#x27;s governing experiment in the east has delivered on its promises.</p>",
+      "keywords": "Germany, economic recovery, GDP growth, inflation, energy prices, unemployment, AfD, Alternative für Deutschland, Saxony-Anhalt, regional government, ifo Institute, EU economy, German politics, far right, European affairs",
+      "sources": "ifo Institute, GDP and inflation forecasts 2026–2027; ifo Institute, labour market outlook, unemployment projection to 2028; Federal Statistical Office of Germany (Destatis), inflation data November 2026; Saxony-Anhalt state election results, September 2026, as reported in supplied research dossier; national AfD polling data cited in research dossier, unverified across multiple independent sources",
+      "pubDate": "2026-12-16",
+      "chartData": {
+        "values": [
+          2.6,
+          2.7,
+          3.3,
+          6.4
+        ],
+        "labels": [
+          "Inflation Nov 2026 (%)",
+          "Inflation Forecast 2026 (%)",
+          "Inflation Forecast 2027 (%)",
+          "Unemployment 2027 (%)"
+        ]
+      }
+    },
     {
       "id": "article-2136557",
       "title": "Spyware Scandal and Household Hardship Put Greece's Recovery Narrative Under Pressure",
@@ -18076,6 +18102,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261216-germany",
+      "title": "Germany Grows Again, But the Recovery Is Not Convincing Anyone · 16 Dec",
+      "categories": [
+        "cat-q3xena4"
+      ],
+      "duration": "8:24",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_16/Germany_Episode_2026_12_16.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 386,
+      "keywords": "Germany, economic recovery, GDP growth, inflation, energy prices, unemployment, AfD, Alternative für Deutschland, Saxony-Anhalt, regional government, ifo Institute, EU economy, German politics, far right, European affairs",
+      "notes": "Germany's economy is returning to modest growth after a prolonged period of stagnation, but forecasts of rising inflation and a sluggish labour market suggest that most households will not feel the benefit for years. That gap between headline economics and lived experience is reshaping the country's politics, as the far-right Alternative für Deutschland crosses from protest movement to governing force in the east.",
+      "pubDate": "2026-12-16",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_16/Germany_Episode_2026_12_16.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_16/Germany_ShortIllustrated_2026_12_16.mp4"
+    },
     {
       "id": "episode-20261215-greece",
       "title": "Spyware Scandal and Household Hardship Put Greece's Recovery Narrative Under… · 15 Dec",
