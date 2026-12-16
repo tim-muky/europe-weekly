@@ -1,5 +1,5 @@
 {
-  "version": 1797401724189,
+  "version": 1797402305113,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-173c288",
+      "title": "Belgium's Budget Crisis Deepens as Coalition Collapse Threatens EU Fiscal Standing",
+      "categories": [
+        "cat-d7jygr4"
+      ],
+      "excerpt": "Belgian Prime Minister Bart De Wever has resigned after his five-party coalition failed to agree on a plan to reduce the country's deficit by roughly ten billion euros by 2029, plunging the country into political uncertainty. The collapse comes as Belgium's deficit sits at more than five percent of GDP, well above the European Union's three percent reference value. The crisis has triggered a national strike that disrupted transport and cancelled hundreds of flights, exposing a sharp divide over who should bear the costs of fiscal repair.",
+      "body": "<h3>A Government Falls Over a Budget It Could Not Agree To Write</h3><p>Bart De Wever&#x27;s resignation as Prime Minister marks the most dramatic consequence yet of Belgium&#x27;s prolonged fiscal deadlock. The five-party coalition he led disintegrated over a proposed medium-term consolidation package aimed at closing a deficit that, at more than five percent of GDP, stands materially beyond the EU&#x27;s three percent benchmark. The immediate trigger was an inability to agree on the composition of an approximately ten billion euro adjustment targeted for completion by 2029.</p><p>De Wever&#x27;s camp had argued that Belgium&#x27;s debt trajectory was becoming unsustainable and that delaying difficult decisions would make future corrections harsher still. Their proposed approach combined spending restraint with additional revenues, including possible tax changes. Coalition partners and opposition figures countered that the package was politically unbalanced, placing excessive emphasis on cuts while insufficiently targeting wealthier households or addressing corporate taxation. Some parties indicated a preference for new elections over endorsing measures they described as unfair.</p><p>Belgium now operates under a caretaker government, a status that limits its legal authority to take major policy decisions. For citizens, that means potential delays to decisions affecting pensions, healthcare funding, taxes and public investment. For institutions, it raises questions about governing capacity at a moment when credible fiscal action is precisely what EU partners and financial markets are expecting.</p><h3>Unions Take to the Streets as the Austerity Debate Turns Angry</h3><p>The political collapse did not occur in a vacuum. Even before De Wever&#x27;s resignation, the consolidation plan had provoked organised resistance, most visibly in the form of a national strike that disrupted public transport and led to the cancellation of hundreds of flights. The action signalled that what had begun as an abstract deficit debate had become a direct and personal dispute over wages, welfare and public services.</p><p>Trade unions argued that workers and recipients of public services should not be made to pay the main price for what they characterised as fiscal mismanagement. Their objection was partly distributional: the reported package included spending reductions and possible VAT increases, measures that tend to fall more heavily on lower- and middle-income households than on wealthier ones. Unions contended that higher earners and corporations should contribute proportionally more, and that strike action was necessary because negotiations were failing to protect ordinary workers.</p><p>The government&#x27;s pro-consolidation argument retained a defensible factual basis. Belgium&#x27;s fiscal position does support the need for adjustment, and advocates of reform argued that limited reductions now were preferable to a disorderly correction later, when EU fiscal rules or market pressure could impose even greater constraints. However, the available evidence does not establish that the specific package on the table represented the only viable path, nor does it quantify what additional revenue a more progressive approach could realistically generate. The core fact-check conclusion is therefore an uncomfortable one for both sides: the need for adjustment is supported by fiscal data, but the claim that the proposed austerity package represents the fairest adjustment is not proven.</p><h3>What Comes Next, and Why It Matters Beyond Belgium&#x27;s Borders</h3><p>The immediate question is whether Belgium can form a new governing coalition capable of producing a credible budget plan, or whether it moves toward early elections. Either path carries significant costs. Coalition negotiations in Belgium have historically been lengthy affairs, and any new government would inherit the same underlying fiscal arithmetic without the guarantee of a more amenable political majority. Early elections, meanwhile, risk producing a parliament even less disposed to painful compromise.</p><p>For the European Union, the Belgian crisis arrives at a sensitive moment. The bloc&#x27;s revised fiscal framework, which entered force in 2024, requires member states in breach of deficit or debt limits to submit medium-term structural plans demonstrating a credible path to compliance. A prolonged caretaker government in Brussels weakens Belgium&#x27;s ability to submit and implement such a plan, potentially exposing it to the EU&#x27;s excessive deficit procedure and the scrutiny that follows. Belgium thus risks becoming a prominent example of fiscal pressure translating into political paralysis, a dynamic observed elsewhere across the continent in recent years.</p><p>The broader implication extends beyond any single country&#x27;s public finances. Belgium&#x27;s experience illustrates the structural difficulty of enforcing fiscal discipline within coalition governments that must simultaneously satisfy strong labour movements, diverse electoral coalitions and EU obligations. A technically credible deficit reduction plan can still collapse if the political coalitions needed to pass it fracture over questions of fairness and burden-sharing. The unresolved tension between fiscal consolidation and social protection is not unique to Belgium, but Belgium is now one of its most visible test cases. How the country resolves that tension, or fails to, will be watched closely in Brussels, Frankfurt and beyond.</p>",
+      "keywords": "Belgium, budget crisis, Bart De Wever, coalition collapse, deficit, EU fiscal rules, austerity, trade unions, national strike, caretaker government, public finances, social protection, European affairs",
+      "sources": "Belgian government coalition negotiations reporting; European Union fiscal framework reference values; National strike and industrial action reports; Proposed consolidation package details and party positions; Coalition partner and opposition statements on budget negotiations",
+      "pubDate": "2026-12-16",
+      "chartData": {
+        "values": [
+          5.0,
+          3.0
+        ],
+        "labels": [
+          "Belgium Deficit (% GDP)",
+          "EU Reference Value (% GDP)"
+        ]
+      }
+    },
     {
       "id": "article-8ba9f6e",
       "title": "France Faces a Double Reckoning: Austerity at Home and a Nuclear Bet Abroad",
@@ -18124,6 +18146,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261216-belgium",
+      "title": "Belgium's Budget Crisis Deepens as Coalition Collapse Threatens EU Fiscal… · 16 Dec",
+      "categories": [
+        "cat-d7jygr4"
+      ],
+      "duration": "8:05",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_16/Belgium_Episode_2026_12_16.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 388,
+      "keywords": "Belgium, budget crisis, Bart De Wever, coalition collapse, deficit, EU fiscal rules, austerity, trade unions, national strike, caretaker government, public finances, social protection, European affairs",
+      "notes": "Belgian Prime Minister Bart De Wever has resigned after his five-party coalition failed to agree on a plan to reduce the country's deficit by roughly ten billion euros by 2029, plunging the country into political uncertainty. The collapse comes as Belgium's deficit sits at more than five percent of GDP, well above the European Union's three percent reference value. The crisis has triggered a national strike that disrupted transport and cancelled hundreds of flights, exposing a sharp divide over who should bear the costs of fiscal repair.",
+      "pubDate": "2026-12-16",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_16/Belgium_Episode_2026_12_16.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_16/Belgium_ShortIllustrated_2026_12_16.mp4"
+    },
     {
       "id": "episode-20261216-france",
       "title": "France Faces a Double Reckoning: Austerity at Home and a Nuclear Bet Abroad · 16 Dec",
