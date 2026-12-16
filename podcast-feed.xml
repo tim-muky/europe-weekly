@@ -33,6 +33,23 @@
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>Netherlands: Between Washington and the Checkout Queue · 16 Dec</title>
+      <description>The Netherlands faces simultaneous pressure from without and within: a transatlantic dispute over whether Washington can dictate export rules for one of Europe&apos;s most strategically important companies, and a domestic affordability crisis that persists even as headline inflation eases. Together, the two developments illuminate the limits of Dutch economic sovereignty in a world of competing powers and rising costs. For citizens and policymakers alike, the choices ahead carry consequences that will extend well beyond Dutch borders.
+
+Europe Weekly is independent. If it&apos;s useful to you, you can support it on Ko-fi: https://ko-fi.com/europeweekly</description>
+      <enclosure url="https://op3.dev/e/audio.europe-weekly.eu/episodes/v3/2026_12_16/Netherlands_Episode_2026_12_16.mp3" length="6696792" type="audio/mpeg"/>
+      <guid isPermaLink="false">episode-20261216-netherlands</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <link>https://europe-weekly.eu/episode.html?id=episode-20261216-netherlands</link>
+      <itunes:duration>8:33</itunes:duration>
+      <itunes:season>2</itunes:season>
+      <itunes:episode>389</itunes:episode>
+      <itunes:image href="https://audio.europe-weekly.eu/podcast-cover.jpg"/>
+      <itunes:keywords>ASML, Netherlands, export controls, MATCH Act, semiconductor, China, Dutch sovereignty, transatlantic relations, inflation, cost of living, affordability, energy support, wage growth, European economic security, technology policy</itunes:keywords>
+      <podcast:transcript url="https://audio.europe-weekly.eu/episodes/v3/2026_12_16/Netherlands_Episode_2026_12_16.txt" type="text/plain" language="en"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Belgium&apos;s Budget Crisis Deepens as Coalition Collapse Threatens EU Fiscal… · 16 Dec</title>
       <description>Belgian Prime Minister Bart De Wever has resigned after his five-party coalition failed to agree on a plan to reduce the country&apos;s deficit by roughly ten billion euros by 2029, plunging the country into political uncertainty. The collapse comes as Belgium&apos;s deficit sits at more than five percent of GDP, well above the European Union&apos;s three percent reference value. The crisis has triggered a national strike that disrupted transport and cancelled hundreds of flights, exposing a sharp divide over who should bear the costs of fiscal repair.
 
@@ -4523,7 +4540,7 @@ Europe Weekly is independent. If it&apos;s useful to you, you can support it on 
       <description>Ireland&apos;s government is navigating simultaneous crises in migration policy and economic messaging, with public confidence fraying on both fronts. Ministers are tightening asylum rules while defending a headline growth story that critics say obscures deeper fragilities. The combination is creating a politically volatile environment ahead of what could be a defining period for the ruling coalition.
 
 Europe Weekly is independent. If it&apos;s useful to you, you can support it on Ko-fi: https://ko-fi.com/europeweekly</description>
-      <enclosure url="https://op3.dev/e/audio.europe-weekly.eu/episodes/v3/2026_08_03/Ireland_Episode_2026_08_03.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://op3.dev/e/audio.europe-weekly.eu/episodes/v3/2026_08_03/Ireland_Episode_2026_08_03.mp3" length="5350684" type="audio/mpeg"/>
       <guid isPermaLink="false">episode-20260803-ireland</guid>
       <pubDate>Mon, 03 Aug 2026 00:00:00 GMT</pubDate>
       <link>https://europe-weekly.eu/episode.html?id=episode-20260803-ireland</link>
