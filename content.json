@@ -1,5 +1,5 @@
 {
-  "version": 1797402870874,
+  "version": 1797487537094,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,32 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-c3a2e1b",
+      "title": "Bulgaria's Fiscal Squeeze: Ambitious Deficit Targets Meet Household Pain and Credibility Questions",
+      "categories": [
+        "cat-5zyoo2c"
+      ],
+      "excerpt": "Bulgaria has set out a multi-year plan to cut its general-government deficit below 3% of GDP by 2029, but independent forecasters and EU institutions warn the medium-term targets remain exposed to serious implementation risks. At the same time, annual inflation running at 5.9% is eroding household purchasing power and driving government approval ratings to historic lows. The combination raises a pointed question: can Sofia restore fiscal credibility without deepening the cost-of-living crisis that is already undermining public trust?",
+      "body": "<h3>A Consolidation Plan Under Scrutiny</h3><p>Bulgaria&#x27;s 2027 budget sets a clear downward path for the general-government deficit: from roughly 5% of GDP in 2026 to 4.2% in 2027, then to 3.5% in 2028 and below 3% in 2029. For a government seeking to demonstrate fiscal discipline and advance its European integration agenda, those numbers represent a coherent, if demanding, multi-year commitment.</p><p>The government&#x27;s case rests on the argument that directional progress is real. Both Sofia&#x27;s own projections and the European Commission&#x27;s near-term forecast point to a deficit of around 4.2% of GDP in 2027, suggesting at least short-term alignment. Ministers have framed fiscal restraint as essential to protecting Bulgaria&#x27;s borrowing position, preserving access to EU structural funds and maintaining macroeconomic stability ahead of deeper integration into the European economic framework.</p><p>Yet the plan&#x27;s credibility weakens considerably beyond the near term. Fitch has flagged medium-term implementation risks, and the Commission&#x27;s own projections reportedly place Bulgaria&#x27;s 2028 deficit at 4.8% of GDP, well above the government&#x27;s 3.5% target. The EU has also found Bulgaria at risk of material non-compliance with its expenditure rule, citing projected cumulative deviations of 2.3% of GDP. The most precise verdict is that Bulgaria has a plausible short-term consolidation path, but its medium-term credibility remains unproven.</p><h3>Inflation Keeps Rising, and So Does Public Anger</h3><p>The fiscal debate does not unfold in isolation. Bulgaria&#x27;s National Statistical Institute recorded annual CPI inflation of 5.9% in November 2026, with a monthly increase of 0.3%. For households whose wages, pensions or savings have not kept pace with rising food, energy, transport and service costs, those figures translate into a sustained loss of purchasing power, regardless of how they are characterised in official communications.</p><p>The government has pointed to retail trade volume growth of 3.8% year-on-year in October as evidence that consumption has not collapsed, and argues that monthly price increases remain contained. That is technically defensible, but politically fragile. Slower price increases are not the same as lower prices, and an annual rate of 5.9% represents a meaningful erosion of living standards. The opposition has seized on the distinction, accusing the government of conflating a reduced pace of inflation with an actual improvement in household finances.</p><p>The polling data are consistent with a public that has drawn its own conclusions. A Myara survey found that only 28.7% of respondents viewed the government positively, compared with 56.2% who viewed it negatively. A separate Alpha Research poll recorded a cabinet approval rating of 31% positive against 40% negative. Neither survey proves that inflation alone is driving dissatisfaction, but both are compatible with an electorate responding sharply to economic and institutional performance. Notably, 62% of respondents opposed holding early elections, suggesting frustration without confidence that another vote would change outcomes. The national mood is best described as financially pressured and politically resigned.</p><h3>Who Bears the Cost, and What Comes Next</h3><p>The deeper tension in Bulgaria&#x27;s current predicament is distributional. Fiscal consolidation, by definition, requires that spending grow more slowly than it otherwise would, or that revenues rise, or both. In practice, that means choices about public-sector wages, pension adjustments, social transfers and investment expenditure. Trade unions, which represent workers and pensioners directly exposed to those choices, are likely to resist consolidation measures that restrain labour incomes or weaken public services, adding a layer of political difficulty that the headline deficit targets do not capture.</p><p>For investors and EU institutions, the credibility test is not whether the budget document contains a target below 3%, but whether revenues materialise as projected and spending commitments remain under control once wages, pensions and defence compete for limited fiscal space. A failure to meet the 2028 or 2029 targets could raise borrowing costs, complicate Bulgaria&#x27;s relationship with EU fiscal oversight mechanisms and weaken confidence in its broader economic management at a sensitive moment in its European integration trajectory.</p><p>The next concrete milestones will be the Commission&#x27;s spring fiscal assessment and the mid-year budget review, both of which will offer early signals on whether revenue assumptions are holding. If monthly inflation remains above 0.3% or the wage and social-spending pressures prove larger than budgeted, the government will face a difficult choice between defending its targets and absorbing the political cost of further household pain. Bulgaria is not navigating a simple trade-off between fiscal responsibility and economic generosity. It is managing a harder problem: how to restore fiscal credibility at a moment when the population that must accept the adjustment has already run out of patience.</p>",
+      "keywords": "Bulgaria, fiscal consolidation, deficit, EU fiscal rules, inflation, cost of living, Fitch, European Commission, government approval, household finances, public spending, Eurostat, CPI, budget credibility, Eastern Europe",
+      "sources": "Bulgaria 2027 budget fiscal framework and multi-year deficit projections; Fitch ratings assessment on Bulgaria medium-term implementation risks; European Commission fiscal projections and expenditure rule compliance assessment for Bulgaria; Bulgaria National Statistical Institute, CPI data November 2026; Eurostat-linked reporting on Bulgaria retail trade volumes, October 2026; Myara poll on Bulgaria government approval ratings; Alpha Research poll on Bulgaria cabinet ratings and early election sentiment",
+      "pubDate": "2026-12-17",
+      "chartData": {
+        "values": [
+          5.0,
+          4.2,
+          4.8,
+          3.5
+        ],
+        "labels": [
+          "Deficit 2026 (Actual Est.)",
+          "Deficit 2027 (Gov. Target)",
+          "Deficit 2028 (EC Forecast)",
+          "Deficit 2028 (Gov. Target)"
+        ]
+      }
+    },
     {
       "id": "article-88a6b1a",
       "title": "Between Washington and the Checkout Queue: The Twin Pressures Reshaping Dutch Economic Security",
@@ -18170,6 +18196,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261217-bulgaria",
+      "title": "Bulgaria's Fiscal Squeeze: Ambitious Deficit Targets Meet Household Pain and… · 17 Dec",
+      "categories": [
+        "cat-5zyoo2c"
+      ],
+      "duration": "8:36",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_17/Bulgaria_Episode_2026_12_17.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 390,
+      "keywords": "Bulgaria, fiscal consolidation, deficit, EU fiscal rules, inflation, cost of living, Fitch, European Commission, government approval, household finances, public spending, Eurostat, CPI, budget credibility, Eastern Europe",
+      "notes": "Bulgaria has set out a multi-year plan to cut its general-government deficit below 3% of GDP by 2029, but independent forecasters and EU institutions warn the medium-term targets remain exposed to serious implementation risks. At the same time, annual inflation running at 5.9% is eroding household purchasing power and driving government approval ratings to historic lows. The combination raises a pointed question: can Sofia restore fiscal credibility without deepening the cost-of-living crisis that is already undermining public trust?",
+      "pubDate": "2026-12-17",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_17/Bulgaria_Episode_2026_12_17.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_17/Bulgaria_ShortIllustrated_2026_12_17.mp4"
+    },
     {
       "id": "episode-20261216-netherlands",
       "title": "Netherlands: Between Washington and the Checkout Queue · 16 Dec",
