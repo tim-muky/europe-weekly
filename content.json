@@ -1,5 +1,5 @@
 {
-  "version": 1797487537094,
+  "version": 1797488086183,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-626f67c",
+      "title": "Slovenia's Reform Referendum Defeat Exposes Europe's Deepest Political Fault Line",
+      "categories": [
+        "cat-d8v8u9s"
+      ],
+      "excerpt": "Slovenian voters rejected Prime Minister Janez Janša's sweeping economic reform package by nearly 59% to 41% on 6 December, delivering a sharp political rebuke that goes beyond the specifics of the legislation. The result lays bare a tension familiar across the European Union: governments pressed to modernise ageing welfare states while citizens resist reforms they perceive as shifting economic risk onto households. Slovenia now faces the challenge of pursuing fiscal sustainability and competitiveness without the legislative tools it sought.",
+      "body": "<h3>A Decisive Vote Against a Contested Package</h3><p>Preliminary results showed 58.7% of Slovenian voters rejecting the government&#x27;s broad reform package, which bundled together tax changes, labour and social-security measures, pension rules and measures affecting healthcare. The margin was clear and unambiguous. For the Janša government, it represents not merely a legislative setback but a verdict on a governing model that critics argued favoured high earners and businesses while asking ordinary citizens to absorb greater insecurity in retirement, employment and access to public services.</p><p>The government had argued that the package would make Slovenia more competitive, reduce burdens on businesses and workers, and modernise public services at a time when the country faces long-term pressures from an ageing population and rising labour costs. Officials were careful to note that a referendum result, while politically damaging, is not equivalent to losing a parliamentary election. It strikes down specific legislation, not the cabinet itself. Nevertheless, the defeat leaves the government without its central legislative instrument and facing questions about how it intends to proceed.</p><p>Trade unions and opposition parties framed the result as a defence of social solidarity. Their strongest argument, and one the vote appeared to support, was that voters rejected not simply individual provisions but the underlying logic of distributing reform costs downward while concentrating benefits elsewhere. That framing proved persuasive enough to mobilise a substantial majority, suggesting the government had failed to demonstrate that the package&#x27;s sacrifices would be broadly shared.</p><h3>Inflation Is Easing, But Household Pressures Remain Real</h3><p>The referendum defeat forces attention onto Slovenia&#x27;s economic condition and what options remain available to policymakers. The government&#x27;s secondary argument has been that the country&#x27;s fundamentals are sound, pointing to Banka Slovenije projections that describe growth strengthening in coming years and inflation moving back toward the 2% target. The central bank projected inflation at approximately 2.5% at the end of 2025, with further moderation expected thereafter, while food and services prices were identified as continuing sources of pressure.</p><p>That picture, however, requires careful interpretation. Opponents of the government are correct to draw a sharp distinction between a falling inflation rate and a falling price level. When inflation eases from elevated levels, prices do not reverse. They simply rise more slowly. A household that absorbed significant cost increases in food, energy, housing and services over recent years may hear official reassurances about improving indicators while still experiencing a meaningfully diminished standard of living. The gap between macroeconomic narrative and lived experience is precisely where public distrust tends to concentrate.</p><p>Banka Slovenije&#x27;s projections do not suggest Slovenia faces an imminent macroeconomic emergency. Moderate growth and easing inflation describe a resilient if unspectacular outlook. But resilience at the national level does not automatically restore purchasing power for households that accumulated losses during the recent inflationary period, nor does it resolve longer waiting times for healthcare or uncertainty about pension adequacy. The government retains a credible argument that productivity-enhancing investment and structural reform remain necessary. What the referendum demonstrated is that the specific distribution of costs and benefits in this package did not persuade voters that those arguments applied to them.</p><h3>A Familiar Dilemma for Europe, With No Easy Resolution</h3><p>Slovenia&#x27;s referendum result is a local political event, but it illustrates a challenge that runs through European economic governance more broadly. Governments across the EU face pressure from ageing demographics, constrained fiscal space and competitiveness concerns that make structural reform a persistent recommendation from institutions including the European Commission and national central banks. At the same time, voters across the continent have shown increasing resistance to reform packages they perceive as transferring economic risk from the state to individual households, particularly when those reforms are packaged alongside tax relief for higher earners or reductions in collective protections.</p><p>The defeat leaves the Janša government with limited immediate options. It could attempt to disaggregate the rejected package, advancing individual measures through parliament in forms less easily characterised as a coherent attack on the welfare state. It could seek new social dialogue with trade unions to build a reform agenda with broader buy-in. Or it could enter a period of political retrenchment ahead of any future electoral test. Each path carries risks and none resolves the underlying fiscal and demographic pressures that informed the original package.</p><p>For EU observers, the more significant question is whether Slovenia&#x27;s experience signals a wider pattern. Stable headline economic data, as Banka Slovenije&#x27;s projections provide, have not proved sufficient to generate political consent for reforms that redistribute economic risk. Until governments can credibly demonstrate that reform benefits will reach wages, pensions and public services in ways citizens can recognise in daily life, the political arithmetic of reform will remain difficult. Slovenia&#x27;s next test will be whether a revised strategy, built on narrower measures and genuine negotiation rather than a sweeping package, can bridge the gap between economic necessity and democratic consent.</p>",
+      "keywords": "Slovenia, referendum, Janez Janša, economic reform, welfare state, tax cuts, Banka Slovenije, inflation, EU fiscal policy, pensions, labour rights, healthcare, structural reform, European Union, cost of living",
+      "sources": "Slovenian referendum preliminary results, 6 December; Banka Slovenije economic projections and inflation outlook; Government of Slovenia statements on reform package objectives; Opposition and trade union statements on referendum campaign",
+      "pubDate": "2026-12-17",
+      "chartData": {
+        "values": [
+          58.7,
+          41.3
+        ],
+        "labels": [
+          "Against reform package",
+          "In favour of reform package"
+        ]
+      }
+    },
     {
       "id": "article-c3a2e1b",
       "title": "Bulgaria's Fiscal Squeeze: Ambitious Deficit Targets Meet Household Pain and Credibility Questions",
@@ -18196,6 +18218,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261217-slovenia",
+      "title": "Slovenia's Reform Referendum Defeat Exposes Europe's Deepest Political Fault… · 17 Dec",
+      "categories": [
+        "cat-d8v8u9s"
+      ],
+      "duration": "8:50",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_17/Slovenia_Episode_2026_12_17.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 391,
+      "keywords": "Slovenia, referendum, Janez Janša, economic reform, welfare state, tax cuts, Banka Slovenije, inflation, EU fiscal policy, pensions, labour rights, healthcare, structural reform, European Union, cost of living",
+      "notes": "Slovenian voters rejected Prime Minister Janez Janša's sweeping economic reform package by nearly 59% to 41% on 6 December, delivering a sharp political rebuke that goes beyond the specifics of the legislation. The result lays bare a tension familiar across the European Union: governments pressed to modernise ageing welfare states while citizens resist reforms they perceive as shifting economic risk onto households. Slovenia now faces the challenge of pursuing fiscal sustainability and competitiveness without the legislative tools it sought.",
+      "pubDate": "2026-12-17",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_17/Slovenia_Episode_2026_12_17.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_17/Slovenia_ShortIllustrated_2026_12_17.mp4"
+    },
     {
       "id": "episode-20261217-bulgaria",
       "title": "Bulgaria's Fiscal Squeeze: Ambitious Deficit Targets Meet Household Pain and… · 17 Dec",
