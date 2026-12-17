@@ -1,5 +1,5 @@
 {
-  "version": 1797488684819,
+  "version": 1797489248833,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,32 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-430d58a",
+      "title": "Croatia's Coalition Collapse and Cost-of-Living Squeeze Test Plenković's Grip on Power",
+      "categories": [
+        "cat-kbuqz4q"
+      ],
+      "excerpt": "Prime Minister Andrej Plenković's government lost its coalition majority after the nationalist Homeland Movement withdrew over a dispute rooted in wartime memory, leaving him dependent on ad hoc parliamentary support. At the same time, Croatian households continue to face elevated inflation despite encouraging headline economic figures. Together, the two crises pose a defining test of whether Plenković can govern effectively and retain public confidence ahead of a critical budgetary and political year.",
+      "body": "<h3>A Memorial, a Dismissal, and the End of a Coalition</h3><p>The immediate trigger for the coalition&#x27;s collapse was a dispute over a proposed memorial park for the Zec family, ethnic Serb civilians killed during Croatia&#x27;s 1991 to 1995 war of independence. When Prime Minister Andrej Plenković dismissed Agriculture Minister David Vlajčić, the Homeland Movement, known by its Croatian acronym DP, interpreted the move as a capitulation to left-wing and Serb-minority parties on a question it regards as central to Croatian national identity. The DP&#x27;s eight parliamentary seats have since been withdrawn from the governing arrangement, leaving Plenković short of the 76-seat majority required in the 151-member Sabor.</p><p>Plenković&#x27;s office argued that Vlajčić&#x27;s removal was a managerial and political decision unrelated to any intent to destabilise the coalition. The government further pointed to the passage of the 2027 budget with 82 votes as evidence that it retains the capacity to assemble working majorities on a case-by-case basis, even without a formal coalition partner holding those seats in reserve.</p><p>That argument, however, describes a narrower achievement than the government&#x27;s public framing suggests. The budget vote drew support from independent MPs and several opposition figures, while a number of Serb-party representatives abstained. A single successful vote does not constitute a durable governing majority, and critics from across the opposition have noted that a government reliant on ad hoc alliances lacks the consistent mandate needed to drive sustained policy.</p><h3>Wartime Memory as a Political Fault Line</h3><p>The Zec family dispute illustrates a recurring tension in Croatian politics between EU-oriented pragmatism and the demands of nationalist constituencies. The Homeland Movement argued that recognising Serb civilian victims through a state-sponsored memorial crosses a symbolic threshold that its voters will not accept. For Plenković&#x27;s HDZ, managing that tension has long been a balancing act between Zagreb&#x27;s pro-European establishment and a base with deep attachments to the wartime independence narrative.</p><p>Opposition parties seized on the coalition&#x27;s collapse to argue that the government is now structurally unstable. Claims that early elections are inevitable remain premature, however. A formal confidence vote, a replacement coalition agreement, or a new parliamentary arrangement would need to precede any such outcome. What is already clear is that Croatia&#x27;s governing model faces a stress test: whether a centre-right prime minister can secure workable majorities when a nationalist partner treats the recognition of minority victims as a red line.</p><p>For the European Union, the episode carries implications beyond Croatian domestic politics. Croatia sits at the EU&#x27;s border with the Western Balkans, a region where historical memory, minority rights, and democratic resilience are closely watched. Brussels has consistently pressed member states in the region to advance historical reconciliation. A governing crisis triggered by resistance to that process sends a signal that is difficult to ignore in EU capitals.</p><h3>Resilient Growth, Persistent Prices, and a Divided Public Mood</h3><p>Plenković&#x27;s political difficulties are unfolding against an economic backdrop that is better than its presentation might suggest, though still short of the relief that households are looking for. Real GDP grew by 2.9 percent year-on-year in the third quarter of 2026, and unemployment stood at 4.4 percent in October, below the broader EU average reported in the same period. Harmonised consumer price inflation fell from 4.4 percent in October to 3.8 percent in November, a decline of 0.6 percentage points in a single month.</p><p>The government has cited these figures to argue that Croatia is growing, employment is strong, and inflation is moving in the right direction despite political turbulence. Trade unions and opposition parties dispute that framing. A lower inflation rate means prices are rising more slowly, they argue, not that prices have fallen. With core inflation at 3.2 percent in November, price pressure is not confined to volatile energy and food categories. Accumulated increases in groceries, housing, utilities, and services continue to erode purchasing power even as the headline figures improve.</p><p>The distinction matters well beyond economic semantics. It shapes how citizens interpret government performance claims, affects wage negotiations and pension adjustments, and influences political trust in a period of institutional uncertainty. Croatia presents the EU with a pointed illustration of a broader post-pandemic dynamic: strong growth and relatively low unemployment can coexist with persistent household frustration, and political instability can make it harder for a government to sustain the reforms needed to address both. Whether Plenković can hold that combination together, without a stable coalition and against a backdrop of unresolved historical grievances, will shape Croatia&#x27;s standing inside the EU as much as any single economic indicator.</p>",
+      "keywords": "Croatia, Andrej Plenković, HDZ, Homeland Movement, coalition collapse, Zec family memorial, Croatian politics, Sabor, inflation Croatia, Croatian GDP, cost of living, EU minority rights, Western Balkans, Croatian budget 2027, political instability",
+      "sources": "Croatian Government statements on coalition restructuring and budget vote, ref [1]; 2027 Croatian State Budget parliamentary vote record, ref [2] and [6]; Croatian Bureau of Statistics, GDP Q3 2026, ref [5]; Croatian Bureau of Statistics, unemployment data October 2026, ref [7]; Eurostat Harmonised Index of Consumer Prices, October–November 2026, ref [10]; Homeland Movement public statements on coalition withdrawal, ref [1] and [4]",
+      "pubDate": "2026-12-17",
+      "chartData": {
+        "values": [
+          2.9,
+          4.4,
+          3.8,
+          3.2
+        ],
+        "labels": [
+          "GDP Growth Q3 2026 (%)",
+          "Unemployment Oct 2026 (%)",
+          "HICP Inflation Nov 2026 (%)",
+          "Core Inflation Nov 2026 (%)"
+        ]
+      }
+    },
     {
       "id": "article-63a4974",
       "title": "Romania Faces Twin Crises of Fiscal Strain and Industrial Decline as EU Watches Closely",
@@ -18240,6 +18266,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261217-croatia",
+      "title": "Croatia's Coalition Collapse and Cost-of-Living Squeeze Test Plenković's Grip… · 17 Dec",
+      "categories": [
+        "cat-kbuqz4q"
+      ],
+      "duration": "8:18",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_17/Croatia_Episode_2026_12_17.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 393,
+      "keywords": "Croatia, Andrej Plenković, HDZ, Homeland Movement, coalition collapse, Zec family memorial, Croatian politics, Sabor, inflation Croatia, Croatian GDP, cost of living, EU minority rights, Western Balkans, Croatian budget 2027, political instability",
+      "notes": "Prime Minister Andrej Plenković's government lost its coalition majority after the nationalist Homeland Movement withdrew over a dispute rooted in wartime memory, leaving him dependent on ad hoc parliamentary support. At the same time, Croatian households continue to face elevated inflation despite encouraging headline economic figures. Together, the two crises pose a defining test of whether Plenković can govern effectively and retain public confidence ahead of a critical budgetary and political year.",
+      "pubDate": "2026-12-17",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_17/Croatia_Episode_2026_12_17.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_17/Croatia_ShortIllustrated_2026_12_17.mp4"
+    },
     {
       "id": "episode-20261217-romania",
       "title": "Romania Faces Twin Crises of Fiscal Strain and Industrial Decline · 17 Dec",
