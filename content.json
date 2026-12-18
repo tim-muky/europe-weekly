@@ -1,5 +1,5 @@
 {
-  "version": 1797614949288,
+  "version": 1797615433434,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,30 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-a545c28",
+      "title": "Hungary Walks a Tightrope Between Fiscal Repair and European Rehabilitation",
+      "categories": [
+        "cat-no95m3z"
+      ],
+      "excerpt": "Prime Minister Péter Magyar's government is simultaneously attempting to rein in one of the European Union's largest budget deficits and restore Hungary's standing with Brussels after years of institutional conflict. Both efforts carry significant risks and depend on credibility that has yet to be earned. The twin challenges of economic discipline at home and political rehabilitation abroad will define Hungary's trajectory for years to come.",
+      "body": "<h3>A Budget That Promises Much and Must Deliver More</h3><p>Hungary&#x27;s new government has set itself an ambitious fiscal target: cutting the budget deficit from an estimated 7.5 percent of GDP in 2026 to 4.9 percent in 2027, while simultaneously funding more than two trillion forints in new spending on pensions, public-sector wages and family allowances. The plan, presented as a managed transition rather than a shock adjustment, is the centrepiece of Prime Minister Péter Magyar&#x27;s domestic agenda and his clearest attempt to draw a line under years of loose public finances.</p><p>Hungary&#x27;s Fiscal Council offered qualified support, judging the 4.9 percent target to be well-founded while warning that spending reductions must be implemented strictly. That conditional endorsement captures the core tension in the budget: the government is asking citizens and creditors alike to believe that deficit reduction and expanded social commitments can coexist, a combination that most fiscal authorities view with caution.</p><p>The economic backdrop offers limited room for error. The Magyar Nemzeti Bank forecasts GDP growth of 1.6 percent in 2026 rising to 2.5 percent in 2027, modest figures that leave the budget vulnerable to revenue shortfalls if growth disappoints. Inflation, meanwhile, is not a resolved problem. Consumer prices rose 2.2 percent year-on-year in November 2026, but the central bank expects the annual average to climb from 1.7 percent in 2026 to 3.6 percent in 2027, meaning households may face renewed purchasing-power pressure precisely as the government asks for patience on spending restraint.</p><h3>Opposition Calls the Plan Concealed Austerity</h3><p>Critics of the budget argue that its fiscal arithmetic depends on optimistic assumptions that may not survive contact with reality. If tax revenues underperform or growth slows, the government would face an uncomfortable choice: cut deeper into public services, raise taxes further, or allow the deficit to widen, undermining the very credibility the plan is designed to restore. Opposition parties have framed this risk directly, arguing that the budget represents austerity dressed in the language of social protection.</p><p>Trade unions have welcomed the headline commitments on public-sector wages but indicated they will judge the government not by its allocations but by outcomes: real purchasing power, job security and the actual cost of essential goods and services. That framing reflects the broader public mood, which analysts describe as anxious and sceptical rather than hostile. Many Hungarians have lived through repeated cycles of pre-election generosity followed by post-election adjustment, and institutional memory of that pattern has not faded.</p><p>The government&#x27;s strongest counter-argument is directional: after years of deficits that left Hungary among the EU&#x27;s most fiscally exposed member states, it is at least moving toward consolidation rather than away from it. Whether the pace and composition of that consolidation hold through 2027 is a question that markets, EU institutions and Hungarian voters will all be watching closely.</p><h3>Brussels Opens a Door, But Does Not Declare the Case Closed</h3><p>Hungary&#x27;s relationship with the European Union underwent a significant symbolic shift when the European Parliament called on the Council to end the Article 7 procedure, citing reforms introduced after the April 2026 election and concluding that there was no longer a clear risk of a serious breach of EU values. The move marks the most substantive improvement in relations between Budapest and Brussels in nearly a decade, and the government has presented it as validation of its decision to change course on democratic governance.</p><p>Reported reforms include Hungary joining the European Public Prosecutor&#x27;s Office and progress on anti-corruption safeguards, judicial independence and media freedom. From the government&#x27;s perspective, the Parliament&#x27;s position creates a foundation for rebuilding investor confidence, improving access to EU structural and cohesion funds that were frozen under the previous administration, and operating within rather than against the bloc&#x27;s institutional framework. That shift in posture, if sustained, would have material consequences for the Hungarian economy.</p><p>Yet the European Parliament was careful to avoid offering a clean bill of health. Its resolution retains benchmarks and calls for periodic review, meaning Hungary faces conditional normalization rather than unconditional political rehabilitation. Opposition voices in Budapest and civil society organisations have made the same point: a parliamentary resolution reflects political progress, not institutional proof. Democratic safeguards, they argue, require enforcement over time, and Brussels should verify that reforms survive political pressure before treating the dispute as settled. The mood across Hungary and in EU capitals is best described as cautiously optimistic but watchful, an atmosphere of opportunity tempered by accumulated distrust on both sides.</p>",
+      "keywords": "Hungary, Péter Magyar, EU Article 7, budget deficit, fiscal consolidation, European Parliament, rule of law, Magyar Nemzeti Bank, inflation, GDP growth, Brussels, Orbán, public spending, democratic reforms, EU funds",
+      "sources": "Hungarian government 2027 budget documentation; Hungary Fiscal Council assessment of 2027 deficit target; European Parliament resolution on Article 7 procedure, 2026; European Parliament debate record and benchmark conditions; Magyar Nemzeti Bank GDP growth forecast, 2026–2027; Magyar Nemzeti Bank inflation outlook, 2026–2027",
+      "pubDate": "2026-12-18",
+      "chartData": {
+        "values": [
+          7.5,
+          4.9,
+          3.0
+        ],
+        "labels": [
+          "Deficit 2026 (% GDP)",
+          "Deficit 2027 Target (% GDP)",
+          "EU Limit Target by 2030 (% GDP)"
+        ]
+      }
+    },
     {
       "id": "article-4f91d04",
       "title": "Slovakia Caught Between Fiscal Pain and Labour Paradox as Fico Government Faces Dual Squeeze",
@@ -18314,6 +18338,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261218-hungary",
+      "title": "Hungary Walks a Tightrope Between Fiscal Repair and European Rehabilitation · 18 Dec",
+      "categories": [
+        "cat-no95m3z"
+      ],
+      "duration": "8:24",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_18/Hungary_Episode_2026_12_18.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 396,
+      "keywords": "Hungary, Péter Magyar, EU Article 7, budget deficit, fiscal consolidation, European Parliament, rule of law, Magyar Nemzeti Bank, inflation, GDP growth, Brussels, Orbán, public spending, democratic reforms, EU funds",
+      "notes": "Prime Minister Péter Magyar's government is simultaneously attempting to rein in one of the European Union's largest budget deficits and restore Hungary's standing with Brussels after years of institutional conflict. Both efforts carry significant risks and depend on credibility that has yet to be earned. The twin challenges of economic discipline at home and political rehabilitation abroad will define Hungary's trajectory for years to come.",
+      "pubDate": "2026-12-18",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_18/Hungary_Episode_2026_12_18.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_18/Hungary_ShortIllustrated_2026_12_18.mp4"
+    },
     {
       "id": "episode-20261218-slovakia",
       "title": "Slovakia Caught Between Fiscal Pain and Labour Paradox · 18 Dec",
