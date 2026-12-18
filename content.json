@@ -1,5 +1,5 @@
 {
-  "version": 1797489248833,
+  "version": 1797614471217,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,32 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-f6ee733",
+      "title": "Czech Windfall Tax and Defence Costs Put Prague's Budget Under Competing Pressures",
+      "categories": [
+        "cat-p4f2tu7"
+      ],
+      "excerpt": "The Czech government is simultaneously pursuing a contested windfall tax on refinery profits and planning a significant rise in defence spending, creating tensions that reach from household fuel prices to NATO commitments and EU competition rules. A projected deficit of roughly 3.5 percent of GDP by 2027 underscores how limited Prague's fiscal room has become. The two disputes together expose a fundamental question: who bears the cost of security, energy and industrial resilience in a mid-sized European economy under sustained geopolitical pressure.",
+      "body": "<h3>A Tax on Refinery Profits Triggers a Cross-Border Battle</h3><p>The Czech government is pushing forward with a temporary 50 percent levy on refinery-margin increases above 2025 levels, a measure narrowly targeted at Orlen Unipetrol&#x27;s two Czech refineries. The Finance Ministry estimates the tax would raise at least 5.5 billion Czech crowns in 2026, revenue the government says is needed to help finance defence, energy and social priorities at a moment when the state budget faces pressure from multiple directions.</p><p>The proposal has met forceful resistance. The opposition-controlled Senate has proposed a softer formula, including a tax-free allowance covering the first 20 percent increase in margins and broader cost deductions. Orlen Unipetrol, the Czech subsidiary of Poland&#x27;s state-controlled Orlen group, argues the levy could jeopardise planned investment of roughly 16 billion crowns and has asked the European Commission to examine whether the measure conflicts with EU competition or state-aid rules. That request gives the dispute a cross-border dimension that Prague cannot fully control, since any Commission finding against the tax would have implications for how member states design similar instruments elsewhere.</p><p>The government has enough votes in the Chamber of Deputies to reject the Senate&#x27;s amendments and pass the original text into law. Whether it chooses to do so, or seeks a compromise to reduce the legal risk, is expected to become clear within weeks. For motorists and businesses, the most practical concern is whether companies pass any part of the tax burden through to pump prices. No conclusive evidence is yet available to show that such pass-through will occur, but the possibility adds political sensitivity to what is already a divisive debate.</p><h3>Defence Spending and a Widening Deficit Compress Fiscal Space</h3><p>Underlying the refinery dispute is a broader fiscal dilemma. NATO has reportedly criticised Czech defence spending, which stood at approximately 1.86 percent of GDP, as insufficient given the security environment in Europe. The government&#x27;s response has been to increase security-related outlays, arguing that such investment cannot be postponed in a continent still shaped by the consequences of Russia&#x27;s war against Ukraine. A reported cyberattack on the Interior Ministry has reinforced the government&#x27;s case that resilience spending is a core state responsibility rather than a discretionary item.</p><p>The cost, however, is measurable. The OECD projects that the Czech general-government deficit will rise from an estimated 2.7 percent of GDP in 2026 to around 3.5 percent in 2027, as spending commitments outpace revenue. Critics, including opposition politicians focused on fiscal discipline, argue that the government is attempting to fund defence, industrial support and political programmes simultaneously without adequate revenue, reducing the country&#x27;s ability to respond to a future energy shock or economic downturn. The OECD also notes that inflation is expected to remain above target through 2028, meaning that falling inflation rates do not translate into lower costs for households on food, fuel or housing.</p><p>The economic backdrop offers some comfort. The OECD projects Czech GDP growth of 1.7 percent in 2026, rising to 2.1 percent in 2027 and 2.3 percent in 2028. That trajectory suggests the Czech economy retains momentum, but growth alone does not resolve a structural gap between spending commitments and available revenue. For citizens, the practical consequences of tighter fiscal space may include pressure for additional taxes, slower public investment in areas not deemed priorities, or reduced buffers if external conditions deteriorate.</p><h3>The Strategic Trade-Off: Revenue Now, Investment Later</h3><p>Taken together, the windfall tax dispute and the defence-spending dilemma illustrate the central challenge facing Prague and, in different forms, several other mid-sized EU economies: how to meet immediate security and revenue needs without damaging the industrial base or long-term fiscal credibility. The refinery tax may represent sound policy if refining margins are genuinely exceptional, but its design as a narrowly targeted instrument affecting a single foreign-owned operator creates political and legal vulnerabilities that a broader corporate-tax reform might have avoided.</p><p>For the European Commission, Orlen Unipetrol&#x27;s formal complaint means Brussels may eventually be drawn into ruling on a measure that Prague frames as a domestic fiscal tool. A finding against the Czech approach could encourage other member states to rethink similar levies, with implications for how governments across the bloc attempt to capture windfall profits in energy-adjacent industries without breaching single-market rules.</p><p>The immediate calendar is defined by the Chamber of Deputies&#x27; vote on the Senate amendments to the windfall tax and the parliamentary debate over the 2027 budget framework. If the government pushes through the levy in its original form and the Commission later constrains it, Prague would face both lost revenue and reputational cost. If it softens the tax to reduce legal risk, it must find alternative sources for a budget that is already stretched. Neither path is free of risk, and the decisions made in the coming months will shape not only Czech public finances but also the country&#x27;s standing in EU negotiations over climate, industrial policy and energy security.</p>",
+      "keywords": "Czech Republic, windfall tax, Orlen Unipetrol, refinery margins, defence spending, NATO, fiscal deficit, OECD, EU competition rules, Prague, public finances, energy policy, industrial investment, European Commission",
+      "sources": "Czech Finance Ministry budget documentation and windfall-tax proposal, source 1; Orlen Unipetrol investment and legal challenge statement, source 6; Czech Senate amendment to windfall-tax bill, source 7; OECD Czech Republic economic projections and fiscal assessment, sources 3 and 5; NATO defence-spending assessment references, source 5; European Commission state-aid and competition-rules framework, source 6",
+      "pubDate": "2026-12-18",
+      "chartData": {
+        "values": [
+          1.86,
+          2.7,
+          3.5,
+          1.7
+        ],
+        "labels": [
+          "Defence Spending % GDP (2025)",
+          "Deficit % GDP (2026 est.)",
+          "Deficit % GDP (2027 proj.)",
+          "GDP Growth % (2026 proj.)"
+        ]
+      }
+    },
     {
       "id": "article-430d58a",
       "title": "Croatia's Coalition Collapse and Cost-of-Living Squeeze Test Plenković's Grip on Power",
@@ -18266,6 +18292,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261218-czechia",
+      "title": "Czechia: Czech Windfall Tax and Defence Costs Put Prague's Budget Under Competing… · 18 Dec",
+      "categories": [
+        "cat-p4f2tu7"
+      ],
+      "duration": "8:54",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_18/Czechia_Episode_2026_12_18.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 394,
+      "keywords": "Czech Republic, windfall tax, Orlen Unipetrol, refinery margins, defence spending, NATO, fiscal deficit, OECD, EU competition rules, Prague, public finances, energy policy, industrial investment, European Commission",
+      "notes": "The Czech government is simultaneously pursuing a contested windfall tax on refinery profits and planning a significant rise in defence spending, creating tensions that reach from household fuel prices to NATO commitments and EU competition rules. A projected deficit of roughly 3.5 percent of GDP by 2027 underscores how limited Prague's fiscal room has become. The two disputes together expose a fundamental question: who bears the cost of security, energy and industrial resilience in a mid-sized European economy under sustained geopolitical pressure.",
+      "pubDate": "2026-12-18",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_18/Czechia_Episode_2026_12_18.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_18/Czechia_ShortIllustrated_2026_12_18.mp4"
+    },
     {
       "id": "episode-20261217-croatia",
       "title": "Croatia's Coalition Collapse and Cost-of-Living Squeeze Test Plenković's Grip… · 17 Dec",
