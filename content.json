@@ -1,5 +1,5 @@
 {
-  "version": 1797615433434,
+  "version": 1797615899060,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,30 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-dda287e",
+      "title": "Austria Walks a Tightrope Between Statistical Recovery and Lived Reality",
+      "categories": [
+        "cat-edscj6n"
+      ],
+      "excerpt": "Austria's economy is returning to modest growth, but households continue to feel the weight of elevated prices and strained public services. As the government prepares a tighter budget for 2027, a widening gap is emerging between macroeconomic indicators and the daily experience of ordinary citizens. The central question is no longer whether the numbers are improving, but who benefits and who pays.",
+      "body": "<h3>Growth Returns, But Inflation Lingers</h3><p>Austria is edging out of an extended period of economic stagnation. The Austrian Institute of Economic Research, known as WIFO, forecasts GDP growth of 0.9 percent in 2026, rising to 1.4 percent in 2027, driven primarily by exports and industrial activity. For a government that has faced persistent questions about economic management, those figures represent a defensible improvement in headline conditions.</p><p>Yet the data conceal a more uncomfortable reality for households. Consumer prices in November were still 3.1 percent higher year-on-year, according to Statistics Austria, down from 3.6 percent in October. The Oesterreichische Nationalbank independently confirmed the November figure. The decline was driven largely by slower increases in fuel and heating-oil prices, rather than by any broad easing of cost pressures across the economy. WIFO does not expect Austria to reach the European Central Bank&#x27;s 2 percent inflation target until the second half of 2028.</p><p>Opposition parties and trade unions have been quick to draw a distinction the government prefers to leave implicit. Slower inflation, they argue, is not the same as falling prices. The price level remains substantially higher than it was a year ago, meaning households have not recovered lost purchasing power simply because the annual rate of increase has moderated. WIFO itself warns that household gas and electricity tariffs are expected to rise again in 2027, adding a further layer of vulnerability to any recovery built on easing energy costs.</p><h3>An Austerity Budget Tests Political Tolerance</h3><p>The fiscal dimension of Austria&#x27;s predicament sharpened in recent weeks as Vienna&#x27;s proposed 2027 budget came under scrutiny. The plan envisages around 22.2 billion euros in expenditure against 20.8 billion euros in revenue, leaving a projected deficit of approximately 1.46 billion euros. That figure would still represent a reduction of more than one billion euros compared with the 2026 budget, a development the government has presented as evidence of responsible fiscal management.</p><p>The government&#x27;s defenders argue that deficit reduction protects Austria&#x27;s creditworthiness, reduces future interest burdens and preserves the capacity to respond to unforeseen shocks. Business groups have added their own layer of support, calling for lower non-wage labor costs and measures to improve Austria&#x27;s competitiveness as an economic location. The argument, in its simplest form, is that a leaner public sector and a stronger private sector are complementary, not contradictory.</p><p>Critics, however, question both the timing and the composition of the consolidation effort. WIFO analysis identifies rising interest payments as a structural drag on public finances and notes that weak growth compounds the difficulty of reducing deficits without cutting services. Trade unions have warned that savings in public staffing and wages do not vanish from the economy but are instead transferred to households in the form of longer waiting times, higher user fees and reduced service provision. For opponents of the budget, the central issue is not whether deficits matter, but which groups are asked to bear the adjustment.</p><h3>A Recovery That Could Deepen Political Conflict</h3><p>The two pressures — an uneven economic recovery and a tightening fiscal stance — are converging in ways that may prove politically volatile. WIFO&#x27;s assessment describes Austria&#x27;s recovery as strongly dependent on export markets, while domestic demand and real household welfare remain comparatively weak. That imbalance means the macroeconomic improvements visible in growth forecasts and official statistics are not evenly distributed across the population.</p><p>Housing costs, food prices, energy bills and the cost of services remain elevated for the majority of Austrian households. At the same time, the 2027 budget signals that public provision in areas such as transport, education and childcare may face pressure rather than investment. Economists and opposition voices alike have argued that targeted public investment in precisely these areas could support both productivity and household finances more effectively than broad expenditure reductions in a low-growth environment.</p><p>The outlook, then, is one of managed tension rather than resolved crisis. Austria&#x27;s finances are stabilising and its economy is growing, but neither development is yet translating into tangible relief for most citizens. WIFO expects inflation to ease gradually to around 2.4 percent by 2027, and growth to consolidate over the same period. Whether the government&#x27;s economic narrative holds politically will depend less on those aggregate figures and more on whether residents begin to feel the difference before the next electoral test arrives. The composition of the 2027 budget, and the trade-offs embedded within it, will be the most immediate arena in which that question is contested.</p>",
+      "keywords": "Austria economy, inflation, fiscal consolidation, austerity budget, WIFO, cost of living, GDP growth, Vienna budget, public services, Oesterreichische Nationalbank, European Central Bank, household purchasing power",
+      "sources": "Statistics Austria, November 2024 inflation release; WIFO Economic Outlook, 2026–2027 forecasts; Oesterreichische Nationalbank, November 2024 inflation data; Vienna 2027 Draft Budget documents; WIFO fiscal consolidation analysis",
+      "pubDate": "2026-12-18",
+      "chartData": {
+        "values": [
+          3.6,
+          3.1,
+          2.4
+        ],
+        "labels": [
+          "Inflation Oct 2024 (%)",
+          "Inflation Nov 2024 (%)",
+          "WIFO Forecast 2027 (%)"
+        ]
+      }
+    },
     {
       "id": "article-a545c28",
       "title": "Hungary Walks a Tightrope Between Fiscal Repair and European Rehabilitation",
@@ -18338,6 +18362,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261218-austria",
+      "title": "Austria Walks a Tightrope Between Statistical Recovery and Lived Reality · 18 Dec",
+      "categories": [
+        "cat-edscj6n"
+      ],
+      "duration": "8:43",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_18/Austria_Episode_2026_12_18.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 397,
+      "keywords": "Austria economy, inflation, fiscal consolidation, austerity budget, WIFO, cost of living, GDP growth, Vienna budget, public services, Oesterreichische Nationalbank, European Central Bank, household purchasing power",
+      "notes": "Austria's economy is returning to modest growth, but households continue to feel the weight of elevated prices and strained public services. As the government prepares a tighter budget for 2027, a widening gap is emerging between macroeconomic indicators and the daily experience of ordinary citizens. The central question is no longer whether the numbers are improving, but who benefits and who pays.",
+      "pubDate": "2026-12-18",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_18/Austria_Episode_2026_12_18.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_18/Austria_ShortIllustrated_2026_12_18.mp4"
+    },
     {
       "id": "episode-20261218-hungary",
       "title": "Hungary Walks a Tightrope Between Fiscal Repair and European Rehabilitation · 18 Dec",
