@@ -1,5 +1,5 @@
 {
-  "version": 1797660414560,
+  "version": 1797660874578,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-56ff2b9",
+      "title": "Latvia Bets on Public Guarantees and Geopolitical Resolve as Two Defining Debates Reshape Its Economic Strategy",
+      "categories": [
+        "cat-jszfyjk"
+      ],
+      "excerpt": "Latvia is confronting a dual test of its willingness to deploy state power in the name of strategic security. A government-backed guarantee of up to €175 million for struggling airline airBaltic has cleared parliamentary, European Commission, and US bankruptcy court approval, yet leaves taxpayer exposure unresolved. Separately, lawmakers are debating whether to ban Russian and Belarusian grain from transiting Latvia's railways, a move whose security logic is clear but whose economic consequences remain unquantified.",
+      "body": "<h3>A Stricken Airline and an Anxious Public Guarantee</h3><p>Latvia&#x27;s parliament has approved a state guarantee covering up to €125 million in debtor-in-possession financing for airBaltic, the national carrier currently operating under Chapter 11 bankruptcy protection in the United States. The total state guarantee ceiling stands at €175 million. The arrangement has cleared the European Commission on state-aid grounds and received authorisation from a US bankruptcy court, giving it a legitimacy that supporters were quick to emphasise.</p><p>The government&#x27;s argument rests on the concept of strategic infrastructure rather than straightforward commercial rescue. Officials said the airline preserves Riga&#x27;s connectivity, underpins tourism flows, and maintains a national transport asset while restructuring specialists impose binding conditions on the company. Under the approved timeline, airBaltic must secure financing agreements by March 2027 and win court approval for its full restructuring plan by May 2027. The guarantee, backers argued, enables private rescue capital rather than replacing it, and the airline is required to pay for the state&#x27;s backing.</p><p>Opposition voices and fiscal critics have framed the arrangement differently, arguing that Latvia is effectively socialising the downside risk of a commercially uncertain operation. New lenders in a debtor-in-possession structure receive priority over existing creditors, meaning earlier investors bear greater losses while the state absorbs contingent liability. The harder question, critics said, is one of opportunity cost: whether public backing of this scale is better directed toward healthcare infrastructure, roads, defence spending, or household support. The guarantee avoids an immediate cash outlay, but it can become a full taxpayer liability if the restructuring fails to restore the airline&#x27;s commercial viability.</p><h3>Grain Transit Ban Tests the Limits of Latvia&#x27;s Geopolitical Resolve</h3><p>A second and equally consequential debate is unfolding in Latvia&#x27;s parliament, where lawmakers are considering amendments that would prohibit Russian and Belarusian grain from transiting the country&#x27;s public railway network. Under current law, no general ban applies, and such transit remains possible. The proposed measure was postponed until January 5, 2027, with existing contractual arrangements allowed to continue in the interim, a delay that itself signals the depth of internal disagreement.</p><p>Supporters of the ban argued that transit revenue flowing through Latvian infrastructure benefits states that remain associated with the war against Ukraine and represent active security threats to the Baltic region. Allowing commercially open routes to persist, they said, undermines the credibility of Latvia&#x27;s advocacy for a tougher European security posture. A national restriction, in this reading, would reinforce sanctions pressure, reduce strategic dependence on east-west cargo flows, and send a signal to partners across the European Union.</p><p>Opponents, including trade-oriented lawmakers and logistics industry representatives, warned that a unilateral ban could damage Latvia&#x27;s rail operators, ports, and freight sector without producing a proportionate geopolitical effect. Cargo redirected through alternative corridors would generate revenue for other transit states rather than halting the trade. Lawmakers reportedly sought to avoid litigation exposure before new contracts are established, suggesting that legal and commercial risks weighed as heavily as moral ones in the decision to delay. The economic impact on workers and municipalities dependent on logistics activity remains a live concern, though a consolidated industry or union position has not been publicly confirmed in available reporting.</p><h3>Unresolved Exposure and the Broader European Stakes</h3><p>Taken together, the two debates illuminate Latvia&#x27;s central strategic dilemma: how far a small EU member state can use public power and absorb economic costs in the name of security without exhausting fiscal space or generating a popular backlash. Neither question has been resolved. AirBaltic&#x27;s guarantee buys time and imposes milestones, but it does not yet demonstrate that the airline is commercially viable. The grain transit ban establishes a security rationale but has not quantified what revenue or employment a full prohibition would cost the Latvian economy.</p><p>Both cases carry implications well beyond Riga. AirBaltic&#x27;s restructuring is a live experiment in how EU member states handle distressed national champions: whether governments should tolerate market losses to preserve connectivity and economic sovereignty, and how much contingent risk smaller economies can absorb. The European Commission&#x27;s approval of the guarantee signals a degree of institutional tolerance for state support during structured insolvency proceedings, though that tolerance has conditions attached.</p><p>The grain transit question poses a different but related challenge for Brussels. Latvia&#x27;s situation illustrates a gap in the EU&#x27;s current sanctions and trade-security framework: goods can remain legal under Union-level rules while being politically and morally unacceptable to frontline member states. Whether that gap is closed through coordinated EU action or through a patchwork of national restrictions will shape how the bloc responds to similar dilemmas across its eastern flank. For Latvia, the immediate pressure points are the airBaltic restructuring milestones in early 2027 and the parliamentary decision on grain transit scheduled for the same year. Both deadlines will test whether the government&#x27;s strategic calculations can survive contact with fiscal and commercial reality.</p>",
+      "keywords": "Latvia, airBaltic, state guarantee, bankruptcy restructuring, Chapter 11, grain transit ban, Russia, Belarus, Baltic security, EU trade policy, national champions, fiscal risk, Latvian parliament, European Commission, strategic infrastructure",
+      "sources": "Latvian Parliament approval of airBaltic state guarantee, as reported in research dossier source [1]; European Commission state-aid clearance for airBaltic guarantee, source [2]; US bankruptcy court authorisation of airBaltic debtor-in-possession financing, source [2]; Latvian parliamentary debate on Russian and Belarusian grain transit ban, source [3]; Postponement of grain transit ban vote to January 5, 2027, source [5]",
+      "pubDate": "2026-12-19",
+      "chartData": {
+        "values": [
+          125.0,
+          175.0
+        ],
+        "labels": [
+          "DIP Financing Guarantee (€M)",
+          "Total State Guarantee Ceiling (€M)"
+        ]
+      }
+    },
     {
       "id": "article-b11d38b",
       "title": "Poland Faces Twin Pressures as Cyberattack Hits Orlen and Debt Ceiling Looms",
@@ -18386,6 +18408,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261219-latvia",
+      "title": "Latvia Bets on Public Guarantees and Geopolitical Resolve · 19 Dec",
+      "categories": [
+        "cat-jszfyjk"
+      ],
+      "duration": "9:03",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_19/Latvia_Episode_2026_12_19.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 399,
+      "keywords": "Latvia, airBaltic, state guarantee, bankruptcy restructuring, Chapter 11, grain transit ban, Russia, Belarus, Baltic security, EU trade policy, national champions, fiscal risk, Latvian parliament, European Commission, strategic infrastructure",
+      "notes": "Latvia is confronting a dual test of its willingness to deploy state power in the name of strategic security. A government-backed guarantee of up to €175 million for struggling airline airBaltic has cleared parliamentary, European Commission, and US bankruptcy court approval, yet leaves taxpayer exposure unresolved. Separately, lawmakers are debating whether to ban Russian and Belarusian grain from transiting Latvia's railways, a move whose security logic is clear but whose economic consequences remain unquantified.",
+      "pubDate": "2026-12-19",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_19/Latvia_Episode_2026_12_19.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_19/Latvia_ShortIllustrated_2026_12_19.mp4"
+    },
     {
       "id": "episode-20261219-poland",
       "title": "Poland Faces Twin Pressures as Cyberattack Hits Orlen and Debt Ceiling Looms · 19 Dec",
