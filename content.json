@@ -1,5 +1,5 @@
 {
-  "version": 1797660874578,
+  "version": 1797661304203,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,32 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-22df9c9",
+      "title": "Lithuania's Defence Dilemma: Oil Tax U-Turn Exposes Deeper Budget Fault Lines",
+      "categories": [
+        "cat-oifdqv9"
+      ],
+      "excerpt": "Lithuania has abandoned a planned levy on oil-sector profits for 2026 after resistance from the country's largest refinery, securing instead a promised €150 million corporate contribution to its State Defence Fund. The retreat has drawn sharp criticism from opposition lawmakers and coalition partners alike, exposing a wider struggle to reconcile rapid defence expansion with public services, fiscal discipline and democratic transparency. With parliament having sent the 2027 budget back to the government, the episode illustrates a challenge that extends well beyond Vilnius.",
+      "body": "<h3>An Improvised Deal Replaces a Contested Tax</h3><p>The Lithuanian government had proposed a 33 percent levy on exceptional oil-sector profits, a measure estimated to raise between €150 million and €500 million across 2026 and 2027 for the State Defence Fund. The plan ran into immediate resistance from Orlen Lietuva, the Polish-owned refinery that dominates Lithuania&#x27;s downstream oil sector, which argued the tax was effectively targeted at a single company rather than structured as a neutral sector-wide measure.</p><p>Rather than force a legal and diplomatic confrontation with Orlen — and by extension with Warsaw, a NATO ally — the government withdrew the 2026 levy and accepted a pledged minimum contribution of €150 million from the company instead. A tax on 2027 profits remains on the table, but the compromise has left the defence financing framework looking more improvised than principled.</p><p>The government&#x27;s security rationale is not in doubt. Lithuania&#x27;s National Audit Office has warned that planned defence spending equivalent to 5 percent of GDP may still prove insufficient for the country&#x27;s military objectives, with the anticipated defence allocation standing at approximately €4.8 billion. What the Orlen episode demonstrated, however, is that raising the money to meet those objectives carries its own political and legal risks — particularly when instruments are designed with a single taxpayer in mind.</p><h3>A Budget Under Pressure From All Directions</h3><p>The oil-tax reversal did not occur in isolation. Lithuania&#x27;s parliament returned the government&#x27;s 2027 draft budget amid criticism from both the opposition and members of the governing coalition itself. Lawmakers questioned the transparency of the fiscal targets and argued that the figures did not accurately reflect the real deficit position. Coalition partners, including the Farmers and Greens grouping, contended that &quot;external security&quot; must be matched by investment in what they described as internal security — meaning public services and social welfare.</p><p>The numbers underlying those concerns are not abstract. The draft budget projects a general-government deficit of 3.8 percent of GDP and public debt of 48.2 percent of GDP in 2027. Neither figure signals an imminent fiscal crisis, but both illustrate that defence expansion does not occur in a vacuum. Every euro directed toward military capability competes with healthcare, education, pensions and infrastructure — and in Lithuania&#x27;s case, those competing demands are being voiced loudly by legislators who normally support the governing coalition.</p><p>The government&#x27;s stated position is that citizens require both external protection and social security, and that the two objectives need not be mutually exclusive. Critics, however, argue that invoking national security cannot substitute for a coherent explanation of the trade-offs involved. If additional defence spending is not financed through identifiable and stable revenue, it must ultimately be absorbed through spending cuts elsewhere, higher borrowing or future tax rises that have yet to be specified.</p><h3>A Test Case for a Europe-Wide Problem</h3><p>The practical consequences for Lithuanian households are real, even if they remain somewhat abstract at this stage. The Orlen compromise may spare citizens an immediate broad-based tax increase, but one-off corporate payments are inherently unpredictable as a financing instrument. If the 2027 levy on oil-sector profits faces similar resistance, the government will once again have to choose between confrontation, negotiation or retreat — none of which constitutes a durable revenue framework.</p><p>For European institutions and other member states, Lithuania&#x27;s situation functions as an early stress-test of a dilemma that is rapidly becoming continent-wide. Governments across the EU are under pressure to expand defence budgets sharply and quickly, while simultaneously respecting fiscal rules, maintaining social protection systems and avoiding measures that could deter investment or damage legal certainty. The European Commission has sought to create flexibility within the fiscal framework to accommodate security spending, but that flexibility does not resolve the underlying question of who ultimately pays and how transparently the burden is distributed.</p><p>The immediate next step in Vilnius is for the government to revise the 2027 budget and return it to parliament with clearer answers on financing. Whether ministers choose to anchor that revision in permanent taxation, adjusted spending priorities or continued reliance on ad hoc corporate arrangements will determine not only Lithuania&#x27;s fiscal credibility but the degree of public trust in a defence build-up that, on strategic grounds, commands broad support. The harder task — explaining the cost honestly and distributing it fairly — has yet to be completed.</p>",
+      "keywords": "Lithuania, defence spending, Orlen Lietuva, windfall tax, State Defence Fund, budget deficit, fiscal policy, NATO, Baltic security, EU fiscal rules, oil sector levy, public finances, coalition politics, Vilnius",
+      "sources": "Lithuanian government budget documentation and parliamentary proceedings, 2025; National Audit Office of Lithuania, defence spending assessment; Orlen Lietuva public statements on proposed oil-sector levy; Lithuanian parliament debate record on 2027 draft budget return; State Defence Fund financing projections, Lithuanian Ministry of Finance",
+      "pubDate": "2026-12-19",
+      "chartData": {
+        "values": [
+          150.0,
+          480.0,
+          3.8,
+          48.2
+        ],
+        "labels": [
+          "Orlen Contribution (€m minimum)",
+          "Defence Allocation (€100m units approx)",
+          "Projected Deficit (% GDP)",
+          "Projected Public Debt (% GDP)"
+        ]
+      }
+    },
     {
       "id": "article-56ff2b9",
       "title": "Latvia Bets on Public Guarantees and Geopolitical Resolve as Two Defining Debates Reshape Its Economic Strategy",
@@ -18408,6 +18434,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261219-lithuania",
+      "title": "Lithuania's Defence Dilemma: Oil Tax U-Turn Exposes Deeper Budget Fault Lines · 19 Dec",
+      "categories": [
+        "cat-oifdqv9"
+      ],
+      "duration": "8:25",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_19/Lithuania_Episode_2026_12_19.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 400,
+      "keywords": "Lithuania, defence spending, Orlen Lietuva, windfall tax, State Defence Fund, budget deficit, fiscal policy, NATO, Baltic security, EU fiscal rules, oil sector levy, public finances, coalition politics, Vilnius",
+      "notes": "Lithuania has abandoned a planned levy on oil-sector profits for 2026 after resistance from the country's largest refinery, securing instead a promised €150 million corporate contribution to its State Defence Fund. The retreat has drawn sharp criticism from opposition lawmakers and coalition partners alike, exposing a wider struggle to reconcile rapid defence expansion with public services, fiscal discipline and democratic transparency. With parliament having sent the 2027 budget back to the government, the episode illustrates a challenge that extends well beyond Vilnius.",
+      "pubDate": "2026-12-19",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_19/Lithuania_Episode_2026_12_19.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_19/Lithuania_ShortIllustrated_2026_12_19.mp4"
+    },
     {
       "id": "episode-20261219-latvia",
       "title": "Latvia Bets on Public Guarantees and Geopolitical Resolve · 19 Dec",
