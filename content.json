@@ -1,5 +1,5 @@
 {
-  "version": 1797661304203,
+  "version": 1797661672836,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,32 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-228afda",
+      "title": "Estonia's Recovery Faces a Double Test: Household Squeeze and Grid Constraints",
+      "categories": [
+        "cat-nbf1ay4"
+      ],
+      "excerpt": "Estonia's economy is growing again after a prolonged downturn, but inflation running above 4% is preventing many households from feeling the benefit. A separate but related challenge has emerged in the country's ambition to become a high-tech investment hub: electricity grid capacity is already limiting new connections, raising questions about whether Estonia's digital economy aspirations are outpacing its physical infrastructure.",
+      "body": "<h3>Growth Returns, but Purchasing Power Lags Behind</h3><p>Estonia&#x27;s economy expanded 3.2% year-on-year in the third quarter, and the central bank, Eesti Pank, now forecasts 2.6% growth for 2026. After one of the deepest recessions among eurozone-adjacent economies in recent years, those numbers represent a genuine turning point. The government has been quick to claim that Estonia has endured the worst of the downturn and that conditions will improve steadily from here.</p><p>The claim is accurate as far as it goes. But it stops short of addressing the experience of ordinary Estonians paying rent, buying food, and servicing loans. Consumer price inflation reached 4.6% in November and Eesti Pank expects prices to rise by an average of 3.4% in 2026 and 3.8% in 2027, well above the European Central Bank&#x27;s medium-term target. Wage growth is projected to slow from roughly 5.5% to between 4.5% and 5%. For workers at or near that average, the gap between rising prices and rising wages is narrow, and for many it may still run in the wrong direction.</p><p>The government points to a minimum wage increase to 997 euros per month in 2027 as evidence that lower-paid workers are being protected. Opposition parties and trade unions counter that headline GDP growth is not the same as economic relief, and that presenting a forecast as a completed recovery misleads voters about the pressures still bearing down on household budgets. The most defensible verdict sits between those positions: macroeconomic recovery is real, but household recovery remains incomplete.</p><h3>Digital Ambitions Meet a Physical Bottleneck</h3><p>Estonia has built a strong international reputation as a digitally advanced economy, one that attracts technology companies partly on the strength of its e-governance infrastructure, political stability, and strategic location on NATO&#x27;s eastern flank. That reputation is now being tested by a constraint that has little to do with software: electricity transmission capacity is running short.</p><p>Elering, Estonia&#x27;s national grid operator, recently rejected a connection application from a data centre on the grounds that most suitable transmission capacity is already reserved. The rejection is not an isolated administrative decision. It signals that demand for large-scale electricity connections has outpaced the grid&#x27;s ability to supply them, turning a theoretical risk into a demonstrated limitation. For a country actively marketing itself to technology investors, the timing is uncomfortable.</p><p>Supporters of large-scale technology investment argue that data centres and similar projects would bring skilled jobs, tax revenue, and export capacity, and that grid constraints reflect the strength of investor interest rather than any failure of policy. Critics respond that approving energy-intensive projects before generation and transmission capacity is secured could raise electricity prices for existing users, including smaller Estonian businesses and households. They also question whether data centres, which are land-intensive and energy-hungry, produce employment at a scale that justifies their demands on shared infrastructure. Neither side has yet produced the project-level data on power demand, job creation, and connection costs needed to settle the argument. What is not in dispute is that the bottleneck exists and that it complicates the optimistic growth narrative.</p><h3>Two Tests for Estonia&#x27;s Next Growth Phase</h3><p>Taken together, the inflation squeeze and the grid constraint represent two distinct but connected challenges for Estonia&#x27;s economic model. The first is a question of distribution: whether the gains from renewed growth will reach households fast enough to restore purchasing power and political confidence. The second is a question of infrastructure: whether Estonia has built, or can build in time, the physical foundations that a technology-intensive economy requires.</p><p>For the European Union, Estonia functions as a useful case study. It is small enough for policy choices to produce visible outcomes quickly, and exposed enough to external shocks, in energy, trade, and security, to test the resilience of open economies in the bloc&#x27;s north-eastern corner. Brussels has an interest in whether post-energy-shock recoveries can be both statistically real and socially durable. Estonia&#x27;s experience over the next twelve to eighteen months will offer some evidence.</p><p>The immediate calendar is relatively clear. The 2027 minimum wage level has been set, inflation forecasts are published, and grid investment decisions will unfold over months rather than weeks. The more consequential deadline is political: Estonian voters will draw their own conclusions about whether the recovery they are living through matches the one their government is describing. If inflation remains elevated into 2026 while household budgets stay under pressure, the gap between the macroeconomic headline and the lived experience could become a defining feature of the country&#x27;s political debate. Meanwhile, any major technology investor that redirects a data centre project to Finland, Sweden, or Poland because of grid limitations will serve as a concrete test of whether Estonia&#x27;s digital brand is backed by sufficient physical capacity.</p>",
+      "keywords": "Estonia, economic recovery, inflation, purchasing power, Eesti Pank, data centres, Elering, electricity grid, minimum wage, EU competitiveness, digital economy, cost of living",
+      "sources": "Eesti Pank economic forecast, 2025; Statistics Estonia, Q3 GDP release; Eesti Pank inflation data, November 2025; Elering grid connection decision; Estonian government minimum wage announcement, 2025",
+      "pubDate": "2026-12-19",
+      "chartData": {
+        "values": [
+          2.6,
+          3.4,
+          3.8,
+          4.5
+        ],
+        "labels": [
+          "GDP Growth Forecast 2026 (%)",
+          "CPI Forecast 2026 (%)",
+          "CPI Forecast 2027 (%)",
+          "Wage Growth Forecast 2026 (approx. %)"
+        ]
+      }
+    },
     {
       "id": "article-22df9c9",
       "title": "Lithuania's Defence Dilemma: Oil Tax U-Turn Exposes Deeper Budget Fault Lines",
@@ -18434,6 +18460,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261219-estonia",
+      "title": "Estonia's Recovery Faces a Double Test: Household Squeeze and Grid Constraints · 19 Dec",
+      "categories": [
+        "cat-nbf1ay4"
+      ],
+      "duration": "8:36",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_19/Estonia_Episode_2026_12_19.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 401,
+      "keywords": "Estonia, economic recovery, inflation, purchasing power, Eesti Pank, data centres, Elering, electricity grid, minimum wage, EU competitiveness, digital economy, cost of living",
+      "notes": "Estonia's economy is growing again after a prolonged downturn, but inflation running above 4% is preventing many households from feeling the benefit. A separate but related challenge has emerged in the country's ambition to become a high-tech investment hub: electricity grid capacity is already limiting new connections, raising questions about whether Estonia's digital economy aspirations are outpacing its physical infrastructure.",
+      "pubDate": "2026-12-19",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_19/Estonia_Episode_2026_12_19.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_19/Estonia_Short_2026_12_19.mp4"
+    },
     {
       "id": "episode-20261219-lithuania",
       "title": "Lithuania's Defence Dilemma: Oil Tax U-Turn Exposes Deeper Budget Fault Lines · 19 Dec",
