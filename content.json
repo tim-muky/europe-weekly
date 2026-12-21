@@ -1,5 +1,5 @@
 {
-  "version": 1797833192237,
+  "version": 1797833757335,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-9c1a7e4",
+      "title": "Denmark's Budget Boom and Welfare Reckoning: A Nordic Model Under Pressure",
+      "categories": [
+        "cat-xlbr9em"
+      ],
+      "excerpt": "Denmark has passed its most expansionary budget in nearly five decades, boosting pensions and offering free transport for young people, even as fiscal projections point toward a deficit by 2028. A government-appointed commission is simultaneously examining how to sustain the welfare state amid ageing demographics and persistent labour shortages. Together, the two developments expose the central tension facing one of Europe's most closely watched social models: how long can a country spend generously before structural pressures demand a reckoning.",
+      "body": "<h3>A Historic Spending Push Built on Borrowed Confidence</h3><p>Denmark&#x27;s parliament has approved a 2027 budget that marks a turning point for the country&#x27;s public finances. Public consumption is projected to rise by 5.8 percent, the largest annual increase since 1978, with headline measures including pension increases and free public transport for young people. The government has defended the package by pointing to economic conditions that remain, by most measures, unusually strong. Growth is forecast at 4.2 percent in 2026 and 2.1 percent in 2027, according to official projections, and the country still carries a meaningful budget surplus.</p><p>Yet the fiscal trajectory is shifting in ways that have drawn warnings from independent institutions. The budget surplus is expected to shrink from roughly DKK 55 billion in 2026 to DKK 11.4 billion in 2027, with a projected deficit emerging in 2028. Danmarks Nationalbank expects growth to slow to 2.3 percent in 2027 and 2.0 percent in 2028, and has flagged the emergence of structural deficits. The OECD has similarly projected a narrowing of the surplus. For the government, the argument is that fiscal strength justifies using resources now to meet social needs. For critics, the concern is that permanent spending commitments may outlast the revenues underpinning them.</p><p>The inflation picture adds a further complication. Eurostat-linked data placed Denmark&#x27;s annual inflation at 2.3 percent in November 2026, up from 2.2 percent the previous month, and Nationalbank projections have warned of renewed price pressure in early 2027. While inflation has fallen sharply from the highs of the energy crisis, the price level itself remains elevated for households. The practical question for Danish families is whether improvements in pensions and public services translate into genuine gains in living standards, or whether persistent price pressures absorb much of the benefit.</p><h3>The Welfare Commission and a Debate That Could Divide the Country</h3><p>Running alongside the budget debate is a broader and potentially more contentious process: a nine-member government commission has been tasked with examining pensions, employment and education ahead of what is expected to become a wider welfare reform agreement. The commission&#x27;s mandate is deliberately broad, covering labour-market participation, skills development and pension sustainability simultaneously. The government has argued that addressing these pressures before they become acute is the responsible course, and that reform now can protect the welfare state rather than erode it.</p><p>Opposition parties and trade unions have responded with scepticism. Their concern is not primarily with the direction of reform but with its distribution. Raising retirement ages or tightening benefit conditions, they argue, can fall disproportionately on manual workers, people in poor health and those with fragmented employment histories. Trade unions have called on the commission to prioritise working conditions, wages in essential public-sector roles and employer responsibility for labour shortages, rather than focusing reform burden on workers alone.</p><p>The economic data support the case for planning, even if they do not prescribe a single solution. Eurostat-linked figures showed unemployment at 2.7 percent in October 2026, indicating a labour market close to full capacity. That tightness means expanding the workforce through higher participation or immigration will be difficult, reinforcing the government&#x27;s argument for structural reform. At the same time, low headline unemployment does not reveal whether jobs are physically sustainable, well-compensated or compatible with later retirement ages. Employers, for their part, have called for measures to raise participation and ease recruitment without reducing Denmark&#x27;s competitive position.</p><h3>An EU Test Case With Implications Beyond Copenhagen</h3><p>Denmark occupies a distinctive position in European economic debate. Its combination of high taxes, generous public services, flexible labour markets and strong fiscal management has made it a reference point for governments across the continent seeking to reconcile social protection with economic dynamism. The decisions taken over the next two to three years will determine whether that model can be sustained through an era of demographic pressure and slower growth, or whether it, too, must make difficult compromises.</p><p>For EU policymakers, Denmark presents a paradox that will resonate in Brussels and other capitals. When growth is strong and surpluses are large, the political incentive is to spend. When structural pressures accumulate, the fiscal rules and long-term projections demand restraint. Denmark is not in fiscal distress, and its position remains far stronger than many of its European peers. But the speed of the shift from comfortable surplus to projected deficit illustrates how quickly conditions can change when spending commitments are locked in and growth moderates.</p><p>The welfare commission is expected to present findings that will shape the terms of a national agreement, the timing of which remains unspecified. Pension age, sick leave entitlements and public-sector staffing levels are all within scope, and each carries significant political and social weight. If the commission recommends measures perceived as shifting costs disproportionately onto lower-income workers or those in physically demanding occupations, protests and coalition tensions are foreseeable. The government will need to manage both the substance of reform and its perceived fairness if it is to build the broad consensus that lasting changes to the Danish welfare state have historically required.</p>",
+      "keywords": "Denmark, Danish budget 2027, welfare state reform, pension reform, fiscal policy, public spending, Danmarks Nationalbank, OECD, Nordic model, EU fiscal policy, labour market, inflation Denmark, unemployment Denmark, welfare commission",
+      "sources": "Danmarks Nationalbank economic projections and structural deficit assessment; OECD budget surplus forecasts for Denmark; Eurostat-linked inflation data, November 2026; Eurostat-linked unemployment data, October 2026; Danish government 2027 budget documentation and public consumption projections",
+      "pubDate": "2026-12-21",
+      "chartData": {
+        "values": [
+          55.0,
+          11.4
+        ],
+        "labels": [
+          "Budget Surplus 2026 (DKK bn)",
+          "Budget Surplus 2027 (DKK bn)"
+        ]
+      }
+    },
     {
       "id": "article-cebe350",
       "title": "Sweden's Budget Passes but Political and Economic Fragility Persist",
@@ -18486,6 +18508,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261221-denmark",
+      "title": "Denmark's Budget Boom and Welfare Reckoning: A Nordic Model Under Pressure · 21 Dec",
+      "categories": [
+        "cat-xlbr9em"
+      ],
+      "duration": "8:21",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_21/Denmark_Episode_2026_12_21.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 403,
+      "keywords": "Denmark, Danish budget 2027, welfare state reform, pension reform, fiscal policy, public spending, Danmarks Nationalbank, OECD, Nordic model, EU fiscal policy, labour market, inflation Denmark, unemployment Denmark, welfare commission",
+      "notes": "Denmark has passed its most expansionary budget in nearly five decades, boosting pensions and offering free transport for young people, even as fiscal projections point toward a deficit by 2028. A government-appointed commission is simultaneously examining how to sustain the welfare state amid ageing demographics and persistent labour shortages. Together, the two developments expose the central tension facing one of Europe's most closely watched social models: how long can a country spend generously before structural pressures demand a reckoning.",
+      "pubDate": "2026-12-21",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_21/Denmark_Episode_2026_12_21.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_21/Denmark_ShortIllustrated_2026_12_21.mp4"
+    },
     {
       "id": "episode-20261221-sweden",
       "title": "Sweden's Budget Passes but Political and Economic Fragility Persist · 21 Dec",
