@@ -1,5 +1,5 @@
 {
-  "version": 1797661672836,
+  "version": 1797833192237,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,32 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-cebe350",
+      "title": "Sweden's Budget Passes but Political and Economic Fragility Persist",
+      "categories": [
+        "cat-5gtq4f2"
+      ],
+      "excerpt": "Sweden's Riksdag has approved a caretaker budget framework for 2027, averting an immediate parliamentary crisis but leaving the government's long-term stability in doubt. A projected deficit of SEK 195.3 billion and an unemployment rate still above 8% complicate an official narrative of recovery. The question now is whether Stockholm has turned an economic corner or simply deferred a reckoning.",
+      "body": "<h3>A Budget That Passes the Vote but Not the Test</h3><p>Sweden&#x27;s parliament, the Riksdag, has approved the central government&#x27;s expenditure framework for 2027, setting spending at SEK 1,602.7 billion against projected revenue of SEK 1,407.4 billion. The resulting deficit of SEK 195.3 billion is not, by itself, extraordinary for a period of economic weakness. What drew scrutiny was the nature of the budget itself: a caretaker document, built primarily on the foundations of the 2026 budget and designed to keep the state functioning rather than to advance a new political programme.</p><p>The government argued that approving the framework provided essential stability, allowing institutions to operate while the governing bloc develops a fuller agenda. That argument was accepted in the voting chamber. Outside it, the reception was considerably more cautious. Critics noted that a caretaker budget, by definition, constrains the government&#x27;s room to act on the very issues that dominate Swedish political debate: migration policy, welfare commitments, industrial strategy and labour-market reform.</p><p>The deeper concern is structural. A governing coalition that depends on support from pivotal external parties to pass its fiscal framework may find that same dependence a persistent obstacle whenever contentious legislation reaches the floor. For Swedish businesses weighing investment decisions, and for households uncertain about the future of public services and tax levels, the message from Stockholm is one of managed uncertainty rather than clear direction.</p><h3>Recovery in the Data, Doubt in the Kitchen</h3><p>The government&#x27;s economic narrative rests on a set of genuinely improving indicators. The Riksbank forecasts GDP growth of 2.9% in 2026, easing to 2.5% in 2027, while unemployment is projected to decline from 8.6% to 8.1% over the same period. On inflation, Sweden recorded one of the lowest annual rates in the European Union in October 2026, at 0.6% according to Eurostat data, a figure the government has cited as evidence that the cost-of-living squeeze is easing.</p><p>Opposition parties and trade unions have pushed back on each of those data points. They note that the Riksbank&#x27;s growth projections are forecasts, not outcomes, and that an unemployment rate of 8.1%, even if achieved, would still represent a significant share of the workforce outside the labour market. On inflation, critics draw a distinction that often gets lost in political messaging: lower inflation means prices are rising more slowly, not that they have returned to pre-crisis levels. For a household that has absorbed several years of elevated food, energy and housing costs, a monthly price rise of 0.6% offers only partial relief.</p><p>The Riksbank&#x27;s own December outlook adds further nuance. While the central bank held its policy rate at 2%, it projected CPIF inflation rising toward 2% in coming months and forecast average CPI inflation of 3.4% in 2027. That trajectory suggests the period of near-zero price increases may be temporary. The most defensible reading of the data is therefore a qualified one: conditions have improved, the worst of the recent downturn has likely passed, but the cost-of-living problem has not been resolved and renewed price pressure remains a credible risk.</p><h3>What Comes Next for Stockholm and Brussels</h3><p>For Swedish citizens, the immediate stakes are practical. A caretaker budget that largely replicates the previous year&#x27;s arrangements offers predictability on public services in the short term, but provides little clarity on how the government intends to reconcile tax cuts, welfare spending and defence commitments within a framework that is already running a significant deficit. Trade unions have signalled concern that fiscal compromises designed to hold together a fragile parliamentary majority could produce short-term fixes at the expense of coherent employment and social policy.</p><p>At the European level, Sweden&#x27;s situation carries wider significance. As a major northern economy, Sweden has historically been a credible voice in EU debates on fiscal discipline, competitiveness and, more recently, defence investment. A government that enters EU budget and reform negotiations with an unresolved domestic political base and a contested economic recovery story may find its influence in Brussels diminished, or at least complicated. Northern fiscal hawks tend to carry more weight when their own public finances are demonstrably in order.</p><p>The more immediate test will come in the months ahead, as the Riksbank&#x27;s inflation forecasts are either confirmed or revised, as unemployment data either follows the projected downward path or disappoints, and as the governing coalition is called to take positions on legislation that stretches beyond the caretaker logic of this year&#x27;s budget. If growth materialises and household finances genuinely improve, the government&#x27;s narrative will gain credibility. If inflation re-emerges or unemployment stalls, the gap between official optimism and lived experience will widen, and the political fault lines exposed by the budget vote will deepen. Sweden has not resolved its central tension; it has, for now, agreed to manage it.</p>",
+      "keywords": "Sweden, Riksdag, budget 2027, caretaker budget, Swedish deficit, Riksbank, GDP growth, unemployment, inflation, Swedish politics, EU fiscal policy, Swedish economy, coalition government, cost of living",
+      "sources": "Swedish Riksdag budget documentation, 2027 expenditure framework; Riksbank December 2026 monetary policy report, GDP and unemployment forecasts; Riksbank December 2026 monetary policy report, CPIF and CPI inflation projections; Eurostat, annual inflation rates by EU member state, October 2026; Riksbank policy rate decision, December 2026",
+      "pubDate": "2026-12-21",
+      "chartData": {
+        "values": [
+          195.3,
+          2.9,
+          8.6,
+          0.6
+        ],
+        "labels": [
+          "Deficit SEK bn",
+          "GDP Growth Forecast 2026 %",
+          "Unemployment Rate %",
+          "Inflation Oct 2026 %"
+        ]
+      }
+    },
     {
       "id": "article-228afda",
       "title": "Estonia's Recovery Faces a Double Test: Household Squeeze and Grid Constraints",
@@ -18460,6 +18486,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261221-sweden",
+      "title": "Sweden's Budget Passes but Political and Economic Fragility Persist · 21 Dec",
+      "categories": [
+        "cat-5gtq4f2"
+      ],
+      "duration": "8:59",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_21/Sweden_Episode_2026_12_21.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 402,
+      "keywords": "Sweden, Riksdag, budget 2027, caretaker budget, Swedish deficit, Riksbank, GDP growth, unemployment, inflation, Swedish politics, EU fiscal policy, Swedish economy, coalition government, cost of living",
+      "notes": "Sweden's Riksdag has approved a caretaker budget framework for 2027, averting an immediate parliamentary crisis but leaving the government's long-term stability in doubt. A projected deficit of SEK 195.3 billion and an unemployment rate still above 8% complicate an official narrative of recovery. The question now is whether Stockholm has turned an economic corner or simply deferred a reckoning.",
+      "pubDate": "2026-12-21",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_21/Sweden_Episode_2026_12_21.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_21/Sweden_ShortIllustrated_2026_12_21.mp4"
+    },
     {
       "id": "episode-20261219-estonia",
       "title": "Estonia's Recovery Faces a Double Test: Household Squeeze and Grid Constraints · 19 Dec",
