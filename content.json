@@ -1,5 +1,5 @@
 {
-  "version": 1797833757335,
+  "version": 1797834227703,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,32 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-d4b869f",
+      "title": "Finland Under Pressure: Austerity at Home and Expanded Surveillance Powers Test the Social Contract",
+      "categories": [
+        "cat-qoz3hlo"
+      ],
+      "excerpt": "Finland's economy is forecast to return to modest growth, but rising deficits, persistent unemployment above 10 percent, and deepening social cuts are leaving households behind the macroeconomic headlines. At the same time, parliament has passed a landmark constitutional amendment loosening privacy protections to allow expanded intelligence powers, drawing sharp criticism from civil liberties advocates. Together, the two developments reveal a country navigating compound pressures: fiscal insecurity at home and an increasingly hostile security environment abroad.",
+      "body": "<h3>A Recovery That Is Not Reaching People</h3><p>Finland&#x27;s Ministry of Finance projects GDP growth of approximately 1.4 percent in 2026, rising to 1.8 percent in 2027, offering the first signs of a sustainable recovery after a prolonged period of economic stagnation. Yet those headline figures mask a more troubling reality: the country&#x27;s public finances are not improving in step with output, and the labour market remains deeply stressed.</p><p>The 2027 central-government budget foresees spending of around 92.5 billion euros and a deficit of approximately 12.3 billion euros. The broader general-government deficit is forecast to reach 4.6 percent of GDP in 2027, a figure that places Finland at risk of breaching European fiscal rules and complicates its long-held reputation as one of the eurozone&#x27;s more disciplined fiscal actors. Unemployment, meanwhile, is expected to remain above 10 percent in 2026, with a meaningful upturn in employment not projected until later in the decade, according to ministry forecasts.</p><p>The government argues that spending restraint is unavoidable given high debt, rising defence costs, and an ageing population. Ministers have presented consolidation as a long-term defence of the welfare state, pointing to the return of investment and export-led growth as evidence that the strategy is working. Critics, however, argue the numbers tell a different story.</p><h3>Austerity Debate Sharpens as Social Costs Mount</h3><p>Opposition parties and trade unions contend that the government&#x27;s adjustment programme is not simply belt-tightening but an active drag on recovery. Cutting benefits and public services when unemployment exceeds 10 percent, they argue, reduces household consumption and weakens domestic demand precisely when the economy needs internal support. Reports of rising inequality and child poverty have added weight to that charge.</p><p>The government&#x27;s claim that lower inflation means households are better off has drawn particular scrutiny. While the pace of price increases has slowed, critics note that food, energy, and housing costs remain significantly higher than before the inflationary surge, meaning that purchasing power for lower-income families has not returned to earlier levels. That distinction, between inflation falling and prices actually declining, has become a flashpoint in public debate.</p><p>For ordinary Finns, the practical stakes are immediate. Young workers, unemployed families, benefit recipients, and residents in municipalities cutting services are bearing the most visible costs of a recovery that has so far been driven largely by investment and exports rather than wages or employment. The mood, according to observers, is one of quiet but growing frustration: growth is visible in statistics, while insecurity remains visible in daily life.</p><h3>Parliament Rewrites Privacy Rules in the Name of Security</h3><p>Alongside the economic debate, Finland has taken a significant constitutional step in response to its changed security environment. Parliament approved a constitutional amendment by 172 votes to 21 that alters the conditions under which the privacy of the home and the secrecy of private communications may be restricted by the state. The amendment creates the constitutional basis for expanded civilian, military, and criminal intelligence powers, and allows future legislation to permit surveillance without a concrete criminal suspicion, provided a grave threat to an individual or to society is established.</p><p>The government and security establishment argue the change is a necessary response to Russia&#x27;s actions, espionage, hybrid operations, terrorism, and serious organised crime. Officials stress that the amendment does not in itself confer new surveillance powers and does not permit general or untargeted monitoring of telecommunications, as Parliament&#x27;s accompanying statement made clear. Each new intelligence capability would still require separate legislation subject to constitutional review.</p><p>Civil liberties advocates and legal experts remain unconvinced by those assurances. Their central concern is not the stated intent but the institutional precedent: weakening the requirement for concrete criminal suspicion before surveillance may begin creates a framework that future governments could apply broadly against journalists, activists, or political opponents. The concepts of national security and grave threat, critics argue, are elastic enough to expand over time, particularly when intelligence agencies operate with limited public visibility. The overwhelming parliamentary majority suggests a strong political consensus on the security rationale, but the speed and constitutional weight of the change have produced a quieter civic unease about where the ultimate limits will lie.</p><h3>Implications for the EU and the Road Ahead</h3><p>Both developments carry significance beyond Finland&#x27;s borders. On fiscal policy, Finland has long been regarded as a model of northern European budgetary discipline, making it a credible voice in EU debates over debt and deficit rules. Persistent structural deficits and rising debt levels signal that even high-income northern member states are struggling under the combined weight of post-pandemic recovery costs, the energy crisis, defence investment demands, and demographic pressures. If Finland cannot balance its books during a recovery, Brussels may face harder questions about the realistic pace of fiscal consolidation across the eurozone.</p><p>On intelligence law, Finland&#x27;s constitutional amendment arrives as other European governments confront the same tension between expanding security capabilities and preserving privacy rights anchored in EU law. Finland&#x27;s model, depending on how the forthcoming ordinary legislation and oversight mechanisms are designed, could serve as a reference point for carefully controlled preventive intelligence or as a signal of a broader European drift toward security-led constitutional adjustment.</p><p>The near-term calendar will test both commitments. On the economic front, the government must demonstrate in forthcoming budget rounds that consolidation is compatible with maintaining social cohesion, particularly as unemployment remains elevated and welfare cuts take effect. On intelligence, the substance of Finland&#x27;s new surveillance framework will be determined by the ordinary legislation still to be drafted, the oversight controls attached to it, and the scrutiny applied by the Constitutional Law Committee. For citizens and institutions alike, those details will determine whether the constitutional shift represents a carefully bounded adjustment to a genuine threat or a more lasting erosion of rights whose full scope remains unclear.</p>",
+      "keywords": "Finland, Finnish economy, austerity, fiscal deficit, unemployment, GDP growth, intelligence law, surveillance, constitutional amendment, privacy rights, EU fiscal rules, security policy, welfare cuts, civil liberties, Russia threat",
+      "sources": "Finland Ministry of Finance economic forecasts (2026–2027); Finnish Parliament constitutional amendment records, vote 172–21; Finnish central-government budget 2027, spending and deficit figures; Yle reporting on intelligence law and surveillance provisions; Interior Ministry parliamentary materials on security rationale for constitutional reform; Finnish Constitutional Law Committee statements on amendment scope",
+      "pubDate": "2026-12-21",
+      "chartData": {
+        "values": [
+          1.4,
+          1.8,
+          4.6,
+          10.0
+        ],
+        "labels": [
+          "GDP Growth 2026 (%)",
+          "GDP Growth 2027 (%)",
+          "General-Government Deficit 2027 (% of GDP)",
+          "Unemployment 2026 (%)"
+        ]
+      }
+    },
     {
       "id": "article-9c1a7e4",
       "title": "Denmark's Budget Boom and Welfare Reckoning: A Nordic Model Under Pressure",
@@ -18508,6 +18534,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261221-finland",
+      "title": "Finland Under Pressure: Austerity at Home and Expanded Surveillance Powers… · 21 Dec",
+      "categories": [
+        "cat-qoz3hlo"
+      ],
+      "duration": "8:54",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_21/Finland_Episode_2026_12_21.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 404,
+      "keywords": "Finland, Finnish economy, austerity, fiscal deficit, unemployment, GDP growth, intelligence law, surveillance, constitutional amendment, privacy rights, EU fiscal rules, security policy, welfare cuts, civil liberties, Russia threat",
+      "notes": "Finland's economy is forecast to return to modest growth, but rising deficits, persistent unemployment above 10 percent, and deepening social cuts are leaving households behind the macroeconomic headlines. At the same time, parliament has passed a landmark constitutional amendment loosening privacy protections to allow expanded intelligence powers, drawing sharp criticism from civil liberties advocates. Together, the two developments reveal a country navigating compound pressures: fiscal insecurity at home and an increasingly hostile security environment abroad.",
+      "pubDate": "2026-12-21",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_21/Finland_Episode_2026_12_21.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_21/Finland_ShortIllustrated_2026_12_21.mp4"
+    },
     {
       "id": "episode-20261221-denmark",
       "title": "Denmark's Budget Boom and Welfare Reckoning: A Nordic Model Under Pressure · 21 Dec",
