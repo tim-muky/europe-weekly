@@ -1,5 +1,5 @@
 {
-  "version": 1797834227703,
+  "version": 1797834720119,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,30 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-5d7a15a",
+      "title": "Ireland at a Crossroads: Military Neutrality and the Cost-of-Living Squeeze Test a Government's Ambitions",
+      "categories": [
+        "cat-r212kti"
+      ],
+      "excerpt": "Ireland's coalition government is simultaneously confronting a defining challenge to its foreign-policy tradition and a stubborn domestic affordability crisis. The proposed abolition of the so-called triple lock on overseas troop deployments has divided opinion on national identity and security, while consumer prices remain well above European targets, leaving households caught between strong headline economic figures and the pressures of daily life. Both debates expose a central tension: a state seeking to project greater confidence abroad while many of its citizens struggle at home.",
+      "body": "<h3>Triple Lock Removal Clears Seanad but Faces Presidential Scrutiny</h3><p>The Irish government has passed legislation through the Seanad, by 33 votes to 17, that would remove the requirement for a United Nations Security Council mandate before deploying more than 12 troops overseas. Under the new framework, deployments would still require Cabinet and, in most cases, Dáil approval, while up to 50 personnel could be sent abroad without a Security Council resolution. President Catherine Connolly has convened the Council of State to consider whether the Bill should be referred to the Supreme Court on constitutional grounds, making the presidency the next significant checkpoint in a fast-moving political dispute.</p><p>The government&#x27;s core argument is straightforward: the current triple lock is an anachronism that effectively grants Russia or China a veto over Irish peacekeeping operations. Ministers argue that retaining domestic oversight through the Cabinet and parliament provides adequate democratic legitimacy, and that the reform does not remove safeguards so much as modernise them. Supporters also stress that the change does not commit Ireland to any specific military alliance or automatically draw it into armed conflict.</p><p>Critics, however, argue that the reform represents a substantive shift in Ireland&#x27;s foreign-policy architecture rather than a procedural adjustment. Opposition figures and neutrality advocates have warned that removing the UN requirement lowers the threshold for future deployments and could place Irish troops in international coalitions without the broad multilateral authorisation that previously anchored the country&#x27;s approach. The use of a legislative guillotine to limit parliamentary debate has deepened suspicion about the government&#x27;s motives, and the constitutional dimension remains live until the President completes her deliberations with the Council of State.</p><h3>Inflation Persists as Pay Deal Offers Only Partial Relief</h3><p>While the security debate dominates political commentary, the economic pressures bearing on Irish households have shown little sign of easing. Consumer prices rose by 4.2 percent in the year to November, only marginally below October&#x27;s 4.3 percent rate, according to official data. The Central Bank&#x27;s Eurostat-based measure put harmonised inflation at 4.1 percent in November, and the bank forecast average inflation of 3.8 percent in 2027, suggesting that cost pressures will remain elevated well into the medium term. Energy and services are identified as persistent contributors to the upward pressure on prices.</p><p>A public-sector pay agreement covering more than 400,000 workers is due to deliver increases and retrospective payments from January, a development the government and trade unions have presented as a necessary defence of workers&#x27; purchasing power. Ministers point to the slight moderation in inflation and to Ireland&#x27;s continued strong headline economic performance as evidence of resilience. Yet the government&#x27;s broader fiscal position carries its own risks: an unusually high dependence on corporate-tax receipts, which are inherently volatile, means that permanent spending commitments made in a period of exceptional revenue could prove difficult to sustain.</p><p>Opposition parties and independent economists argue that the distinction between falling inflation and falling prices is being obscured in government messaging. At 4.2 percent, prices are still rising rapidly; they are simply doing so at a marginally slower pace than the previous month. Accumulated increases in rents, mortgages, energy bills and food costs over recent years have not been reversed. For many households, particularly younger workers and renters in urban areas, the gap between national economic output and lived experience has become a defining political grievance, one that incremental pay agreements do not resolve at a structural level.</p><h3>Outlook: Constitutional Tests, Fiscal Vulnerabilities and European Repercussions</h3><p>The immediate next step on the triple lock is President Connolly&#x27;s decision following the Council of State consultation. If the Bill is referred to the Supreme Court, it would face a constitutional examination that could delay or fundamentally alter its passage, prolonging a debate that has already exposed deep divisions over what Irish neutrality means in an era of European rearmament. If the President signs the Bill into law, attention will shift to how and when the new powers are used, and whether Dáil oversight proves robust enough to satisfy those who regard the UN requirement as an irreplaceable safeguard.</p><p>On the economic front, the Central Bank&#x27;s projection of average inflation at 3.8 percent in 2027 offers little comfort to households hoping for a swift return to price stability. The public-sector pay deal may shore up real incomes for a significant share of the workforce in the near term, but structural problems in housing supply and energy infrastructure require policy responses that operate on a longer horizon than any single pay agreement. If corporate-tax receipts were to weaken, the government&#x27;s room for manoeuvre would narrow sharply, forcing difficult choices about service provision and borrowing.</p><p>Both debates carry implications beyond Ireland&#x27;s borders. Across the European Union, governments are navigating the tension between closer defence cooperation and the sensitivities of formally neutral states. Ireland&#x27;s experience offers a live case study in how that tension plays out domestically. On the economic side, Ireland&#x27;s combination of strong aggregate growth and persistent household cost pressures illustrates a pattern visible in several EU member states, where foreign investment and corporate activity inflate national output figures without translating into affordable housing, lower energy bills or broadly shared prosperity. How Dublin manages both challenges in the coming months will be watched closely in Brussels and beyond.</p>",
+      "keywords": "Ireland, triple lock, military neutrality, overseas deployment, UN Security Council, Council of State, inflation, cost of living, public sector pay, Central Bank of Ireland, corporate tax, EU defence cooperation, Irish politics, Seanad, housing crisis",
+      "sources": "Irish Seanad vote records, triple lock legislation text; Central Statistics Office CPI data, November 2024; Central Bank of Ireland HICP data and inflation forecast; Council of State convening notice, Office of the President of Ireland; Public sector pay agreement documentation, January 2025",
+      "pubDate": "2026-12-21",
+      "chartData": {
+        "values": [
+          4.2,
+          3.8,
+          2.0
+        ],
+        "labels": [
+          "CPI Nov 2024 (%)",
+          "Central Bank Forecast 2027 (%)",
+          "ECB Target (%)"
+        ]
+      }
+    },
     {
       "id": "article-d4b869f",
       "title": "Finland Under Pressure: Austerity at Home and Expanded Surveillance Powers Test the Social Contract",
@@ -18534,6 +18558,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261221-ireland",
+      "title": "Ireland at a Crossroads: Military Neutrality and the Cost-of-Living Squeeze… · 21 Dec",
+      "categories": [
+        "cat-r212kti"
+      ],
+      "duration": "7:53",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_21/Ireland_Episode_2026_12_21.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 405,
+      "keywords": "Ireland, triple lock, military neutrality, overseas deployment, UN Security Council, Council of State, inflation, cost of living, public sector pay, Central Bank of Ireland, corporate tax, EU defence cooperation, Irish politics, Seanad, housing crisis",
+      "notes": "Ireland's coalition government is simultaneously confronting a defining challenge to its foreign-policy tradition and a stubborn domestic affordability crisis. The proposed abolition of the so-called triple lock on overseas troop deployments has divided opinion on national identity and security, while consumer prices remain well above European targets, leaving households caught between strong headline economic figures and the pressures of daily life. Both debates expose a central tension: a state seeking to project greater confidence abroad while many of its citizens struggle at home.",
+      "pubDate": "2026-12-21",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_21/Ireland_Episode_2026_12_21.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_21/Ireland_ShortIllustrated_2026_12_21.mp4"
+    },
     {
       "id": "episode-20261221-finland",
       "title": "Finland Under Pressure: Austerity at Home and Expanded Surveillance Powers… · 21 Dec",
