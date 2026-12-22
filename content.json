@@ -1,5 +1,5 @@
 {
-  "version": 1797920521034,
+  "version": 1797920965385,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,32 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-4fc3ed2",
+      "title": "Greece's 2027 Budget Promises Relief, But Cost-of-Living Pressures and Political Risk Cloud the Recovery",
+      "categories": [
+        "cat-ft8hclh"
+      ],
+      "excerpt": "Greece's parliament has approved a budget package worth approximately 2.3 billion euros in tax relief, pay rises and household support measures, but independent forecasters and opposition critics warn that political uncertainty ahead of the 2027 election threatens to undermine the country's economic momentum. With inflation still running above the eurozone average and housing costs surging by nearly 15 percent annually, the central question is whether the recovery is reaching ordinary households. The gap between headline growth figures and lived experience is shaping a volatile political mood ahead of a critical election year.",
+      "body": "<h3>A Budget Built for an Election Year, But Is It Enough?</h3><p>Greece&#x27;s parliament approved the 2027 budget in late 2026, authorising roughly 2.3 billion euros in measures spanning tax relief, wage increases, pension adjustments, energy subsidies and subsidised mortgage loans for first-time homebuyers. The government presented the package as evidence that fiscal discipline, pursued through years of painful adjustment, was now translating into tangible benefits for workers, pensioners and younger Greeks struggling to enter the housing market.</p><p>The government&#x27;s macroeconomic case carries real weight. Eurostat data show Greek year-on-year GDP growth of approximately 2.0 percent in the third quarter of 2026, and unemployment and public debt have continued to fall. Officials argue that the country now has the fiscal space to support households precisely because earlier reforms worked.</p><p>Yet the opposition and trade unions contend that headline growth figures mask a harsher reality on the ground. Wage increases, they argue, remain inadequate relative to rising prices, and persistent underfunding in healthcare and education means the recovery has yet to restore public services to pre-crisis standards. The debate exposes a recurring tension in post-crisis Europe: when does macroeconomic improvement become household prosperity?</p><h3>Prices Are Still Rising, and Faster Than the Eurozone Average</h3><p>The government&#x27;s claim that inflation is easing is technically accurate but requires qualification. Greek inflation reportedly fell from 5.7 percent in October 2026 to 4.4 percent in November, a meaningful deceleration. However, that figure remained above the eurozone average of 3.7 percent for the same period, meaning Greek households were still experiencing faster price growth than most of their European counterparts. Crucially, lower inflation means prices are rising more slowly, not that they are falling.</p><p>The sectoral breakdown makes the picture more uncomfortable. Housing prices were rising at 14.9 percent year-on-year, while transport costs were up 6.1 percent. For a household trying to rent or buy a home in Athens or Thessaloniki while commuting to work, the budget&#x27;s relief measures may feel modest against those pressures. This is the economic arithmetic that the opposition and unions emphasise, and it resonates with a public mood that independent observers describe as anxious and frustrated rather than optimistic.</p><p>The Parliamentary Budget Office added a further note of caution by forecasting 2027 GDP growth at around 2.0 percent, one-third of a percentage point below the government&#x27;s own projection of 2.3 percent. That difference may appear small, but in a budget calibrated around specific revenue and expenditure assumptions, a less favourable growth environment could narrow the fiscal room the government says it has. The PBO also warned that persistent inflation is eroding real disposable income and damaging competitiveness, challenges the budget package addresses only partially.</p><h3>Political Uncertainty Could Be the Recovery&#x27;s Biggest Risk</h3><p>Beyond the immediate cost-of-living debate lies a structural concern that may prove more consequential in the medium term. The Parliamentary Budget Office explicitly identified political uncertainty ahead of the 2027 election as a factor already holding back investment decisions. Its warning described a scenario of repeated elections or prolonged coalition negotiations as a negative risk capable of weakening growth, a scenario Greece has experienced before with damaging results.</p><p>The government counters that Greece enters the election period in a fundamentally stronger position than during the debt crisis, with investment expected to grow and credibility with international markets largely intact. Officials argue that political speculation should not be allowed to disrupt projects already moving through the pipeline, including infrastructure investments partly funded by the EU Recovery and Resilience Facility.</p><p>That last point carries particular weight because the Recovery Fund&#x27;s support window is approaching its end. Greece has used EU post-pandemic funding to accelerate investment in infrastructure, digitalisation and green energy. When that external stimulus fades, the economy will need domestic private investment and stable policy conditions to sustain momentum. If political uncertainty delays business decisions precisely at the moment EU funding recedes, the recovery&#x27;s durability could be tested in ways the current budget cannot easily address. For the broader European Union, the question matters too: Greece holds the EU Council presidency in 2027, and a prolonged period of domestic political paralysis would complicate both its credibility and its capacity to lead at the European level.</p>",
+      "keywords": "Greece, 2027 budget, cost of living, Greek inflation, Parliamentary Budget Office, EU Recovery Fund, Greek economy, political uncertainty, Greek election, eurozone, housing prices, GDP growth, fiscal policy",
+      "sources": "Eurostat, GDP and inflation data, Q3 2026; Greek Parliamentary Budget Office, 2027 budget assessment; Greek Ministry of Finance, 2027 budget presentation; National Statistical Authority of Greece (ELSTAT), inflation breakdown by category, November 2026",
+      "pubDate": "2026-12-22",
+      "chartData": {
+        "values": [
+          4.4,
+          3.7,
+          14.9,
+          6.1
+        ],
+        "labels": [
+          "Greek Inflation (Nov 2026 %)",
+          "Eurozone Inflation (Nov 2026 %)",
+          "Greek Housing Prices (YoY %)",
+          "Greek Transport Costs (YoY %)"
+        ]
+      }
+    },
     {
       "id": "article-65f2e3e",
       "title": "Italy's Election-Year Budget Tests Fiscal Credibility as Bank Tax Dispute Deepens",
@@ -18632,6 +18658,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261222-greece",
+      "title": "Greece's 2027 Budget Promises Relief · 22 Dec",
+      "categories": [
+        "cat-ft8hclh"
+      ],
+      "duration": "8:36",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_22/Greece_Episode_2026_12_22.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 409,
+      "keywords": "Greece, 2027 budget, cost of living, Greek inflation, Parliamentary Budget Office, EU Recovery Fund, Greek economy, political uncertainty, Greek election, eurozone, housing prices, GDP growth, fiscal policy",
+      "notes": "Greece's parliament has approved a budget package worth approximately 2.3 billion euros in tax relief, pay rises and household support measures, but independent forecasters and opposition critics warn that political uncertainty ahead of the 2027 election threatens to undermine the country's economic momentum. With inflation still running above the eurozone average and housing costs surging by nearly 15 percent annually, the central question is whether the recovery is reaching ordinary households. The gap between headline growth figures and lived experience is shaping a volatile political mood ahead of a critical election year.",
+      "pubDate": "2026-12-22",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_22/Greece_Episode_2026_12_22.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_22/Greece_ShortIllustrated_2026_12_22.mp4"
+    },
     {
       "id": "episode-20261222-italy",
       "title": "Italy's Election-Year Budget Tests Fiscal Credibility · 22 Dec",
