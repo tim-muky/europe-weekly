@@ -1,5 +1,5 @@
 {
-  "version": 1797834720119,
+  "version": 1797919500237,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,32 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-afd63fc",
+      "title": "Portugal's Housing Crisis Exposes the Limits of Economic Growth",
+      "categories": [
+        "cat-bt20cny"
+      ],
+      "excerpt": "Portugal's economy is expanding at a steady pace, but surging house prices and rents are eroding living standards for many residents, particularly the young. A parallel debate over migration and labour shortages has deepened political divisions, raising questions about whether the government can manage population growth, housing supply, and public services simultaneously. The country's experience offers a warning to wider Europe about the social costs of uneven prosperity.",
+      "body": "<h3>Prices Rising, Buyers Retreating</h3><p>House prices in Portugal rose 16.5 percent year-on-year in the second quarter of 2026, pushing the median price to 2,445 euros per square metre, according to official data. New rental contracts reached 10.17 euros per square metre, up 10.2 percent from a year earlier. Those figures place housing inflation far above the country&#x27;s general consumer-price inflation rate, which fell to an estimated 3.4 percent in November 2026 from 3.8 percent in October. Lower headline inflation offers little comfort to households whose monthly rent or mortgage payments are absorbing a growing share of income.</p><p>The scale of the problem has been building for years. House prices rose approximately 60 percent between 2021 and 2025, according to market data. Yet the number of transactions fell in the second quarter of 2026, a signal that rising prices are not simply reflecting broad demand. Potential buyers, priced out of Lisbon, Porto, and other high-demand urban areas, are increasingly unable to participate in the market at all. Opposition parties, tenant organisations, and trade unions argue that the market has failed ordinary residents, and the data broadly support that assessment.</p><p>The government points to GDP growth of 2.4 percent year-on-year in the third quarter as evidence that the economy can support increased construction and public investment in housing. That argument has some validity: a stronger fiscal position does allow for more ambitious supply-side measures. However, economists and housing advocates note that construction cycles are slow, and there is no evidence in current data that supply-side improvements are yet translating into affordable homes for the people who need them most.</p><h3>Migration Policy Caught Between Labour Needs and Political Pressure</h3><p>Portugal&#x27;s government has introduced a fast-track scheme for highly skilled workers and investors, framing regulated migration as an economic instrument rather than purely a humanitarian or border issue. With unemployment at 5.7 percent in October 2026, the labour market is tight rather than slack, and employer groups in construction, hospitality, agriculture, and care services argue that recruitment shortfalls are already constraining output. The government&#x27;s position is that orderly, selective migration can fill those gaps while reducing irregular entry.</p><p>Critics from both left and right challenge that framing, though for different reasons. Trade unions argue that employers should raise wages and invest in training rather than relying on migrant workers to sustain low-pay business models. Right-of-centre opposition parties contend that migration has expanded faster than housing stock, public services, and administrative systems can absorb, connecting arrivals directly to pressure on rents and social infrastructure. The political charge is combustible, even if the causal link is less straightforward than either side acknowledges.</p><p>The available evidence supports a measured verdict. Housing demand is shaped by tourism, foreign investment, short-term rental platforms, credit conditions, and urban concentration, as well as by population growth. Migration is one factor among several, and analysts caution against assigning primary responsibility for the affordability crisis to any single variable. The stronger argument from opposition and union voices is not that migrants caused the crisis, but that migration policy cannot be managed in isolation from housing and public service planning. A government that promises both tighter controls and faster entry for selected workers risks appearing incoherent to voters on both sides of the debate.</p><h3>A Test Case for Europe&#x27;s Growth-and-Governance Dilemma</h3><p>Portugal&#x27;s situation is not unique, but it is unusually clear. The country has achieved respectable economic growth, attracted foreign capital, and maintained a relatively open labour market. Yet a significant portion of its population, particularly younger people and lower-income households, feels less economically secure than the headline figures suggest. For those residents, the question is not whether Portugal is growing, but who is benefiting from that growth and at whose expense.</p><p>At the European level, Portugal illustrates a tension that policymakers in several member states are struggling to resolve. Ageing populations and persistent labour shortages create structural pressure to admit more workers from outside the EU. At the same time, housing shortages in major cities, overstretched health and education systems, and a sense that governance has failed to keep pace with demographic change are generating political backlash. Portugal is therefore a useful test of whether European governments can design migration and housing systems that are economically functional without transferring the social costs disproportionately to low-income citizens and newly arrived workers.</p><p>In the near term, the Portuguese government faces several concrete deadlines and decisions. The fast-track migration scheme must demonstrate that it can deliver predictable, legally secure pathways without creating new bureaucratic bottlenecks. Housing measures, including any expansion of public or affordable rental stock, must show visible results in a market where price signals have been moving in the wrong direction for half a decade. If neither front shows progress before the next electoral cycle, the political space currently occupied by moderate management of these twin pressures could narrow sharply, to the advantage of parties offering simpler but less workable answers.</p>",
+      "keywords": "Portugal, housing crisis, house prices, rents, affordability, migration, labour shortages, GDP growth, inflation, Lisbon, Porto, European Union, economic growth, urban housing, tenant rights, trade unions",
+      "sources": "Instituto Nacional de Estatística, house price and rental contract data, Q2 2026; Instituto Nacional de Estatística, GDP growth data, Q3 2026; Portuguese housing market price data, 2021–2025; Instituto Nacional de Estatística, unemployment data, October 2026",
+      "pubDate": "2026-12-22",
+      "chartData": {
+        "values": [
+          16.5,
+          10.2,
+          3.4,
+          2.4
+        ],
+        "labels": [
+          "House Price Inflation YoY (%)",
+          "Rental Contract Inflation YoY (%)",
+          "Consumer Price Inflation (%)",
+          "GDP Growth YoY (%)"
+        ]
+      }
+    },
     {
       "id": "article-5d7a15a",
       "title": "Ireland at a Crossroads: Military Neutrality and the Cost-of-Living Squeeze Test a Government's Ambitions",
@@ -18558,6 +18584,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261222-portugal",
+      "title": "Portugal's Housing Crisis Exposes the Limits of Economic Growth · 22 Dec",
+      "categories": [
+        "cat-bt20cny"
+      ],
+      "duration": "8:10",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_22/Portugal_Episode_2026_12_22.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 406,
+      "keywords": "Portugal, housing crisis, house prices, rents, affordability, migration, labour shortages, GDP growth, inflation, Lisbon, Porto, European Union, economic growth, urban housing, tenant rights, trade unions",
+      "notes": "Portugal's economy is expanding at a steady pace, but surging house prices and rents are eroding living standards for many residents, particularly the young. A parallel debate over migration and labour shortages has deepened political divisions, raising questions about whether the government can manage population growth, housing supply, and public services simultaneously. The country's experience offers a warning to wider Europe about the social costs of uneven prosperity.",
+      "pubDate": "2026-12-22",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_22/Portugal_Episode_2026_12_22.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_22/Portugal_ShortIllustrated_2026_12_22.mp4"
+    },
     {
       "id": "episode-20261221-ireland",
       "title": "Ireland at a Crossroads: Military Neutrality and the Cost-of-Living Squeeze… · 21 Dec",
