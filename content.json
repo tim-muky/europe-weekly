@@ -1,5 +1,5 @@
 {
-  "version": 1797919500237,
+  "version": 1797920021220,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-bc8bd1c",
+      "title": "Spain at a Crossroads: PP–Vox Coalition Ambitions Meet a Housing Affordability Crisis",
+      "categories": [
+        "cat-afrit6a"
+      ],
+      "excerpt": "Spain's centre-right Partido Popular and the far-right Vox party are pressing ahead with coalition talks after securing a projected 186 of 350 congressional seats, enough to form the country's first national government involving the far right since the return to democracy. Yet the political momentum is shadowed by an intensifying housing crisis, with real house prices rising 8.7 percent annually even as GDP growth outpaces the euro-area average. The two developments together define Spain's central tension: a country performing well on paper but struggling to convert that performance into daily economic relief for millions of households.",
+      "body": "<h3>A Historic Majority With an Uncertain Mandate</h3><p>The projected 186-seat combined total for the PP and Vox clears the 176-seat threshold for an absolute congressional majority, and an early agreement to place PP lawmakers in charge of both parliamentary chambers has given the coalition talks institutional momentum. For the PP&#x27;s leadership, the message is straightforward: eight years of Socialist-led government have been rejected, and voters have granted the centre-right a mandate to restore stability, cut taxes and tighten immigration policy. Vox, which secured 52 of those seats, argues its parliamentary influence is democratically legitimate and essential to the new majority.</p><p>The opposition Socialists and allied parties are unlikely to accept that framing. Their counterargument is that a parliamentary majority does not erase the constitutional and social risks of bringing a far-right party into national executive power for the first time in Spain&#x27;s modern democratic history. Vox&#x27;s stated positions on immigration, regional autonomy, gender policy and public institutions are expected to generate friction both within the coalition and with European partners, several of whom have already expressed private concern about the direction of Spanish politics.</p><p>Trade unions are watching a parallel track. Any shift toward tax reductions combined with spending restraint could, in their assessment, weaken public services, pension guarantees and labour protections. They may also contest immigration restrictions on purely economic grounds: several sectors, including agriculture, construction and care services, face structural labour shortages at precisely the moment Spain needs to sustain its growth momentum.</p><h3>Fiscal Constraints Complicate the Coalition&#x27;s Promises</h3><p>The coalition&#x27;s governing arithmetic is real, but its policy ambitions face a harder constraint: public finances. Banco de España projects public debt at approximately 98.5 percent of GDP in 2026, and its financial-stability analysis describes debt near 100 percent of GDP as a macroeconomic vulnerability. That does not make tax cuts impossible, but it means any significant reductions would require credible offsetting measures or a growth trajectory stronger than current forecasts suggest.</p><p>Those forecasts, while encouraging, are not exceptional enough to resolve the tension. Banco de España projects Spanish GDP growth of 2.6 percent in 2026, well above the projected euro-area average of 1.1 percent, and inflation has slowed meaningfully in recent months. The government and business groups point to record employment and moderating price pressures as evidence that Spain&#x27;s economic model is functioning. For supporters of the new coalition, these figures validate the case for change and argue against large increases in public expenditure.</p><p>Yet the same institution sounding optimistic growth notes also identifies the limits. Fiscal space is narrow, and the structural reforms needed to widen it, including improving productivity and broadening the tax base without damaging labour markets, are politically costly and slow to yield results. The coalition&#x27;s first budget negotiations will test whether PP and Vox can agree on a programme that is both internally coherent and fiscally credible by European standards.</p><h3>When Growth Does Not Feel Like Prosperity: The Housing Divide</h3><p>For many Spanish households, particularly younger workers, renters and families without inherited property wealth, the most immediate political question is not parliamentary arithmetic. It is whether they can afford a place to live. Nominal house prices rose 12.2 percent year-on-year in the second quarter of 2026, equivalent to an 8.7 percent increase in real terms after stripping out general inflation. That pace of appreciation, sustained over several years, has pushed home ownership and affordable rental housing beyond the reach of a growing share of the population.</p><p>Banco de España identifies the structural cause clearly: housing demand has remained buoyant while supply is structurally rigid, and the pace of housebuilding has run well below the rate of household formation. New construction is expected to increase only moderately relative to recent household growth, meaning the supply gap is unlikely to close quickly under any foreseeable government. The opposition and trade unions argue that this dynamic makes the gap between headline GDP and lived economic experience not a temporary anomaly but a durable feature of Spain&#x27;s current model.</p><p>The practical implication for the incoming government is that housing will not be resolved by growth alone. Large, unfunded subsidies or demand-side tax incentives risk inflating prices further or straining already-limited fiscal headroom. Supply-side reforms, including planning liberalisation, construction financing and coordination with regional governments, are slower and politically more complex. With Vox, a party whose platform does not centre on housing affordability, as a coalition partner, it is not yet clear how much political capital the PP is prepared to spend on the issue.</p><h3>What Spain&#x27;s Trajectory Means for the European Union</h3><p>Spain is one of the EU&#x27;s four largest member states, and the formation of a PP–Vox government would shift the balance of debate in Brussels on several contested files. Migration policy, climate investment, fiscal rules and the solidarity mechanisms underpinning EU cohesion funds could all be affected if Spain moves from a centre-left to a centre-right nationalist position in European Council negotiations. Other member states that have watched the rise of far-right parties in Italy, France and the Netherlands will be observing the Spanish coalition&#x27;s durability closely.</p><p>The economic story carries a broader resonance as well. Spain illustrates a tension visible across the continent: national accounts can register healthy growth while households experience stagnant purchasing power, unaffordable housing and eroding public services. For voters and policymakers across Europe, the decisive question is not whether GDP is rising but whether wages, homes and social protections are improving quickly enough to keep pace with costs. Spain&#x27;s answer to that question, under a government of a kind it has not seen since the 1970s, will matter well beyond its own borders.</p>",
+      "keywords": "Spain politics, PP Vox coalition, Spanish election, housing affordability, Banco de España, GDP growth, euro area, far right, Spanish economy, European Union, immigration policy, fiscal policy, house prices, Partido Popular, coalition government",
+      "sources": "Banco de España GDP and inflation projections, 2026; Banco de España financial-stability report, public debt analysis; Spanish Congress of Deputies seat projections, general election results; Instituto Nacional de Estadística, house price index Q2 2026; Banco de España housing supply and household formation analysis",
+      "pubDate": "2026-12-22",
+      "chartData": {
+        "values": [
+          2.6,
+          1.1
+        ],
+        "labels": [
+          "Spain GDP Growth 2026 Forecast (%)",
+          "Euro Area GDP Growth 2026 Forecast (%)"
+        ]
+      }
+    },
     {
       "id": "article-afd63fc",
       "title": "Portugal's Housing Crisis Exposes the Limits of Economic Growth",
@@ -18584,6 +18606,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261222-spain",
+      "title": "Spain at a Crossroads: PP–Vox Coalition Ambitions Meet a Housing… · 22 Dec",
+      "categories": [
+        "cat-afrit6a"
+      ],
+      "duration": "8:38",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_22/Spain_Episode_2026_12_22.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 407,
+      "keywords": "Spain politics, PP Vox coalition, Spanish election, housing affordability, Banco de España, GDP growth, euro area, far right, Spanish economy, European Union, immigration policy, fiscal policy, house prices, Partido Popular, coalition government",
+      "notes": "Spain's centre-right Partido Popular and the far-right Vox party are pressing ahead with coalition talks after securing a projected 186 of 350 congressional seats, enough to form the country's first national government involving the far right since the return to democracy. Yet the political momentum is shadowed by an intensifying housing crisis, with real house prices rising 8.7 percent annually even as GDP growth outpaces the euro-area average. The two developments together define Spain's central tension: a country performing well on paper but struggling to convert that performance into daily economic relief for millions of households.",
+      "pubDate": "2026-12-22",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_22/Spain_Episode_2026_12_22.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_22/Spain_ShortIllustrated_2026_12_22.mp4"
+    },
     {
       "id": "episode-20261222-portugal",
       "title": "Portugal's Housing Crisis Exposes the Limits of Economic Growth · 22 Dec",
