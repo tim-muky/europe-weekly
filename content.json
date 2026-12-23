@@ -1,5 +1,5 @@
 {
-  "version": 1798006879319,
+  "version": 1798007360443,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,32 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-394deb2",
+      "title": "Growth Without Relief: The Dutch Economy's Paradox and the ASML Squeeze",
+      "categories": [
+        "cat-hwc886m"
+      ],
+      "excerpt": "The Netherlands is expanding faster than expected, yet persistent inflation means ordinary households may see little of that growth in their daily lives. Meanwhile, the country's most strategically vital company, ASML, is caught between Washington's demands and Beijing's market, forcing The Hague to choose between alliance loyalty and economic self-interest. Together, the two pressures expose a country navigating prosperity and vulnerability at the same time.",
+      "body": "<h3>An Economy Growing, but Not for Everyone</h3><p>The Dutch economy has staged a stronger-than-expected recovery. De Nederlandsche Bank, the country&#x27;s central bank, upgraded its growth forecast for 2026 to 1.8 percent, a full percentage point above its June projection, citing solid export performance, semiconductor demand and recovering business investment. For a government under fiscal pressure, that headline figure offers welcome political cover.</p><p>Yet the same institution projects inflation at 2.8 percent in 2026 and 2.9 percent in 2027, with core inflation running at a similarly stubborn rate. Dutch consumer prices were still rising at 2.9 percent in November 2026, well above the European Central Bank&#x27;s medium-term target of 2 percent. The practical implication is that while output is growing, the price level remains permanently and significantly higher than it was before the inflation surge, squeezing renters, lower-income earners and households dependent on energy and food.</p><p>The government has argued that fiscal restraint is necessary, pointing to public debt projected to rise from 45.7 percent of GDP in 2026 to 46.8 percent in 2027. Ministers contend that strong exports and employment will eventually feed through into household budgets. Trade unions and opposition parties dispute that timeline, arguing that citizens are being asked to absorb the cost of caution while prices continue to rise. The most accurate summary of where things stand is straightforward: the Dutch economy is performing better; Dutch household finances are not necessarily doing the same.</p><h3>ASML and the Geopolitics of the Chip</h3><p>If the cost-of-living debate reflects domestic tensions, the dispute over ASML encapsulates a broader crisis of European economic sovereignty. The Veldhoven-based company produces the extreme ultraviolet lithography machines without which advanced semiconductor fabrication is not possible. It is, in effect, an irreplaceable node in the global technology supply chain, which makes it a target of intense geopolitical attention from both Washington and Beijing.</p><p>Prime Minister Rob Jetten warned Donald Trump directly that proposed restrictions affecting China could inflict serious damage on ASML, according to reporting drawn into the dossier. The warning reflects a genuine dilemma. The United States has pressed allied governments to tighten export controls on advanced chipmaking equipment, arguing that such technology carries military and strategic significance that outweighs commercial considerations. The Dutch government has broadly accepted that logic, having already restricted ASML&#x27;s ability to ship its most advanced machines to Chinese customers. Washington, however, has continued to push for broader controls.</p><p>The business and labour case against full alignment with US demands is not without substance. ASML&#x27;s access to the Chinese market supports revenues that fund research capacity and highly skilled employment across a Dutch high-tech ecosystem that extends well beyond the company itself. DNB identifies exports and business investment as important pillars of its upgraded growth forecast, which means that any significant disruption to ASML&#x27;s commercial position is not merely a corporate concern but a macroeconomic one. Neither side in this debate holds a clean advantage. The strategic-security case is credible; so is the economic risk. What is clear is that this is not a standard trade dispute but a three-way conflict between national industrial interests, European security considerations and alliance obligations to the United States.</p><h3>A Narrow Path Forward, With Little Room for Error</h3><p>The two pressures are connected in ways that make the Dutch government&#x27;s position especially delicate. The same export strength and semiconductor-driven investment that underpin the 2026 growth upgrade are precisely the economic assets most exposed to geopolitical disruption. If tighter restrictions reduce ASML&#x27;s revenues or prompt customers to accelerate the development of alternative suppliers, the macroeconomic foundation of the government&#x27;s optimistic narrative begins to erode at exactly the moment households most need it to hold.</p><p>The outlook for inflation offers little short-term relief. DNB&#x27;s projection of 2.9 percent through 2027 suggests that the gap between official economic confidence and lived experience will persist well into the next electoral cycle. That gap has political consequences. Public mood in the Netherlands can be broadly described as resigned rather than angry, with pockets of cautious optimism among those whose employment and wages are directly tied to the semiconductor and advanced manufacturing sectors. For the broader population, the feeling that growth is happening somewhere else, in export statistics and corporate earnings rather than in household budgets, is likely to remain a durable source of political pressure.</p><p>The ASML question will not be resolved quickly. European capitals are increasingly aware that individual member states negotiating separately with Washington and Beijing weaken collective leverage. A coordinated European approach to export controls and technology security could, in principle, give the bloc more influence over the terms of restriction, as well as the capacity to compensate industries and workers exposed to lost markets. Whether the political will exists to construct such a framework before the next wave of US pressure arrives is the central question facing not only The Hague but Brussels. For now, the Netherlands finds itself at the intersection of two forces it can influence but not control, growing fast enough to avoid crisis, but not fast enough to close the distance between the economy&#x27;s performance and its citizens&#x27; experience of it.</p>",
+      "keywords": "Netherlands economy, Dutch inflation, GDP growth, ASML, semiconductor export controls, China trade, US-Netherlands relations, European economic sovereignty, cost of living, DNB forecast, Dutch fiscal policy, Rob Jetten",
+      "sources": "De Nederlandsche Bank economic projections, 2026 upgrade (DNB, cited as source [1] and [6] in dossier); DNB inflation data, November 2026 (cited as source [8] in dossier); Prime Minister Rob Jetten warning to Donald Trump on ASML export restrictions (cited as source [4] in dossier)",
+      "pubDate": "2026-12-23",
+      "chartData": {
+        "values": [
+          1.8,
+          2.8,
+          2.9,
+          46.8
+        ],
+        "labels": [
+          "GDP Growth 2026 (%)",
+          "Inflation 2026 (%)",
+          "Inflation 2027 (%)",
+          "Public Debt 2027 (% of GDP)"
+        ]
+      }
+    },
     {
       "id": "article-13c258f",
       "title": "Belgium's Coalition Collapse Exposes Europe's Fiscal Fault Lines",
@@ -18736,6 +18762,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261223-netherlands",
+      "title": "Netherlands: Growth Without Relief: The Dutch Economy's Paradox and the ASML Squeeze · 23 Dec",
+      "categories": [
+        "cat-hwc886m"
+      ],
+      "duration": "8:51",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_23/Netherlands_Episode_2026_12_23.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 413,
+      "keywords": "Netherlands economy, Dutch inflation, GDP growth, ASML, semiconductor export controls, China trade, US-Netherlands relations, European economic sovereignty, cost of living, DNB forecast, Dutch fiscal policy, Rob Jetten",
+      "notes": "The Netherlands is expanding faster than expected, yet persistent inflation means ordinary households may see little of that growth in their daily lives. Meanwhile, the country's most strategically vital company, ASML, is caught between Washington's demands and Beijing's market, forcing The Hague to choose between alliance loyalty and economic self-interest. Together, the two pressures expose a country navigating prosperity and vulnerability at the same time.",
+      "pubDate": "2026-12-23",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_23/Netherlands_Episode_2026_12_23.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_23/Netherlands_ShortIllustrated_2026_12_23.mp4"
+    },
     {
       "id": "episode-20261223-belgium",
       "title": "Belgium's Coalition Collapse Exposes Europe's Fiscal Fault Lines · 23 Dec",
