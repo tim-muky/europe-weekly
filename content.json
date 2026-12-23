@@ -1,5 +1,5 @@
 {
-  "version": 1798006363331,
+  "version": 1798006879319,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,32 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-13c258f",
+      "title": "Belgium's Coalition Collapse Exposes Europe's Fiscal Fault Lines",
+      "categories": [
+        "cat-d7jygr4"
+      ],
+      "excerpt": "Belgium's five-party coalition government has fallen apart over a failure to agree on roughly ten billion euros in budget savings, triggering a political crisis with implications far beyond Brussels. The dispute lays bare a wider European dilemma: how to consolidate public finances without triggering social backlash, at a moment when growth is weak and inflation remains stubbornly high. For Belgian households, the outcome will shape taxes, pensions, public services and purchasing power for years to come.",
+      "body": "<h3>A Coalition Breaks Over Who Pays the Bill</h3><p>Prime Minister Bart De Wever&#x27;s five-party coalition collapsed after negotiations over the 2027 budget reached an impasse. The core disagreement was not about whether Belgium needs fiscal consolidation, but about how the burden should be distributed. Centre-right parties pushed for spending reductions, while opposition groups and trade unions insisted the package was socially unbalanced and fell too heavily on workers and lower-income households.</p><p>The stakes are considerable. The National Bank of Belgium projects that, without further measures, the federal deficit could reach 6.4 percent of GDP by 2029 and public debt could climb to 117 percent of GDP over the same period. Debt-service costs are already rising, squeezing the funds available for public-sector wages, pensions, healthcare and investment. Government-aligned parties argued that credible action now is preferable to sharper and more disruptive adjustment later.</p><p>Trade unions and opposition parties countered that the proposed package disproportionately targeted spending rather than addressing tax avoidance, wealth inequality or preferential fiscal regimes that reduce government revenue. Their argument is that the deficit is being framed as a spending problem when it is at least partly a revenue problem. Early elections, now a real possibility, risk prolonging the impasse and could make coalition formation more difficult, potentially worsening the very shortfall the outgoing government sought to close.</p><h3>Stagflation Pressures Squeeze Households and Complicate the Arithmetic</h3><p>The political crisis is unfolding against a difficult economic backdrop. The National Bank forecasts GDP growth of just 0.8 percent in 2026 and 0.9 percent in 2027, while average inflation is projected at 3.7 percent and 3.8 percent over the same years. Core inflation, which strips out volatile energy and food prices, is forecast at 2.9 percent in 2026 and 3.3 percent in 2027. The combination of subdued growth and persistent price pressure is placing real strain on household budgets.</p><p>Official projections do offer some reassurance: a temporary narrowing of the deficit to 4.7 percent of GDP is forecast for 2026, and growth is expected to recover gradually toward 1.2 percent by 2029 as investment picks up. Government supporters argue this trajectory shows earlier measures have had some effect and that the economy is not in freefall. However, the improvement is modest and contingent on a political agreement that has just collapsed.</p><p>For ordinary citizens, the critical question is not the headline inflation figure but whether wages, pensions and benefits keep pace with the cost of food, energy, rent and transport. Unions argue that austerity applied during a period of weak demand risks suppressing growth before private investment has recovered, deepening the stagnation that makes fiscal consolidation harder rather than easier. The economic data support the urgency of action while remaining agnostic about the optimal composition of that action.</p><h3>A Test Case for the EU&#x27;s Fiscal Framework</h3><p>Belgium&#x27;s crisis arrives at a delicate moment for the European Union. Member states across the bloc are being asked to finance expanded defence commitments, the green transition and social protections while growth remains subdued and borrowing costs are higher than they were a decade ago. Belgium&#x27;s difficulty illustrates a structural tension that is not unique to Brussels: political fragmentation makes it harder to agree on fiscal adjustments, while delay makes those adjustments larger and more painful.</p><p>A prolonged caretaker period in Belgium would reduce the country&#x27;s effective influence in ongoing EU budget negotiations, according to analysts familiar with the bloc&#x27;s decision-making processes. The European Commission monitors member-state fiscal trajectories under its revised fiscal rules, and a widening Belgian deficit without a credible consolidation plan could attract formal scrutiny. That external pressure may ultimately prove a stronger forcing mechanism than domestic political consensus.</p><p>The outlook for Belgian citizens depends heavily on how quickly a new government can be formed and what compromises it is willing to make. Each month of caretaker governance is a month in which no new fiscal measures can be enacted, the deficit continues to widen and debt-service costs accumulate. The fundamental disagreement over distribution has not been resolved by the collapse of the coalition; it has simply been deferred. When a new government does emerge, it will inherit the same ten-billion-euro problem in a less favourable fiscal and political environment than the one De Wever&#x27;s coalition faced when it took office.</p>",
+      "keywords": "Belgium, budget crisis, coalition collapse, Bart De Wever, fiscal consolidation, stagflation, public debt, EU fiscal rules, inflation, austerity, trade unions, European affairs",
+      "sources": "National Bank of Belgium, economic projections for 2026–2029; Belgian federal government coalition negotiations documentation; European Commission fiscal surveillance framework; National Bank of Belgium, core inflation forecasts 2026–2027",
+      "pubDate": "2026-12-23",
+      "chartData": {
+        "values": [
+          6.4,
+          117.0,
+          0.8,
+          3.7
+        ],
+        "labels": [
+          "Deficit % GDP 2029",
+          "Debt % GDP 2029",
+          "GDP Growth % 2026",
+          "Inflation % 2026"
+        ]
+      }
+    },
     {
       "id": "article-92cee90",
       "title": "France Passes Budget Under Pressure but Fiscal and Social Crisis Deepens",
@@ -18710,6 +18736,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261223-belgium",
+      "title": "Belgium's Coalition Collapse Exposes Europe's Fiscal Fault Lines · 23 Dec",
+      "categories": [
+        "cat-d7jygr4"
+      ],
+      "duration": "8:41",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_23/Belgium_Episode_2026_12_23.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 412,
+      "keywords": "Belgium, budget crisis, coalition collapse, Bart De Wever, fiscal consolidation, stagflation, public debt, EU fiscal rules, inflation, austerity, trade unions, European affairs",
+      "notes": "Belgium's five-party coalition government has fallen apart over a failure to agree on roughly ten billion euros in budget savings, triggering a political crisis with implications far beyond Brussels. The dispute lays bare a wider European dilemma: how to consolidate public finances without triggering social backlash, at a moment when growth is weak and inflation remains stubbornly high. For Belgian households, the outcome will shape taxes, pensions, public services and purchasing power for years to come.",
+      "pubDate": "2026-12-23",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_23/Belgium_Episode_2026_12_23.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_23/Belgium_ShortIllustrated_2026_12_23.mp4"
+    },
     {
       "id": "episode-20261223-france",
       "title": "France Passes Budget Under Pressure but Fiscal and Social Crisis Deepens · 23 Dec",
