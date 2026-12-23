@@ -1,5 +1,5 @@
 {
-  "version": 1798005927841,
+  "version": 1798006363331,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,32 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-92cee90",
+      "title": "France Passes Budget Under Pressure but Fiscal and Social Crisis Deepens",
+      "categories": [
+        "cat-8azgfhe"
+      ],
+      "excerpt": "France has pushed through its 2027 budget despite lacking a parliamentary majority, achieving only a marginal reduction in its deficit while public debt approaches 120 percent of GDP. The budget buys political survival but does little to address the country's underlying fiscal fragility or the growing cost-of-living pressures that are fuelling protests and eroding public trust. For the European Union, France's predicament signals broader questions about the sustainability of fiscal adjustment without democratic legitimacy.",
+      "body": "<h3>A Budget That Passes but Does Not Convince</h3><p>France has secured the passage of its 2027 budget through a parliament in which the government holds no majority, relying on constitutional procedures and the tactical abstentions of the far-right National Rally to survive no-confidence motions. Ministers presented the outcome as a responsible compromise that keeps public services financed and prevents an institutional shutdown. The budget projects a reduction in the fiscal deficit from roughly 5.4 percent of GDP in 2026 to around 5 percent in 2027.</p><p>The opposition disputes both the method and the ambition. Critics argue the budget was forced through rather than democratically negotiated, and that the numbers themselves fall far short of a credible stabilisation strategy. According to the Banque de France, the deficit is projected at 5.5 percent of GDP in 2026 and 5.4 percent in 2027, with public debt expected to continue rising toward 126 percent of GDP by 2029. INSEE data places current public debt at 3.631 trillion euros, equivalent to 119.6 percent of GDP at the end of the third quarter of 2026.</p><p>The government&#x27;s position that the budget prevents paralysis carries merit. The more important political and financial question, however, is whether a marginal deficit reduction constitutes a convincing path forward. On that point, the numbers support the sceptics. At most, the budget buys time.</p><h3>Inflation Eases but Household Pain Persists</h3><p>Alongside the parliamentary drama, France is experiencing a sustained wave of social discontent rooted in the cost of living. Protests have drawn workers, students, housing campaigners, and others frustrated by what they describe as a widening gap between official economic indicators and the reality of daily life. The government points to moderating inflation as evidence that the worst is passing. Harmonised consumer price inflation fell from 3.7 percent year-on-year in October 2026 to 3.2 percent in November, according to Banque de France data drawing on INSEE figures.</p><p>That argument, while technically accurate, is politically incomplete. A lower rate of price increases does not reverse the cumulative increases of recent years. Food, energy, rent, transport, and mortgage costs remain elevated, and wages have struggled to keep pace. The Banque de France projects headline inflation rising again to 2.5 percent in 2026 and 2.9 percent in 2027, partly driven by an energy shock, while economic growth is expected to reach only 0.5 percent in 2027, with quarterly expansion of just 0.1 percent in the first half of the year.</p><p>Trade unions argue that workers need stronger wage protection and sustained investment in public services, not assurances that the pace of price rises is slowing. Protesters and student groups have expanded the frame of their grievances beyond prices to include precarious employment, housing insecurity, and anxiety about the future. The anger is becoming less attached to any single movement and more embedded in the broader political atmosphere, creating fertile conditions for anti-establishment forces on both the left and the right.</p><h3>Austerity and Social Strain: An Unresolved Dilemma</h3><p>The two crises are structurally connected. France is attempting to restore fiscal credibility at precisely the moment when households are demanding greater economic protection. The government&#x27;s central dilemma is that spending restraint risks deepening social anger, while additional public expenditure would worsen already elevated debt levels and borrowing costs. Debt-service obligations already compete directly with funding for hospitals, schools, pensions, and local services.</p><p>Political fragmentation compounds the problem. The National Rally has used its parliamentary leverage not to topple the government but to extract concessions, sustaining a situation of managed instability. The left argues that fiscal consolidation transfers the burden of adjustment onto workers and the most vulnerable. Meanwhile, financial markets, parliament, and the public are each demanding different and often incompatible forms of stability, leaving the government with little room to satisfy any of them fully.</p><p>For the European Union, the French situation carries broader implications. France is a major euro-area economy, and prolonged fiscal stress could feed into wider European debates over budget rules, financial stability, and the future of EU economic governance. More fundamentally, the French case illustrates a tension that extends across the continent: a budget can clear a parliamentary vote and still fail to persuade the public. With debt on a rising trajectory, growth weak, and social pressures intensifying, the next government will inherit a fiscal and political settlement that few regard as sustainable.</p>",
+      "keywords": "France, budget, fiscal deficit, public debt, cost of living, inflation, protests, parliamentary majority, National Rally, Banque de France, INSEE, EU fiscal rules, economic governance, austerity, political fragmentation",
+      "sources": "Banque de France, economic projections and inflation data, 2026; INSEE, national accounts and public debt data, Q3 2026; French government budget documentation, 2027 fiscal year; National Assembly proceedings and no-confidence motion records, 2026",
+      "pubDate": "2026-12-23",
+      "chartData": {
+        "values": [
+          119.6,
+          122.0,
+          124.0,
+          126.0
+        ],
+        "labels": [
+          "Q3 2026 (actual)",
+          "2026 projection",
+          "2028 projection",
+          "2029 projection"
+        ]
+      }
+    },
     {
       "id": "article-f2db916",
       "title": "Germany's Twin Dilemmas: Stalled Pension Reform and a Recovery Built on Borrowed Time",
@@ -18684,6 +18710,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261223-france",
+      "title": "France Passes Budget Under Pressure but Fiscal and Social Crisis Deepens · 23 Dec",
+      "categories": [
+        "cat-8azgfhe"
+      ],
+      "duration": "9:08",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_23/France_Episode_2026_12_23.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 411,
+      "keywords": "France, budget, fiscal deficit, public debt, cost of living, inflation, protests, parliamentary majority, National Rally, Banque de France, INSEE, EU fiscal rules, economic governance, austerity, political fragmentation",
+      "notes": "France has pushed through its 2027 budget despite lacking a parliamentary majority, achieving only a marginal reduction in its deficit while public debt approaches 120 percent of GDP. The budget buys political survival but does little to address the country's underlying fiscal fragility or the growing cost-of-living pressures that are fuelling protests and eroding public trust. For the European Union, France's predicament signals broader questions about the sustainability of fiscal adjustment without democratic legitimacy.",
+      "pubDate": "2026-12-23",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_23/France_Episode_2026_12_23.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_23/France_ShortIllustrated_2026_12_23.mp4"
+    },
     {
       "id": "episode-20261223-germany",
       "title": "Germany's Twin Dilemmas: Stalled Pension Reform and a Recovery Built on… · 23 Dec",
