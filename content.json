@@ -1,5 +1,5 @@
 {
-  "version": 1798092462957,
+  "version": 1798092987862,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,30 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-a97b030",
+      "title": "Slovenia's Reform Defeat Exposes the Gap Between Growth Statistics and Lived Reality",
+      "categories": [
+        "cat-d8v8u9s"
+      ],
+      "excerpt": "Slovenian voters rejected the government's Development Act by nearly 59 percent, delivering a sharp political blow to Prime Minister Janez Janša's administration just as the country posts some of the strongest growth figures in the European Union. The referendum result raises urgent questions about whether citizens feel the benefits of an expanding economy, even as official forecasts project 2026 real GDP growth of 3.8 percent. The collision between macroeconomic success and democratic resistance has implications not only for Slovenia's budget and reform agenda, but for the broader EU debate about structural reform and public trust.",
+      "body": "<h3>A Referendum Rebuke Threatens the Government&#x27;s Reform Agenda</h3><p>Slovenian voters dealt Prime Minister Janez Janša&#x27;s government a significant setback when they rejected the Development Act by approximately 58.8 percent, a margin wide enough to strip the reform package of any claim to popular legitimacy. The vote forces the government to reconsider a legislative programme that touched on pensions, healthcare, long-term care, housing and public finances — areas that affect virtually every household in the country.</p><p>Government officials argued after the result that the package was necessary to modernise the economy and address long-term structural challenges, and suggested that opposition may have reflected concerns about individual provisions or inadequate public communication rather than a wholesale rejection of its economic direction. That framing, however, faces a credibility problem: a nearly 59 percent vote against a flagship piece of legislation is difficult to characterise as a misunderstanding.</p><p>Trade unions and opposition parties offered a sharper interpretation. They argued that the act was perceived as unfair and rushed, with tax and welfare provisions that risked benefiting employers and higher earners while shifting costs onto workers, pensioners and users of public services. The result, they said, was a democratic instruction to slow down and consult more seriously. For the EU, the episode illustrates a persistent difficulty: structural reforms presented as economically necessary can still fail to secure public consent, particularly when citizens distrust the distribution of costs and benefits.</p><h3>Strong Growth Masks Uneven Gains for Ordinary Households</h3><p>The referendum result does not reflect an economy in obvious distress. Slovenia&#x27;s official autumn forecast projected real GDP growth of 3.8 percent for 2026, a figure substantially above the EU average and driven by solid domestic demand, investment and exports. The country has also completed all milestones required under the EU&#x27;s Recovery and Resilience Facility, unlocking a final payment of nearly 272 million euros and earning recognition as one of the more administratively effective recipients of recovery funding.</p><p>Yet the same official forecast that produced the headline growth figure also projected average inflation of 3.1 percent for 2026, above the spring estimate, with energy and services prices as the primary drivers and food-price growth expected to accelerate toward year-end. For households whose incomes are not rising at that pace, an inflation rate of 3.1 percent is not an abstraction — it is felt in grocery bills, utility payments, rent and the cost of services. The government&#x27;s argument that economic conditions are broadly improving is therefore incomplete at best and misleading at worst.</p><p>Labour shortages, rising service costs and housing affordability concerns compound the picture. Businesses and policymakers can point to growth statistics with justification, but many citizens judge the economy by the gap between their wages and what it costs to rent a flat, heat a home or access timely healthcare. That gap — between the macro-level story and household-level experience — appears to be precisely what the referendum captured.</p><h3>Slowdown on the Horizon Narrows the Government&#x27;s Room for Manoeuvre</h3><p>The political difficulties arrive at a structurally awkward moment. The official forecast projects growth moderating from 3.8 percent in 2026 to 2.5 percent in 2027, as temporary drivers of expansion fade. A slowdown of that magnitude would put pressure on hiring, wages, private investment and, critically, tax revenues that underpin public spending commitments. With the Development Act now defeated, the government must decide how to address the same long-term fiscal and demographic challenges without the legislative vehicle it had prepared.</p><p>The options are constrained. Reintroducing a broadly similar reform package risks a second public backlash, particularly if the political atmosphere remains angry and distrustful, as the referendum campaign suggested. Abandoning reform altogether would leave Slovenia&#x27;s pension system, healthcare financing and long-term care arrangements on a trajectory that official projections have repeatedly flagged as unsustainable. Some form of revised, more consultative process — involving trade unions, opposition parties and civic groups at an earlier stage — appears to be the most plausible path, though it would take time that the fiscal calendar may not easily afford.</p><p>The EU dimension adds a further layer of complexity. Slovenia&#x27;s successful delivery of its recovery-fund milestones provides a genuine model for administrative efficiency and demonstrates that EU investment can be absorbed effectively. But the political value of that achievement depends on whether citizens eventually see it translated into better infrastructure, faster public services and improved living standards — not merely stronger national statistics. If the gap between macroeconomic indicators and lived experience persists, EU funding risks becoming another data point that government officials cite and ordinary voters discount. The next test for Janša&#x27;s administration will be whether it can close that gap convincingly enough to build a broader coalition for the reforms it still needs to pass.</p>",
+      "keywords": "Slovenia, Janez Janša, Development Act, referendum, GDP growth, inflation, EU recovery fund, structural reform, trade unions, household purchasing power, political risk, eurozone",
+      "sources": "Slovenian government autumn macroeconomic forecast (2026–2027 GDP and inflation projections); European Commission Recovery and Resilience Facility payment documentation (272 million euro final disbursement); Official referendum result reporting on the Development Act vote (58.8 percent against)",
+      "pubDate": "2026-12-24",
+      "chartData": {
+        "values": [
+          3.8,
+          2.5,
+          3.1
+        ],
+        "labels": [
+          "GDP Growth 2026 (%)",
+          "GDP Growth 2027 (%)",
+          "Inflation 2026 (%)"
+        ]
+      }
+    },
     {
       "id": "article-e13e6c9",
       "title": "Bulgaria Caught Between Brussels' Fiscal Demands and a Contested State Investment Agenda",
@@ -18788,6 +18812,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261224-slovenia",
+      "title": "Slovenia's Reform Defeat Exposes the Gap Between Growth Statistics and Lived… · 24 Dec",
+      "categories": [
+        "cat-d8v8u9s"
+      ],
+      "duration": "8:01",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_24/Slovenia_Episode_2026_12_24.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 415,
+      "keywords": "Slovenia, Janez Janša, Development Act, referendum, GDP growth, inflation, EU recovery fund, structural reform, trade unions, household purchasing power, political risk, eurozone",
+      "notes": "Slovenian voters rejected the government's Development Act by nearly 59 percent, delivering a sharp political blow to Prime Minister Janez Janša's administration just as the country posts some of the strongest growth figures in the European Union. The referendum result raises urgent questions about whether citizens feel the benefits of an expanding economy, even as official forecasts project 2026 real GDP growth of 3.8 percent. The collision between macroeconomic success and democratic resistance has implications not only for Slovenia's budget and reform agenda, but for the broader EU debate about structural reform and public trust.",
+      "pubDate": "2026-12-24",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_24/Slovenia_Episode_2026_12_24.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_24/Slovenia_ShortIllustrated_2026_12_24.mp4"
+    },
     {
       "id": "episode-20261224-bulgaria",
       "title": "Bulgaria Caught Between Brussels' Fiscal Demands and a Contested State… · 24 Dec",
