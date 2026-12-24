@@ -1,5 +1,5 @@
 {
-  "version": 1798093475209,
+  "version": 1798094030856,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,32 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-6310995",
+      "title": "Croatia's Fragile Majority and the Weight of History Test Plenković's Government",
+      "categories": [
+        "cat-kbuqz4q"
+      ],
+      "excerpt": "A dispute over a memorial to Aleksandra Zec, an ethnic Serb girl murdered in Zagreb in 1991, has fractured Croatia's ruling coalition and left Prime Minister Andrej Plenković governing with a majority of just one seat. The political crisis coincides with an economy that continues to grow but delivers little relief to households still grappling with elevated inflation. Together, the two developments raise pointed questions about institutional stability, historical accountability and public trust in a country now nearly a decade into euro-area membership.",
+      "body": "<h3>A One-Seat Majority and the Politics of Memory</h3><p>The immediate trigger for Croatia&#x27;s coalition crisis was, on its surface, a question of commemoration. The proposed memorial park for Aleksandra Zec and her mother, ethnic Serbs killed by members of a Croatian reserve police unit in Zagreb in 1991, prompted the nationalist Homeland Movement to withdraw its support from Plenković&#x27;s government. The withdrawal initially left the prime minister below the 76 seats required for a parliamentary majority in the 151-seat Sabor.</p><p>Plenković subsequently claimed support from 77 members of parliament, reportedly including individual defectors from the Homeland Movement itself. The arrangement restored a formal majority, but only by the thinnest possible margin. Details about which MPs had shifted allegiance remained politically sensitive, and the construction of the new bloc drew immediate criticism for its opacity.</p><p>The episode is not purely symbolic. The Zec family were killed by members of a state security structure, and perpetrators who confessed avoided punishment due to procedural failures in the Croatian justice system. Plenković framed his dismissal of Agriculture Minister David Vlajčić as a matter of governmental authority and respect for victims, arguing that Croatia could acknowledge wartime crimes without delegitimising its broader independence struggle. Critics on the nationalist right, led by Homeland Movement ally and DP leader Ivan Penava, accused him of yielding to left-wing and Serb-minority pressure, arguing that state-backed commemoration risked creating a false moral equivalence between isolated crimes and the Croatian war of independence as a whole.</p><h3>A Durable Majority or a Precarious Arrangement?</h3><p>Civil society and minority-rights organisations view the dispute as a wider test of Croatia&#x27;s willingness to confront documented wartime abuses committed by its own forces. Their concern is that resistance to accountability does not remain confined to history but erodes minority protections and democratic norms more broadly. For trade unions, the stakes are more immediate and practical: prolonged political instability delays legislation on wages, public services, pensions and labour conditions.</p><p>The government&#x27;s claim to have secured survival is factually supported by its reported headcount. Its claim to durable stability is not. A majority assembled through individual defections and shifting personal commitments is structurally different from one anchored in a coherent coalition agreement. Each contentious vote — a budget, a reform package, a contested appointment — becomes a potential confidence test. The opposition has standing grounds to argue that a bloc assembled in this way lacks a clear public mandate and may not hold when it matters most.</p><p>For the European Union, the episode carries institutional significance beyond Croatia&#x27;s borders. Coalition governments across the bloc have grown increasingly dependent on nationalist parties, and disputes over historical memory have demonstrated a capacity to become triggers for governmental collapse. How Zagreb navigates the balance between minority rights, historical accountability and parliamentary arithmetic will be observed in Brussels and among candidate and member states watching Croatia as a point of reference.</p><h3>An Economy Growing, but Households Not Yet Breathing Easy</h3><p>Croatia&#x27;s second major challenge is economic, and it reaches into daily life in ways that the memorial dispute does not. The Croatian National Bank projects growth of approximately 2.5 percent in 2026, moderating to slightly above 2 percent in subsequent years. Inflation is forecast to ease from 4.2 percent in 2026 to 3.1 percent in 2027. The central bank and government present this trajectory as a soft landing: activity sustained, price pressures gradually unwinding, euro-area integration intact.</p><p>The opposition and trade unions offer a sharper-edged reading of the same data. Lower inflation means prices are rising more slowly, not that they are falling. Food, housing, energy and services have already become substantially more expensive over the past two years. A household that has absorbed those cumulative increases does not recover them simply because the annual rate of new price rises declines from 4.2 to 3.1 percent. For renters, pensioners and lower-paid workers, the macroeconomic narrative of a soft landing can sit in direct tension with the lived experience of a persistent squeeze.</p><p>Trade unions argue that the meaningful benchmark is not whether inflation is falling in headline terms but whether wage growth exceeds it. Where wages lag behind prices, real purchasing power continues to deteriorate even as official statistics point in an encouraging direction. The concern is especially acute for lower-income households, which spend a disproportionate share of their budgets on the essentials — food, heating, rent — where price increases have been sharpest. For the EU as a whole, Croatia serves as an early illustration of a dynamic likely to recur across the bloc: headline indicators improving while citizen sentiment remains sour, a gap that historically benefits populist movements and increases pressure on governments to intervene directly in energy, food and housing markets.</p>",
+      "keywords": "Croatia, Andrej Plenković, Aleksandra Zec, coalition crisis, Homeland Movement, Croatian parliament, minority rights, historical accountability, inflation, GDP growth, Croatian National Bank, cost of living, EU politics, nationalist parties, wartime memory",
+      "sources": "Reuters, coalition collapse and 77-seat majority reports; Croatian National Bank, 2026-2027 growth and inflation forecasts; Public record of Zec case, Croatian parliamentary proceedings",
+      "pubDate": "2026-12-24",
+      "chartData": {
+        "values": [
+          4.2,
+          3.1,
+          2.5,
+          2.0
+        ],
+        "labels": [
+          "Inflation 2026 (%)",
+          "Inflation 2027 (%)",
+          "GDP Growth 2026 (%)",
+          "GDP Growth 2027+ (%)"
+        ]
+      }
+    },
     {
       "id": "article-6d4b605",
       "title": "Romania's Austerity Gamble: Frozen Wages, Fragile Politics and the Fight for Fiscal Credibility",
@@ -18838,6 +18864,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261224-croatia",
+      "title": "Croatia's Fragile Majority and the Weight of History Test Plenković's… · 24 Dec",
+      "categories": [
+        "cat-kbuqz4q"
+      ],
+      "duration": "8:29",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_24/Croatia_Episode_2026_12_24.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 417,
+      "keywords": "Croatia, Andrej Plenković, Aleksandra Zec, coalition crisis, Homeland Movement, Croatian parliament, minority rights, historical accountability, inflation, GDP growth, Croatian National Bank, cost of living, EU politics, nationalist parties, wartime memory",
+      "notes": "A dispute over a memorial to Aleksandra Zec, an ethnic Serb girl murdered in Zagreb in 1991, has fractured Croatia's ruling coalition and left Prime Minister Andrej Plenković governing with a majority of just one seat. The political crisis coincides with an economy that continues to grow but delivers little relief to households still grappling with elevated inflation. Together, the two developments raise pointed questions about institutional stability, historical accountability and public trust in a country now nearly a decade into euro-area membership.",
+      "pubDate": "2026-12-24",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_24/Croatia_Episode_2026_12_24.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_24/Croatia_ShortIllustrated_2026_12_24.mp4"
+    },
     {
       "id": "episode-20261224-romania",
       "title": "Romania's Austerity Gamble: Frozen Wages · 24 Dec",
