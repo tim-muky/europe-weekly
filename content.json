@@ -1,5 +1,5 @@
 {
-  "version": 1798007360443,
+  "version": 1798092462957,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,32 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-e13e6c9",
+      "title": "Bulgaria Caught Between Brussels' Fiscal Demands and a Contested State Investment Agenda",
+      "categories": [
+        "cat-5zyoo2c"
+      ],
+      "excerpt": "Bulgaria faces mounting pressure from the European Union to bring its budget deficit under control, even as Sofia defends a state-led investment strategy that critics say lacks accountability. The European Commission projects the country's deficit will remain well above the EU's 3 percent threshold through 2027, raising questions about whether Bulgaria can protect public services while meeting its legal obligations under the bloc's fiscal rules. The controversy over a 1.445-billion-euro capital reserve at the Bulgarian Development Bank has sharpened a parallel debate about who controls economic policy and who stands to benefit from it.",
+      "body": "<h3>A Deficit That Brussels Says Is Not Yet Fixed</h3><p>Bulgaria&#x27;s parliament has approved a budget for 2027 that projects a narrowing fiscal deficit, and the government argues this represents a credible path toward compliance with European Union rules. Ministers point to improved tax collection, restrained expenditure growth, and continued economic activity as evidence that consolidation is under way without resort to damaging cuts to public investment.</p><p>The European Commission, however, is not persuaded. Its latest projections place Bulgaria&#x27;s general-government deficit at roughly 5 percent of gross domestic product in 2026, falling to approximately 4 percent in 2027, well above the EU&#x27;s 3 percent reference value. The Commission has formally determined that Bulgaria did not take effective corrective action under the bloc&#x27;s excessive-deficit procedure, and has called for tighter controls on spending commitments and a structured spending-review process.</p><p>The distinction between a declining deficit and a compliant one is not semantic. Under the EU&#x27;s fiscal governance framework, member states subject to an excessive-deficit procedure are required to demonstrate a credible and sustained reduction in structural imbalances, not merely a year-on-year improvement. For Bulgaria, that means the direction of travel may be correct but the pace and depth of adjustment remain insufficient by Brussels&#x27; standards. The European Council&#x27;s determination that effective action was not taken carries legal and reputational consequences, and further steps by the Commission cannot be ruled out if the trajectory does not improve.</p><h3>Development Bank Capital Becomes a Political Flashpoint</h3><p>Overlapping with the budget dispute is a sharper political confrontation over the government&#x27;s decision to keep approximately 1.445 billion euros in the Bulgarian Development Bank rather than redirect those funds elsewhere. The government argues that retaining the capital preserves the bank&#x27;s capacity to co-finance strategic projects in industrial parks, energy infrastructure, high-technology manufacturing, and digital connectivity, areas where private markets may underinvest and where EU structural funding alone is insufficient.</p><p>The opposition, led by former finance minister Asen Vassilev, has alleged that the decision protects a network of politically connected business interests. That allegation remains contested and is not independently established by available evidence. What is verifiable, however, is the absence of published lending criteria, independent audit results, or measurable targets for job creation and investment returns. Without that information, public scrutiny of the bank&#x27;s operations is structurally limited, and the government&#x27;s investment narrative rests largely on stated intentions rather than demonstrated outcomes.</p><p>Trade unions occupy an uncomfortable middle ground. They may in principle support state-backed investment that generates stable, well-paid employment, but they are unlikely to accept promises of long-term modernization as a substitute for immediate protection of wages and purchasing power. That tension is sharpened by household costs: the Commission&#x27;s spring forecast projected inflation rising from 3.5 percent in 2025 to 4.6 percent in 2026 before easing to 3.9 percent in 2027. Rising fuel and electricity prices are placing direct pressure on workers and low-income families, making the government&#x27;s case for elite-level strategic investment harder to sell on the doorstep.</p><h3>An Unresolved Question of Who Pays and Who Gains</h3><p>The two controversies are connected by a single underlying tension. Brussels is demanding fiscal discipline from Sofia at precisely the moment when the government is defending the expansion of state-led financing through the Development Bank. The EU&#x27;s new fiscal rules, agreed after years of negotiation, are designed to be enforceable, and Bulgaria&#x27;s continued position above the deficit ceiling is an early test of whether that enforcement mechanism carries real weight or whether member states can sustain non-compliance without meaningful consequence.</p><p>For Bulgarian citizens, the practical stakes are concrete. If fiscal adjustment proceeds through restraint on public wages, pensions, healthcare budgets, or infrastructure maintenance, the burden falls disproportionately on those who depend on public services. If it proceeds through stronger tax enforcement or new revenue measures, businesses and higher earners may carry more of the adjustment. The government has not yet specified in detail which path it intends to follow, and that ambiguity feeds a public mood that analysts and trade union leaders alike describe as resigned but increasingly anxious.</p><p>The Development Bank question will be resolved, in practical terms, only if the government moves toward transparency: published beneficiary lists, independent audits, clearly defined project timelines, and limits on related-party lending. Without those safeguards, the investment narrative will remain vulnerable to the opposition&#x27;s governance critique regardless of its economic merits. For the European Commission, Bulgaria&#x27;s trajectory over the next 12 to 18 months will determine whether a formal escalation of the excessive-deficit procedure becomes necessary, and whether the country&#x27;s credibility with bond markets, strategic investors, and EU partners holds or begins to erode.</p>",
+      "keywords": "Bulgaria, European Union, excessive deficit procedure, fiscal policy, Bulgarian Development Bank, state investment, cost of living, inflation, Brussels, Sofia, EU fiscal rules, economic governance, public spending, political accountability",
+      "sources": "European Commission Spring 2025 Economic Forecast; European Council determination on Bulgaria's excessive-deficit procedure; Bulgarian parliamentary budget documentation 2027; Bulgarian Development Bank capital reporting; European Commission fiscal governance framework communications",
+      "pubDate": "2026-12-24",
+      "chartData": {
+        "values": [
+          5.0,
+          4.0,
+          3.5,
+          4.6
+        ],
+        "labels": [
+          "Deficit 2026 (% GDP)",
+          "Deficit 2027 (% GDP)",
+          "Inflation 2025 (%)",
+          "Inflation 2026 (%)"
+        ]
+      }
+    },
     {
       "id": "article-394deb2",
       "title": "Growth Without Relief: The Dutch Economy's Paradox and the ASML Squeeze",
@@ -18762,6 +18788,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261224-bulgaria",
+      "title": "Bulgaria Caught Between Brussels' Fiscal Demands and a Contested State… · 24 Dec",
+      "categories": [
+        "cat-5zyoo2c"
+      ],
+      "duration": "8:53",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_24/Bulgaria_Episode_2026_12_24.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 414,
+      "keywords": "Bulgaria, European Union, excessive deficit procedure, fiscal policy, Bulgarian Development Bank, state investment, cost of living, inflation, Brussels, Sofia, EU fiscal rules, economic governance, public spending, political accountability",
+      "notes": "Bulgaria faces mounting pressure from the European Union to bring its budget deficit under control, even as Sofia defends a state-led investment strategy that critics say lacks accountability. The European Commission projects the country's deficit will remain well above the EU's 3 percent threshold through 2027, raising questions about whether Bulgaria can protect public services while meeting its legal obligations under the bloc's fiscal rules. The controversy over a 1.445-billion-euro capital reserve at the Bulgarian Development Bank has sharpened a parallel debate about who controls economic policy and who stands to benefit from it.",
+      "pubDate": "2026-12-24",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_24/Bulgaria_Episode_2026_12_24.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_24/Bulgaria_ShortIllustrated_2026_12_24.mp4"
+    },
     {
       "id": "episode-20261223-netherlands",
       "title": "Netherlands: Growth Without Relief: The Dutch Economy's Paradox and the ASML Squeeze · 23 Dec",
