@@ -1,5 +1,5 @@
 {
-  "version": 1798094030856,
+  "version": 1798178702205,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,32 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-f31e972",
+      "title": "Czechia Faces Twin Pressures as Budget Deficit Widens and EU Climate Costs Loom",
+      "categories": [
+        "cat-p4f2tu7"
+      ],
+      "excerpt": "The Czech government is simultaneously pushing to delay a sweeping EU emissions-trading scheme and presenting a 2027 budget deficit of CZK 386 billion, its largest in recent years. Both decisions carry direct consequences for household costs, monetary policy and Prague's standing within the European Union. The choices illustrate a tension familiar across central and eastern Europe: how to manage near-term economic pain while meeting long-term climate and fiscal obligations.",
+      "body": "<h3>Prague Seeks ETS2 Delay as Fuel Subsidies Wind Down</h3><p>The Czech government has formally pressed the European Commission to postpone ETS2, the European Union&#x27;s planned emissions-trading system covering buildings and road transport, arguing the scheme would impose an additional price shock on households still recovering from earlier energy crises. At the same time, temporary petrol and diesel price caps and a reduced diesel excise duty are expiring, following emergency support measures that cost the state approximately CZK 7 billion in total.</p><p>The government&#x27;s case rests partly on distributional grounds. Officials argue that ETS2 would hit lower- and middle-income households hardest, particularly those dependent on private cars or living in poorly insulated homes where heating costs are already high. The Czech National Bank&#x27;s own winter forecast supports a narrow version of this claim, projecting that postponing ETS2 would reduce upward pressure on fuel prices in 2027.</p><p>Critics of the delay argue the approach treats a structural problem as a short-term affordability question. Without investment in public transport, home insulation and cleaner heating systems, they argue, households remain exposed to fossil-fuel price volatility regardless of when ETS2 takes effect. Opponents also note that broad fuel subsidies benefited all motorists rather than targeting those most in need, making the outgoing measures both expensive and poorly directed.</p><h3>CZK 386 Billion Deficit Raises Questions About Fiscal Coherence</h3><p>The government has approved a 2027 state budget projecting a cash deficit of CZK 386 billion, CZK 76 billion wider than the 2026 figure. Czech President Petr Pavel and opposition parties have questioned whether the expansion is fiscally sustainable, noting that it comes at a moment when the Czech National Bank is holding its two-week repo rate at 4 percent and projecting inflation of 3.2 percent for 2027, above its 2 percent target.</p><p>Government supporters argue the spending plan is justified by the need to sustain economic momentum. Gross domestic product grew 1.7 percent year on year in the third quarter of 2026, driven by household consumption and net exports, and deficit spending can in principle support that trajectory. The CNB&#x27;s decision to hold rates rather than raise them has been cited by ministers as evidence that the economy can absorb public expenditure without an immediate monetary tightening.</p><p>Fiscal critics highlight an apparent inconsistency at the heart of the government&#x27;s position. Ministers warn publicly that EU climate measures risk fuelling inflation, yet they are simultaneously widening the deficit at a pace that independent forecasters say will worsen the general-government balance to roughly 2.7 percent of GDP. If public spending continues to expand while the central bank keeps rates elevated to contain residual price pressures, the practical consequence for citizens is a prolonged period of expensive mortgages and consumer credit. Czech headline inflation stood at 2.4 percent year on year in November 2026, close to the CNB&#x27;s target, but core inflation was higher at 3.3 percent, indicating that underlying pressures had not fully dissipated.</p><h3>Outlook: Competing Pressures on Households, Markets and Brussels</h3><p>The two debates are connected by a common thread. In both the ETS2 discussion and the budget argument, the government is effectively choosing near-term relief over medium-term adjustment, then defending that choice with an inflation narrative that the data only partially support. Czech headline inflation has fallen from its post-energy-crisis peaks and is currently close to the central bank&#x27;s target, but the CNB&#x27;s own forecast projects a renewed rise in early 2027, driven in part by energy costs and domestic demand.</p><p>For citizens, the practical stakes are concrete. The expiry of fuel subsidies will be visible at the pump within weeks. The budget&#x27;s size will shape public-sector wages, pension adjustments and the quality of government services. And if the CNB is compelled to keep rates elevated longer than expected, the cost of mortgages and business loans will continue to weigh on household balance sheets. Trade unions broadly support the spending commitments but are likely to resist any future attempt to restore fiscal balance through wage restraint or cuts to public services.</p><p>At the European level, Czechia&#x27;s position on ETS2 is being watched closely. Central and eastern European governments have collectively argued that the transition timeline needs adjustment, and a coordinated push from Prague and its regional partners could influence the Commission&#x27;s implementation schedule. The outcome will affect not only Czech climate policy but also the investment signals sent to insulation contractors, clean-heating manufacturers and public-transport operators across the region. Brussels is expected to respond to the formal Czech request in the first quarter of 2027, making the coming months a critical window for both domestic economic management and European climate diplomacy.</p>",
+      "keywords": "Czechia, ETS2, Czech National Bank, budget deficit, fuel prices, inflation, climate policy, central Europe, EU fiscal rules, emissions trading, CNB repo rate, cost of living, Prague, energy transition",
+      "sources": "Czech National Bank winter macroeconomic forecast; Czech Statistical Office inflation data, November 2026; Czech government 2027 budget documentation; European Commission ETS2 implementation framework; CNB monetary policy board statement on repo rate hold",
+      "pubDate": "2026-12-25",
+      "chartData": {
+        "values": [
+          2.4,
+          3.3,
+          3.2,
+          4.0
+        ],
+        "labels": [
+          "Headline Inflation Nov 2026 (%)",
+          "Core Inflation Nov 2026 (%)",
+          "CNB Forecast Inflation 2027 (%)",
+          "CNB Repo Rate (%)"
+        ]
+      }
+    },
     {
       "id": "article-6310995",
       "title": "Croatia's Fragile Majority and the Weight of History Test Plenković's Government",
@@ -18864,6 +18890,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261225-czechia",
+      "title": "Czechia Faces Twin Pressures as Budget Deficit Widens and EU Climate Costs… · 25 Dec",
+      "categories": [
+        "cat-p4f2tu7"
+      ],
+      "duration": "8:05",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_25/Czechia_Episode_2026_12_25.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 418,
+      "keywords": "Czechia, ETS2, Czech National Bank, budget deficit, fuel prices, inflation, climate policy, central Europe, EU fiscal rules, emissions trading, CNB repo rate, cost of living, Prague, energy transition",
+      "notes": "The Czech government is simultaneously pushing to delay a sweeping EU emissions-trading scheme and presenting a 2027 budget deficit of CZK 386 billion, its largest in recent years. Both decisions carry direct consequences for household costs, monetary policy and Prague's standing within the European Union. The choices illustrate a tension familiar across central and eastern Europe: how to manage near-term economic pain while meeting long-term climate and fiscal obligations.",
+      "pubDate": "2026-12-25",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_25/Czechia_Episode_2026_12_25.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_25/Czechia_ShortIllustrated_2026_12_25.mp4"
+    },
     {
       "id": "episode-20261224-croatia",
       "title": "Croatia's Fragile Majority and the Weight of History Test Plenković's… · 24 Dec",
