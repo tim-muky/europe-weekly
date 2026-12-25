@@ -1,5 +1,5 @@
 {
-  "version": 1798179563513,
+  "version": 1798180026414,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,32 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-0dbac01",
+      "title": "Austria's Economy Stirs but Households Still Feel the Pinch",
+      "categories": [
+        "cat-edscj6n"
+      ],
+      "excerpt": "Austria's inflation rate has eased to 3.1 percent, and growth is returning after two difficult years — yet neither development has yet translated into tangible relief for ordinary households. Real disposable incomes are forecast to fall in 2026, and growth projections remain too modest to close the gap left by cumulative price increases. Austria's predicament illustrates a broader European dilemma: economic indicators can improve on paper while living standards continue to slide.",
+      "body": "<h3>Prices Are Rising More Slowly — but Affordability Remains Elusive</h3><p>Austria&#x27;s headline inflation rate eased from 3.6 percent in October to 3.1 percent in November 2026, with harmonised inflation falling in parallel from 3.5 percent to 3.0 percent. The monthly price level actually declined by 0.2 percent between the two months, driven largely by slower increases in fuel and heating-oil costs — a development the government has cited as evidence that its stabilisation strategy is working.</p><p>Yet the distinction between slowing inflation and genuine price relief matters enormously for household budgets. Food, housing, energy and services all remain more expensive than they were a year ago, and the Austria National Bank, the OeNB, projected a 0.3 percent decline in real disposable household income for 2026. For families navigating the weekly shop, the reassurance that &quot;inflation is coming down&quot; sits uneasily alongside persistent pressure on spending power.</p><p>Trade unions have been unequivocal in their response, arguing that wage settlements must do more than track current inflation — they must compensate workers for the accumulated purchasing-power losses of recent years. The Austrian Economic Research Institute, WIFO, projects inflation will ease further to 2.4 percent in 2027, which would bring Austria closer to the European Central Bank&#x27;s 2 percent medium-term target. That trajectory, while encouraging, offers little comfort to households struggling with today&#x27;s prices.</p><h3>Growth Returns, but Too Feebly to Restore Confidence</h3><p>Austria is expected to record positive economic growth in 2026 for the first time after a prolonged period of stagnation, but the scale of the recovery invites scepticism. WIFO forecasts GDP expansion of 0.9 percent for the year, while the OeNB&#x27;s outlook pointed to an even more modest 0.6 percent. Both institutions describe the same underlying reality: a turning point has been reached, but the economy has not yet regained meaningful momentum.</p><p>The government has sought to frame the recovery as investment-led and structurally sound, pointing to improving business sentiment and growing corporate willingness to invest in innovation, artificial intelligence, energy efficiency and renewable energy. WIFO expects growth to strengthen to 1.4 percent in 2027, lending some support to the argument that the foundations for competitiveness are being laid, even if the immediate payoff for citizens remains limited.</p><p>Opposition parties and trade unions counter that growth below 1 percent is too weak to meaningfully improve public finances, employment quality or wage dynamics. High energy costs, persistent labour shortages and uncertainty continue to constrain the recovery&#x27;s breadth, they argue, making it difficult to claim economic success while real household incomes are still falling. Investment intentions, however positive as a signal, are not the same as realised output or broad-based prosperity.</p><h3>A Cautious Outlook Shadowed by Structural Pressures</h3><p>The near-term trajectory for Austria depends heavily on whether the global environment remains supportive and whether domestic investment intentions materialise into actual activity. Tourism and selected manufacturing segments offer pockets of genuine optimism, but they are unlikely on their own to shift the dominant public mood, which independent assessments characterise as resigned and defensively pessimistic rather than expectant of improvement.</p><p>The political stakes are considerable. With real disposable incomes under pressure and the cost of housing, energy and food structurally elevated compared with pre-shock levels, the question for voters is not whether GDP has technically turned positive but whether wages and savings will recover in any meaningful timeframe. The government&#x27;s claim that stabilisation is working collides directly with the opposition&#x27;s argument that slower deterioration is not the same as restored living standards — a debate that is unlikely to be resolved by monthly inflation readings alone.</p><p>Austria&#x27;s experience carries lessons beyond its borders. Across the European Union, the post-energy-shock period has exposed a troubling pattern: inflation can decelerate while prices remain permanently higher, and economies can register statistical recovery without producing a convincing improvement in household welfare. How Austria navigates the gap between macro-level improvement and lived experience will be watched closely by policymakers in Berlin, Rome and Brussels, all of whom face versions of the same dilemma.</p>",
+      "keywords": "Austria, inflation, cost of living, GDP growth, real disposable income, economic recovery, WIFO, OeNB, European economy, household finances, energy prices, wage growth, ECB, purchasing power",
+      "sources": "WIFO Austrian Economic Research Institute, GDP and inflation forecasts 2026–2027; OeNB Austrian National Bank, economic outlook and real disposable income projections 2026; Statistics Austria, harmonised and national consumer price index data, November 2026",
+      "pubDate": "2026-12-25",
+      "chartData": {
+        "values": [
+          3.6,
+          3.1,
+          0.9,
+          1.4
+        ],
+        "labels": [
+          "Austria Inflation Oct 2026 (%)",
+          "Austria Inflation Nov 2026 (%)",
+          "GDP Growth Forecast 2026 (%)",
+          "GDP Growth Forecast 2027 (%)"
+        ]
+      }
+    },
     {
       "id": "article-5340f17",
       "title": "Hungary's Fiscal Balancing Act: Social Spending Promises Meet EU Budget Scrutiny",
@@ -18942,6 +18968,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261225-austria",
+      "title": "Austria's Economy Stirs but Households Still Feel the Pinch · 25 Dec",
+      "categories": [
+        "cat-edscj6n"
+      ],
+      "duration": "8:15",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_25/Austria_Episode_2026_12_25.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 421,
+      "keywords": "Austria, inflation, cost of living, GDP growth, real disposable income, economic recovery, WIFO, OeNB, European economy, household finances, energy prices, wage growth, ECB, purchasing power",
+      "notes": "Austria's inflation rate has eased to 3.1 percent, and growth is returning after two difficult years — yet neither development has yet translated into tangible relief for ordinary households. Real disposable incomes are forecast to fall in 2026, and growth projections remain too modest to close the gap left by cumulative price increases. Austria's predicament illustrates a broader European dilemma: economic indicators can improve on paper while living standards continue to slide.",
+      "pubDate": "2026-12-25",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_25/Austria_Episode_2026_12_25.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_25/Austria_ShortIllustrated_2026_12_25.mp4"
+    },
     {
       "id": "episode-20261225-hungary",
       "title": "Hungary's Fiscal Balancing Act: Social Spending Promises Meet EU Budget… · 25 Dec",
