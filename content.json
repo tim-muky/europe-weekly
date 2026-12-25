@@ -1,5 +1,5 @@
 {
-  "version": 1798178702205,
+  "version": 1798179151474,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,32 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-322556d",
+      "title": "Slovakia Faces Twin Pressures of Fiscal Strain and EU Isolation Over Ukraine Policy",
+      "categories": [
+        "cat-lqlzgi3"
+      ],
+      "excerpt": "Slovakia is confronting a deepening fiscal squeeze as its central bank warns that debt could approach 70% of GDP while economic growth remains anaemic. At the same time, Prime Minister Robert Fico's refusal to join an EU loan package for Ukraine is raising questions about the country's standing in Brussels and the durability of his coalition. The two crises are increasingly intertwined, shaping household incomes, public services and Slovakia's influence inside the bloc.",
+      "body": "<h3>A Budget Under Pressure, With Growth Too Weak to Help</h3><p>Slovakia&#x27;s fiscal position is deteriorating in ways that the government&#x27;s own consolidation plan appears unable to arrest. The National Bank of Slovakia (NBS) has warned that the approved budget does not place public debt on a stabilising path, projecting a 2026 deficit of roughly 4.5% of GDP and forecasting that debt could approach 70% of GDP by the end of the current budget period. Those projections are made against a backdrop of persistently weak economic activity: the NBS expects growth of only 0.7% in 2026, rising to 1.6% in 2027, figures that offer little cushion for a government trying to reduce borrowing while also funding wage increases and energy support schemes.</p><p>The government has argued that fiscal consolidation is essential to protect Slovakia&#x27;s financial credibility and comply with EU rules, pointing to teacher salary increases and targeted energy assistance as evidence that austerity is not indiscriminate. That argument has some validity: Slovakia cannot indefinitely run deficits above EU thresholds without facing formal corrective procedures. But the central bank&#x27;s analysis suggests the medicine prescribed is not yet strong enough to cure the underlying condition.</p><p>Trade unions and opposition parties have seized on the numbers to argue that public-sector workers are being asked to absorb the cost of fiscal mismanagement. With inflation still projected at 3.4% in 2026 and 3.1% in 2027, well above the European Central Bank&#x27;s 2% target, households face the uncomfortable combination of rising prices and stagnant real wages. For ordinary Slovaks, the dispute over spreadsheets translates directly into energy bills, classroom conditions and healthcare waiting times.</p><h3>Fico&#x27;s Ukraine Stance Deepens Rift With Brussels</h3><p>Overlaying the domestic economic debate is a foreign-policy confrontation that threatens to accelerate Slovakia&#x27;s marginalisation within the European Union. Fico&#x27;s government has rejected participation in the EU&#x27;s proposed 45 billion euro loan for Ukraine, framing the decision as a defence of national sovereignty and an effort to avoid entangling Slovak taxpayers in a war they cannot control. The government has consistently argued that domestic priorities, including energy affordability and strained public finances, must take precedence over external financial commitments.</p><p>The government&#x27;s fiscal case for caution has some foundation: with deficits above 4% of GDP and debt on an upward trajectory, scrutiny of any new financial obligation is reasonable. However, independent analysis does not support the broader claim that rejecting the Ukraine loan would materially ease Slovakia&#x27;s economic difficulties. The NBS has identified weak domestic demand, elevated energy costs, high interest rates and persistent deficits as the central drivers of economic risk, not participation in EU-level financial instruments. Refusing the loan addresses none of those structural problems.</p><p>Opposition figures and EU-aligned critics have argued that the more significant cost of Fico&#x27;s stance is strategic rather than fiscal. By placing Slovakia outside a major EU financing mechanism, the government risks reducing the country&#x27;s leverage in negotiations over energy policy, reconstruction contracts, security arrangements and the allocation of cohesion funds. For a small, highly integrated euro-area economy, the ability to shape EU decisions from within the room may matter more in the long run than the short-term political dividend of a high-profile refusal.</p><h3>Coalition Fragility Clouds the Outlook on Both Fronts</h3><p>The two crises reinforce each other in ways that complicate the government&#x27;s position. Reports of coalition fragility and opposition polling momentum mean that Fico&#x27;s administration may find it increasingly difficult to sustain unpopular fiscal measures while simultaneously pursuing a confrontational line in Brussels. The Ukraine issue is proving more emotionally charged than the budget debate, producing a sharper polarisation: government supporters view the stance as principled defence of national interests, while opponents see it as isolating Slovakia and weakening its European vocation at a moment when EU solidarity carries concrete economic consequences.</p><p>The EU dimension adds an institutional deadline to what might otherwise be a slow-moving domestic political story. As member states negotiate the terms of financial support for Ukraine and broader defence spending commitments, Slovakia&#x27;s absence from coalitions of the willing limits its ability to shape outcomes that will affect Slovak businesses, energy supplies and security guarantees. The gap between the government&#x27;s domestic political calculations and the bloc&#x27;s direction of travel is widening, and bridging it will require either a shift in Fico&#x27;s position or a shift in Slovakia&#x27;s government.</p><p>For the months ahead, the key indicators to watch are the trajectory of Slovakia&#x27;s deficit under EU monitoring procedures, any movement in coalition arithmetic in Bratislava, and whether Brussels applies additional pressure over fiscal compliance or Ukraine-related decisions. The public mood, described by analysts as resigned on economic matters and deeply polarised on foreign policy, suggests that neither front offers the government a comfortable path forward. Slovakia&#x27;s citizens face the prospect of more austerity, more inflation and a government whose foreign-policy choices may yet narrow the EU resources available to soften both.</p>",
+      "keywords": "Slovakia, Robert Fico, fiscal policy, austerity, EU, Ukraine, National Bank of Slovakia, deficit, coalition, economic growth, inflation, European Union, euro area, public debt, foreign policy",
+      "sources": "National Bank of Slovakia budget analysis and macroeconomic projections; European Central Bank monetary policy framework; Slovak government fiscal consolidation plan; EU Ukraine loan financing proposal documentation",
+      "pubDate": "2026-12-25",
+      "chartData": {
+        "values": [
+          0.7,
+          1.6,
+          3.4,
+          3.1
+        ],
+        "labels": [
+          "GDP Growth 2026 (%)",
+          "GDP Growth 2027 (%)",
+          "Inflation 2026 (%)",
+          "Inflation 2027 (%)"
+        ]
+      }
+    },
     {
       "id": "article-f31e972",
       "title": "Czechia Faces Twin Pressures as Budget Deficit Widens and EU Climate Costs Loom",
@@ -18890,6 +18916,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261225-slovakia",
+      "title": "Slovakia Faces Twin Pressures of Fiscal Strain and EU Isolation Over Ukraine… · 25 Dec",
+      "categories": [
+        "cat-lqlzgi3"
+      ],
+      "duration": "8:15",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_25/Slovakia_Episode_2026_12_25.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 419,
+      "keywords": "Slovakia, Robert Fico, fiscal policy, austerity, EU, Ukraine, National Bank of Slovakia, deficit, coalition, economic growth, inflation, European Union, euro area, public debt, foreign policy",
+      "notes": "Slovakia is confronting a deepening fiscal squeeze as its central bank warns that debt could approach 70% of GDP while economic growth remains anaemic. At the same time, Prime Minister Robert Fico's refusal to join an EU loan package for Ukraine is raising questions about the country's standing in Brussels and the durability of his coalition. The two crises are increasingly intertwined, shaping household incomes, public services and Slovakia's influence inside the bloc.",
+      "pubDate": "2026-12-25",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_25/Slovakia_Episode_2026_12_25.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_25/Slovakia_ShortIllustrated_2026_12_25.mp4"
+    },
     {
       "id": "episode-20261225-czechia",
       "title": "Czechia Faces Twin Pressures as Budget Deficit Widens and EU Climate Costs… · 25 Dec",
