@@ -1,5 +1,5 @@
 {
-  "version": 1798265675907,
+  "version": 1798266104177,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,32 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-7a005ca",
+      "title": "Lithuania's Security Gamble: How a Frontline State Is Testing the Limits of Fiscal Endurance",
+      "categories": [
+        "cat-oifdqv9"
+      ],
+      "excerpt": "Lithuania has approved a defence budget of approximately €4.8 billion, equivalent to 5 percent of GDP, as it accelerates military investment in response to regional security pressures. The move comes at a moment when the Bank of Lithuania has cut its 2027 growth forecast and inflation remains the highest in the euro area, raising difficult questions about who bears the cost. The collision between rapid military expansion and persistent household financial strain is emerging as the defining political tension of the year.",
+      "body": "<h3>A Record Defence Commitment That Strains the Fiscal Framework</h3><p>Lithuania&#x27;s 2027 budget marks one of the most aggressive security investments in the country&#x27;s post-independence history. The government has allocated roughly €4.8 billion to defence, a figure that equals 5 percent of gross domestic product and encompasses spending on air surveillance systems, drone capabilities, military infrastructure, and continued support for Ukraine. The scale of the commitment reflects a judgement by Vilnius that deterrence cannot be deferred while the security environment on NATO&#x27;s eastern flank remains unstable.</p><p>The fiscal arithmetic, however, is uncomfortable. The budget projects a deficit of 3.9 percent of GDP, exceeding the European Union&#x27;s 3 percent reference value, alongside public debt of 48.2 percent of GDP. Government ministers have argued that the investment is necessary insurance, creates domestic economic activity, and attracts allied and EU co-funding. Critics, including opposition parties, counter that breaching EU fiscal norms narrows future policy room and may eventually require higher taxes, cuts to public services, or additional borrowing at less favourable terms.</p><p>One nuance matters for context: despite the nominal increase in funding, defence spending as a share of GDP is actually projected to fall slightly, from 5.38 percent in 2026 to 5 percent in 2027, because the broader economy continues to grow. That distinction does not resolve the fiscal debate, but it qualifies claims of unlimited escalation that have circulated in public commentary.</p><h3>Inflation Remains the Highest in the Euro Area as Growth Slows</h3><p>The defence debate is unfolding against an economic backdrop that offers households little cushion. The Bank of Lithuania has cut its 2027 growth forecast to 2.2 percent, a weaker outlook than earlier projections, while expecting private consumption growth to soften. At the same time, Eurostat&#x27;s November 2026 flash estimate placed Lithuania&#x27;s annual inflation at 6.1 percent, the highest reading among euro-area countries in that release, underlining that price pressures remain unusually intense relative to peers.</p><p>The central bank projects average inflation will ease from approximately 5.1 percent in 2026 to 3.9 percent in 2027. Government officials and economic optimists have pointed to this trajectory as evidence that the worst is passing, citing EU-funded investment, a resilient labour market, and the downstream effects of defence-related projects. Trade unions and opposition parties have pushed back sharply, arguing that a slower rate of price increases is not the same as prices falling, and that nominal wage gains are still being eroded by the cost of food, housing, energy, and transport.</p><p>The distinction between disinflation and genuine relief matters politically. Citizens may register that official language describes improvement while their household budgets tell a different story. That gap between statistical moderation and lived experience has historically fuelled distrust toward governments, employers, and, increasingly, the broader European economic framework.</p><h3>A Frontline Dilemma With Implications Beyond Lithuania&#x27;s Borders</h3><p>The deeper question animating Lithuanian public debate is not simply whether defence spending is justified, but whether a society can sustain political support for a security agenda when economic insecurity is rising simultaneously. Trade unions have raised distributional concerns, arguing that workers should not absorb an outsized share of the adjustment through higher consumption taxes or reduced public services while other segments of the economy face lighter burdens. That argument is likely to grow louder if the deficit prompts future austerity measures.</p><p>For the European Union, Lithuania is functioning as an early stress test for a broader regional challenge. Poland, Latvia, Estonia, and Finland are among the member states seeking to expand defence budgets in response to the same threat environment. How Vilnius manages the tension between frontline security obligations and EU fiscal rules could inform, or complicate, negotiations over whether the bloc&#x27;s deficit framework should be formally adapted to accommodate defence expenditure. The European Commission has so far resisted creating a blanket defence exemption, but pressure from member states is building.</p><p>The immediate calendar of consequences is clear. If Lithuania&#x27;s deficit remains above 3 percent, the Commission could open an excessive deficit procedure, constraining future budget choices. Meanwhile, the government faces the political task of maintaining public backing for military investment at a moment when household purchasing power has not recovered from the inflation surge of recent years. The next budget cycle will test whether the security-first consensus holds when citizens are asked to pay for it in conditions of slower growth and prices that remain well above pre-crisis levels.</p>",
+      "keywords": "Lithuania, defence spending, budget deficit, inflation, NATO, Baltic states, EU fiscal rules, cost of living, security policy, euro area",
+      "sources": "Bank of Lithuania 2027 economic forecast; Lithuanian government 2027 budget documents; Eurostat November 2026 flash inflation estimate; EU Stability and Growth Pact 3 percent deficit reference value",
+      "pubDate": "2026-12-26",
+      "chartData": {
+        "values": [
+          5.38,
+          5.0,
+          5.1,
+          3.9
+        ],
+        "labels": [
+          "Defence % GDP 2026",
+          "Defence % GDP 2027",
+          "Inflation 2026",
+          "Inflation 2027"
+        ]
+      }
+    },
     {
       "id": "article-afdafb6",
       "title": "Latvia Freezes Public Wages as Austerity Bites Despite Brightening Growth Outlook",
@@ -19018,6 +19044,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261226-lithuania",
+      "title": "Lithuania's Security Gamble: How a Frontline State Is Testing the Limits of… · 26 Dec",
+      "categories": [
+        "cat-oifdqv9"
+      ],
+      "duration": "9:01",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_26/Lithuania_Episode_2026_12_26.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 424,
+      "keywords": "Lithuania, defence spending, budget deficit, inflation, NATO, Baltic states, EU fiscal rules, cost of living, security policy, euro area",
+      "notes": "Lithuania has approved a defence budget of approximately €4.8 billion, equivalent to 5 percent of GDP, as it accelerates military investment in response to regional security pressures. The move comes at a moment when the Bank of Lithuania has cut its 2027 growth forecast and inflation remains the highest in the euro area, raising difficult questions about who bears the cost. The collision between rapid military expansion and persistent household financial strain is emerging as the defining political tension of the year.",
+      "pubDate": "2026-12-26",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_26/Lithuania_Episode_2026_12_26.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_26/Lithuania_ShortIllustrated_2026_12_26.mp4"
+    },
     {
       "id": "episode-20261226-latvia",
       "title": "Latvia Freezes Public Wages as Austerity Bites Despite Brightening Growth… · 26 Dec",
