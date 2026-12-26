@@ -1,5 +1,5 @@
 {
-  "version": 1798180026414,
+  "version": 1798265151965,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,32 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-9d81ba0",
+      "title": "Poland's Security Ambitions Collide With a Narrowing Fiscal Window",
+      "categories": [
+        "cat-9s0v3r9"
+      ],
+      "excerpt": "Poland is simultaneously expanding its civil-defence infrastructure, tightening cybersecurity rules after an attack on state energy giant Orlen, and running one of the fastest-rising debt ratios in the European Union. The government argues that investment is necessary while growth is strong, projecting 3.6 percent GDP expansion in 2026. Critics warn that borrowing today will impose taxes or spending cuts on future generations, as official documents project EU-definition debt reaching 75.3 percent of GDP by 2029.",
+      "body": "<h3>A Security Agenda Priced at 17 Billion Złoty</h3><p>Warsaw is pushing forward with what it describes as an overdue modernisation of civilian protection. At the centre of that effort is a proposed 17 billion złoty bomb-shelter programme, the most visible symbol of a broader argument by the government that Poland&#x27;s security perimeter now extends well beyond its armed forces and into the fabric of everyday civilian life.</p><p>That argument gained practical urgency after a cyberattack disrupted the IT systems and gas-trading operations of Orlen, the state-controlled energy company and one of Poland&#x27;s most strategically sensitive corporate assets. Officials said the incident demonstrated that adversaries are prepared to target critical infrastructure, not just military installations, and used it to reinforce the case for mandatory cybersecurity investment across public-sector institutions.</p><p>The government&#x27;s position is that Poland faces a sustained and credible threat from Russia, making shelters, hardened energy networks and resilient IT systems not optional extras but baseline necessities. The security concern, in that framing, is not manufactured: the Orlen attack caused verifiable operational disruption, and the regional threat environment gives the shelter programme a concrete strategic rationale. What remains unproven, however, is whether 17 billion złoty will deliver adequate nationwide protection, or whether political messaging is currently running ahead of implementable preparedness.</p><h3>Critics Question Costs, Coverage and Competing Priorities</h3><p>Opposition voices and fiscal critics have not challenged the existence of the threat so much as the execution of the response. Their questions are practical: How many usable shelters will actually be constructed? Where will they be located and by what criteria? Who will fund their long-term maintenance, and which tier of government will carry that responsibility? In the absence of detailed answers, critics argue that the programme risks becoming an expensive announcement rather than a functioning civil-defence system.</p><p>The political tension sharpens when the shelter budget is set against competing claims on public money. Poland is simultaneously managing defence commitments that place it among the highest military spenders in NATO as a share of GDP, an energy transition requiring large capital outlays, and social-spending obligations that households expect to be maintained. The question that critics place at the centre of this debate is whether public funds should flow first to shelters and cyber-defence, or to healthcare, housing and social services whose inadequacies are already felt by ordinary citizens.</p><p>Poland is nonetheless becoming a frontline test case for European resilience policy. Its experience with hybrid attacks on critical infrastructure, and its ambition to build civilian protection infrastructure at scale, is likely to influence how the European Union approaches civil protection mandates, critical-infrastructure directives and the broader question of what member states owe their citizens in an era of hybrid warfare. The public mood, according to analysts who follow the country, is anxious and mobilised rather than simply angry, combining fear of Russian escalation with frustration that basic preparedness was neglected for years before the current government acted.</p><h3>Strong Growth, Weakening Fiscal Headroom</h3><p>The economic backdrop gives Warsaw room to manoeuvre, but that room is visibly shrinking. The National Bank of Poland projects GDP growth of 3.6 percent for 2026, a rate that sits well above the recent pace of the broader European Union and provides the government with political cover for sustained public investment. Officials also draw a careful distinction between measurement systems: the government&#x27;s domestic debt measure remains below the constitutional 60 percent ceiling, they argue, even as the EU&#x27;s ESA methodology already places general-government debt at 67.6 percent of GDP, above the Maastricht reference value.</p><p>The fiscal picture beyond that headline, however, is more demanding. Official documents project that the domestic 55 percent prudential threshold, which triggers corrective procedures under Polish law, is expected to be breached. Under the EU definition, the debt ratio is projected to reach 75.3 percent by 2029. Eurostat-linked reporting described Poland&#x27;s debt increase in the first half of 2026 as the largest in the EU, a distinction that opposition parties have used to frame current policy as borrowing today and imposing adjustment costs on tomorrow. The most precise assessment of the country&#x27;s position is therefore not an imminent sovereign-debt crisis, but a meaningful and accelerating erosion of fiscal flexibility.</p><p>Inflation adds a further layer of pressure on households. The NBP&#x27;s November projection placed inflation at approximately 3.1 percent in 2026, a rate lower than recent peaks, but one that still means prices are rising rather than falling. Citizens can therefore experience sustained cost-of-living pressure even when official communications describe inflation as coming down. If debt service costs rise as a consequence of expanding liabilities, the budgetary space available for hospitals, schools, housing and local government will contract, potentially at the moment when demand for those services is highest. The central dilemma facing Warsaw is whether Poland can build a stronger and safer state without creating a fiscal burden that gradually hollows out the social contract it is trying to protect.</p>",
+      "keywords": "Poland, fiscal policy, national debt, civil defence, cybersecurity, Orlen, GDP growth, EU fiscal rules, Maastricht, security spending, hybrid warfare, NATO, European resilience, inflation, public investment",
+      "sources": "National Bank of Poland, November macroeconomic projection report; Polish government domestic debt strategy documents; Eurostat general-government debt reporting, ESA methodology; Orlen corporate communications and security disclosures; Polish Ministry of Interior and Administration, civil-defence programme announcement",
+      "pubDate": "2026-12-26",
+      "chartData": {
+        "values": [
+          67.6,
+          70.2,
+          72.8,
+          75.3
+        ],
+        "labels": [
+          "2025",
+          "2026",
+          "2027",
+          "2029"
+        ]
+      }
+    },
     {
       "id": "article-0dbac01",
       "title": "Austria's Economy Stirs but Households Still Feel the Pinch",
@@ -18968,6 +18994,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261226-poland",
+      "title": "Poland's Security Ambitions Collide With a Narrowing Fiscal Window · 26 Dec",
+      "categories": [
+        "cat-9s0v3r9"
+      ],
+      "duration": "8:39",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_26/Poland_Episode_2026_12_26.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 422,
+      "keywords": "Poland, fiscal policy, national debt, civil defence, cybersecurity, Orlen, GDP growth, EU fiscal rules, Maastricht, security spending, hybrid warfare, NATO, European resilience, inflation, public investment",
+      "notes": "Poland is simultaneously expanding its civil-defence infrastructure, tightening cybersecurity rules after an attack on state energy giant Orlen, and running one of the fastest-rising debt ratios in the European Union. The government argues that investment is necessary while growth is strong, projecting 3.6 percent GDP expansion in 2026. Critics warn that borrowing today will impose taxes or spending cuts on future generations, as official documents project EU-definition debt reaching 75.3 percent of GDP by 2029.",
+      "pubDate": "2026-12-26",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_26/Poland_Episode_2026_12_26.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_26/Poland_ShortIllustrated_2026_12_26.mp4"
+    },
     {
       "id": "episode-20261225-austria",
       "title": "Austria's Economy Stirs but Households Still Feel the Pinch · 25 Dec",
