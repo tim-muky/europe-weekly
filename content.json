@@ -1,5 +1,5 @@
 {
-  "version": 1798266104177,
+  "version": 1798266631448,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,32 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-8acd697",
+      "title": "Estonia Bets on Recovery While Households Wait for Relief",
+      "categories": [
+        "cat-nbf1ay4"
+      ],
+      "excerpt": "Estonia is emerging from two years of economic stagnation, with official forecasts pointing to growth of up to 2.6 percent in 2026, but the government faces a difficult choice between fiscal consolidation and spending on defence, energy security and public services. A new minimum wage approved for January 2027 is intended to help low-paid workers share in the recovery, yet inflation remains above the European Central Bank's target and purchasing power has not been fully restored. The gap between headline economic data and household experience is shaping a cautious, increasingly impatient public mood.",
+      "body": "<h3>A Recovery Takes Shape, but the Fiscal Arithmetic Is Unforgiving</h3><p>Estonia&#x27;s economy is growing again. Eesti Pank, the country&#x27;s central bank, projects real GDP growth of approximately 2.6 percent for 2026, while the European Commission puts its own estimate at around 2.2 percent. The difference in those two figures captures the central uncertainty facing Tallinn&#x27;s policymakers: recovery is plausible, but it is neither guaranteed nor fast enough to solve all of Estonia&#x27;s structural problems at once.</p><p>The most pressing constraint is the budget. The Ministry of Finance projects a deficit of roughly 4.4 percent of GDP in both 2026 and 2027, well above the European Union&#x27;s three-percent reference value. Without corrective action, the government argues, Estonia risks a prolonged period of elevated debt at precisely the moment when defence spending, energy security investment and demographic pressures are all pulling in the same direction. That fiscal pressure is real, and it is supported by official projections.</p><p>The government has responded with a package of measures that includes faster planning procedures, strategic investment support and energy-security initiatives, alongside a high-profile proposal to develop a large-scale biomethanol facility. Officials argue these steps will attract capital, reduce dependence on volatile external energy markets and lay the groundwork for stronger, more competitive growth. Critics, however, point out that streamlined permitting and announced projects are not the same as completed investments, operational plants or new jobs — and that the macroeconomic effect of such reforms takes years to materialise.</p><h3>Minimum Wage Rise Offers Partial Relief as Prices Stay High</h3><p>Alongside its fiscal agenda, the government has approved a monthly minimum wage of 997 euros and an hourly rate of 5.93 euros, effective January 2027. The measure is designed to bring the wage floor toward 40 percent of the average wage, and the Ministry of Finance says the target is embedded in official wage and productivity forecasts. For the lowest-paid workers in retail, hospitality, care and logistics, the increase represents a tangible gain in nominal earnings — provided employers comply.</p><p>The difficulty is that nominal gains do not automatically translate into restored purchasing power. Eesti Pank reported inflation at 4.4 percent in the fourth quarter of the previous year, moderating to 3.2 percent by February 2026, with a full-year forecast of around 2.6 percent. The European Commission projects price growth of approximately 3.1 percent for 2026, with energy and services identified as persistent upward risks. Inflation is slowing, but prices are still rising — meaning that households are accumulating costs against which a higher wage floor offers only partial compensation.</p><p>Trade unions have welcomed the increase while arguing it falls short of what was promised. The European Commission&#x27;s country assessment notes that Estonia had previously committed to raising the minimum wage to 50 percent of the average wage by 2027, a target that was subsequently postponed. Labour representatives frame the 2027 measure not as a breakthrough but as a partial delivery on an existing obligation, and have called for stronger collective bargaining rights, better enforcement of overtime rules and more robust protections for workers in sectors where employers can more easily pass costs on to their staff.</p><h3>A Wider EU Test: Growth, Wages and the Limits of Small-State Policy</h3><p>The political tension in Estonia mirrors a debate running across the European Union. Member states are simultaneously expected to consolidate their public finances, finance a step-change in defence spending, accelerate decarbonisation and address persistent inequality — objectives that are individually defensible but collectively difficult to reconcile within a single budget cycle. For smaller economies such as Estonia, the margin for error is narrow: a single energy shock, an investment that fails to materialise or a sharper-than-expected slowdown in export markets can have an outsized effect on public finances and living standards alike.</p><p>The Commission&#x27;s assessment suggests that Estonia&#x27;s growth-supporting policies, including recent tax adjustments and the minimum wage increase, have so far had a contained impact on overall economic activity. That finding does not invalidate either policy, but it does challenge the idea that any one measure will be sufficient to close the gap between statistical recovery and the lived experience of ordinary households. Eesti Pank forecasts that wage growth, currently running at an elevated pace, will slow to roughly 4.5 to 5 percent as the economy normalises — a trajectory that reduces the risk of an inflationary wage-price spiral but also limits the speed at which real incomes recover.</p><p>The coming months will test whether the government can maintain fiscal credibility while sustaining enough public investment to support the recovery it is counting on. The decisions made in Tallinn over the next budget cycle — on defence allocations, energy infrastructure, the pace of deficit reduction and the trajectory of the minimum wage — will determine not only Estonia&#x27;s near-term growth path but also whether the country&#x27;s social-partner model retains legitimacy in the eyes of workers who have waited several years for economic conditions to improve.</p>",
+      "keywords": "Estonia, GDP growth, fiscal deficit, minimum wage, inflation, Eesti Pank, European Commission, cost of living, economic recovery, Baltic economy, EU fiscal rules, defence spending, energy security, wage policy, in-work poverty",
+      "sources": "Eesti Pank macroeconomic forecast, 2026; European Commission country economic forecast for Estonia, 2026; Ministry of Finance of Estonia, fiscal projections 2026–2027; European Commission country assessment, Estonia minimum wage commitments",
+      "pubDate": "2026-12-26",
+      "chartData": {
+        "values": [
+          2.6,
+          2.2,
+          4.4,
+          3.1
+        ],
+        "labels": [
+          "Eesti Pank GDP Forecast 2026 (%)",
+          "EC GDP Forecast 2026 (%)",
+          "Estonia Inflation Q4 Prior Year (%)",
+          "EC Inflation Forecast 2026 (%)"
+        ]
+      }
+    },
     {
       "id": "article-7a005ca",
       "title": "Lithuania's Security Gamble: How a Frontline State Is Testing the Limits of Fiscal Endurance",
@@ -19044,6 +19070,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261226-estonia",
+      "title": "Estonia Bets on Recovery While Households Wait for Relief · 26 Dec",
+      "categories": [
+        "cat-nbf1ay4"
+      ],
+      "duration": "8:40",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_26/Estonia_Episode_2026_12_26.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 425,
+      "keywords": "Estonia, GDP growth, fiscal deficit, minimum wage, inflation, Eesti Pank, European Commission, cost of living, economic recovery, Baltic economy, EU fiscal rules, defence spending, energy security, wage policy, in-work poverty",
+      "notes": "Estonia is emerging from two years of economic stagnation, with official forecasts pointing to growth of up to 2.6 percent in 2026, but the government faces a difficult choice between fiscal consolidation and spending on defence, energy security and public services. A new minimum wage approved for January 2027 is intended to help low-paid workers share in the recovery, yet inflation remains above the European Central Bank's target and purchasing power has not been fully restored. The gap between headline economic data and household experience is shaping a cautious, increasingly impatient public mood.",
+      "pubDate": "2026-12-26",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_26/Estonia_Episode_2026_12_26.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_26/Estonia_ShortIllustrated_2026_12_26.mp4"
+    },
     {
       "id": "episode-20261226-lithuania",
       "title": "Lithuania's Security Gamble: How a Frontline State Is Testing the Limits of… · 26 Dec",
