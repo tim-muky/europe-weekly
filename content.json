@@ -1,5 +1,5 @@
 {
-  "version": 1798265151965,
+  "version": 1798265675907,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,30 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-afdafb6",
+      "title": "Latvia Freezes Public Wages as Austerity Bites Despite Brightening Growth Outlook",
+      "categories": [
+        "cat-jszfyjk"
+      ],
+      "excerpt": "Latvia's government is pressing ahead with a sweeping €299.1 million fiscal package for 2027 that includes a freeze on public-sector base salaries, even as the central bank upgrades its growth forecast for 2026 to 2.9 percent. The measure is designed to bring the budget closer to balance while financing rising defence and security obligations. Critics argue that a nominal wage freeze amounts to a real-terms pay cut when prices continue to climb, raising questions about the sustainability of public services and the uneven distribution of any economic recovery.",
+      "body": "<h3>A €299 Million Squeeze: What Latvia&#x27;s 2027 Budget Package Contains</h3><p>Latvia&#x27;s government has announced a package of budget-balancing measures totalling approximately €299.1 million for 2027, anchored by a freeze on public-sector base salaries at their 2026 levels. The plan combines additional revenue with spending reductions, including a reported five percent cut in some remuneration costs, and is designed to prevent the deficit from widening further as the country absorbs higher defence and security expenditure.</p><p>Officials have been careful to frame the freeze as a broadly shared sacrifice. Senior civil servants, members of parliament, judges and prosecutors are all included in its scope, not only frontline workers in education and healthcare. The government argues that automatic wage increases are simply unaffordable given competing fiscal priorities, and Latvijas Banka, the country&#x27;s central bank, has indicated that curbing government consumption on remuneration and goods and services will help produce a lower near-term deficit than previously projected.</p><p>The savings from the wage freeze are nonetheless modest in absolute terms—parliamentary reporting suggests the measure saves more than €13 million compared with what an automatic salary increase would have cost. That figure underlines how much of the broader fiscal package depends on other measures and on sustained economic growth, not on the wage freeze alone.</p><h3>Recovery in the Data, Anxiety in the Household</h3><p>The macroeconomic backdrop offers some cause for measured optimism. Latvijas Banka has revised its 2026 GDP growth forecast upward to 2.9 percent, citing stronger lending activity, firmer domestic demand and a more supportive external environment. The central bank also revised its 2026 inflation forecast downward, attributing the improvement to slower wage growth and lower energy prices in recent months.</p><p>Yet those headline figures mask a more complicated picture at the household level. Eurostat recorded annual inflation of 3.1 percent in Latvia in October, confirming that prices are still rising rather than falling. Latvijas Banka projects inflation will accelerate again to 4.3 percent in 2027, the same year that public-sector salaries are set to be held flat. For a teacher, nurse or civil servant, that arithmetic translates directly into a loss of purchasing power, regardless of what the GDP figures show.</p><p>Trade unions and opposition parties have seized on exactly this distinction. A lower inflation rate relative to earlier expectations is not the same as falling prices, they argue, and growth measured in aggregate output tells families little about the cost of food, housing, energy or transport. The recovery, critics contend, is real on paper but limited in the daily experience of households that have already weathered years of elevated prices.</p><h3>Public Services at Risk and a Wider European Dilemma</h3><p>Beyond the immediate budget arithmetic, analysts and labour representatives have raised concerns about the medium-term consequences of holding public-sector pay below inflation. Latvia already faces competition for skilled workers in education, healthcare and public administration, and a sustained real-terms pay reduction could accelerate departures to the private sector or to other European Union member states. If that happens, the fiscal saving achieved on paper may be offset by recruitment costs, staffing shortages and declining service quality over the following years.</p><p>The government&#x27;s medium-term fiscal position adds to that uncertainty. Even with the 2027 package in place, Latvia&#x27;s deficit is still projected to exceed three percent of GDP over the medium term, the threshold set by the EU&#x27;s Stability and Growth Pact. That means the 2027 freeze is unlikely to be the last in a series of difficult budgetary choices, particularly given the country&#x27;s commitment to raising defence spending in response to regional security pressures.</p><p>Latvia&#x27;s predicament reflects a tension felt across much of the European Union. Governments are under pressure to increase defence and security investment at a time when fiscal consolidation rules are being re-examined and households remain sensitive to cost-of-living pressures. How Riga manages that balance—whether it can sustain public services, keep inflation from eroding wages and still meet its security obligations—will be watched closely by policymakers in Brussels and in the wider Baltic region. The next key test will come as the 2027 budget moves through the parliamentary process and as inflation data for the second half of 2026 begin to clarify whether the central bank&#x27;s more optimistic projections are borne out.</p>",
+      "keywords": "Latvia, austerity, public sector wage freeze, budget 2027, Latvijas Banka, GDP growth, inflation, fiscal deficit, Baltic economy, European Union, defence spending, public services, cost of living",
+      "sources": "Latvijas Banka macroeconomic forecasts and monetary policy commentary; Eurostat, annual inflation data for Latvia, October 2025; Latvian parliamentary budget reporting on 2027 fiscal package and wage freeze measures; Latvian government public statements on the 2027 budget-balancing package",
+      "pubDate": "2026-12-26",
+      "chartData": {
+        "values": [
+          2.9,
+          3.1,
+          4.3
+        ],
+        "labels": [
+          "Latvia GDP Growth Forecast 2026 (%)",
+          "Inflation Forecast 2026 (%)",
+          "Inflation Forecast 2027 (%)"
+        ]
+      }
+    },
     {
       "id": "article-9d81ba0",
       "title": "Poland's Security Ambitions Collide With a Narrowing Fiscal Window",
@@ -18994,6 +19018,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261226-latvia",
+      "title": "Latvia Freezes Public Wages as Austerity Bites Despite Brightening Growth… · 26 Dec",
+      "categories": [
+        "cat-jszfyjk"
+      ],
+      "duration": "8:45",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_26/Latvia_Episode_2026_12_26.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 423,
+      "keywords": "Latvia, austerity, public sector wage freeze, budget 2027, Latvijas Banka, GDP growth, inflation, fiscal deficit, Baltic economy, European Union, defence spending, public services, cost of living",
+      "notes": "Latvia's government is pressing ahead with a sweeping €299.1 million fiscal package for 2027 that includes a freeze on public-sector base salaries, even as the central bank upgrades its growth forecast for 2026 to 2.9 percent. The measure is designed to bring the budget closer to balance while financing rising defence and security obligations. Critics argue that a nominal wage freeze amounts to a real-terms pay cut when prices continue to climb, raising questions about the sustainability of public services and the uneven distribution of any economic recovery.",
+      "pubDate": "2026-12-26",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_26/Latvia_Episode_2026_12_26.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_26/Latvia_ShortIllustrated_2026_12_26.mp4"
+    },
     {
       "id": "episode-20261226-poland",
       "title": "Poland's Security Ambitions Collide With a Narrowing Fiscal Window · 26 Dec",
