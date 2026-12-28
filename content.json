@@ -1,5 +1,5 @@
 {
-  "version": 1798438253595,
+  "version": 1798438496748,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,32 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-4b73a81",
+      "title": "Ireland's Prosperity Paradox: Strong Headline Growth Masks Household Strain and Fiscal Fragility",
+      "categories": [
+        "cat-r212kti"
+      ],
+      "excerpt": "Ireland continues to post robust economic growth and near-full employment, yet households remain squeezed by high rents, rising prices and overstretched infrastructure. Beneath the headline surpluses lies a more precarious fiscal story: the State's finances depend heavily on corporation-tax receipts from a handful of multinationals, revenues that could evaporate if global tax rules shift or corporate structures change.",
+      "body": "<h3>Growth on Paper, Pressure at the Door</h3><p>By most conventional measures, Ireland is performing well. The Central Bank forecasts modified domestic demand growth of 3.9% in 2026 and unemployment is expected to remain below 5%. Government ministers regularly invoke these figures to argue that the economy is resilient and that investment in housing and infrastructure is already under way.</p><p>Yet that narrative sits uneasily with the daily experience of a large share of the population. Rents remain among the highest in the European Union, mortgage costs have risen sharply following the European Central Bank&#x27;s rate cycle, energy bills have only partially retreated from their 2022 peaks, and childcare costs continue to consume a disproportionate share of household income for younger workers. For many people, the economy is judged not by central bank forecasts but by what is left at the end of the month.</p><p>The inflation picture makes the tension harder to dismiss. Rather than a resolved problem, headline inflation is projected to average 3.4% in 2026 and to climb further to 3.8% in 2027 before easing, according to Central Bank projections. The fairest characterisation of Ireland&#x27;s current position is therefore not boom or bust but something more unsettling: macro resilience alongside weak everyday economic security. Public mood reflects this precisely. The dominant sentiment, according to observers of the political landscape, is not panic but a quiet and persistent frustration — a sense that national success is being declared before it has been felt.</p><h3>A Surplus Built on Uncertain Foundations</h3><p>Ireland&#x27;s apparently healthy public finances rest on an increasingly concentrated revenue base. Corporation tax now accounts for 23% of total general-government revenue, up from roughly 12% in earlier years, with a significant portion of those receipts flowing from a small number of large multinational companies operating in pharmaceuticals, technology and financial services. The Government argues that this money is legally collected, that headline surpluses are real and that delaying investment in housing or infrastructure while waiting for a more diversified tax base would itself carry social and economic costs.</p><p>Critics, including trade unions and opposition parties, counter that the State has allowed itself to become structurally dependent on volatile revenues to fund recurring expenditure. The Central Bank&#x27;s own analysis supports much of that concern. Strip out windfall corporation-tax receipts and the underlying budget position looks considerably less comfortable: the Bank estimates that the underlying deficit rose from 0.8 billion euros in 2019 to 7.2 billion euros in 2025. Meanwhile, spending is projected to grow at an average annual rate of 7.4% over 2026 to 2028, outpacing underlying revenue growth of 5.8% over the same period.</p><p>The implication is stark. Should international tax rules tighten further, a major company restructure its operations, or a global trade slowdown reduce multinational profits, Ireland could face a sudden and severe revenue shock at exactly the moment when spending commitments — on pensions, healthcare, housing and climate transition — are at their most demanding. The anxiety this generates is less visible in public debate than housing costs, but it shapes the fiscal decisions that determine whether the State can sustain current service levels into the next decade.</p><h3>An EU Test Case With Broader Consequences</h3><p>Ireland&#x27;s predicament is not merely a domestic political question. It has become a live test case for two of the European Union&#x27;s most contested economic debates. The first concerns how small, open economies with large multinational footprints can convert aggregate growth into broadly shared living standards. The second concerns how member states should manage revenues that may be temporary — whether to invest them immediately in public capacity or build fiscal buffers against future shocks.</p><p>The Central Bank projects that modified domestic demand growth will slow from 3.9% in 2026 to an average of 3.1% annually through 2029, suggesting the period of strongest post-pandemic rebound is passing. Infrastructure constraints, identified by the Bank as a binding limit on housing construction and regional development, will not resolve themselves quickly. The EU&#x27;s renewed focus on competitiveness and fiscal sustainability, following the Draghi report and ongoing debates over the Stability and Growth Pact, gives added weight to how Dublin handles the choices ahead.</p><p>The immediate pressure points are clear. The Government faces a political imperative to demonstrate that prosperity is translating into tangible improvements in housing supply, healthcare access and transport infrastructure, while simultaneously demonstrating to bond markets and EU partners that fiscal policy is not over-reliant on receipts it cannot guarantee. Those two objectives are not irreconcilable, but achieving both will require trade-offs that Irish politics has so far largely deferred. The next Budget cycle, combined with any shift in the global corporate-tax environment, will test whether that deferral can continue.</p>",
+      "keywords": "Ireland economy, corporation tax, fiscal policy, household incomes, inflation Ireland, housing crisis, multinational tax, Central Bank of Ireland, EU fiscal policy, domestic demand, budget surplus, economic inequality",
+      "sources": "Central Bank of Ireland, macroeconomic projections and fiscal analysis 2025–2029; Central Bank of Ireland, underlying budget balance estimates 2019–2025; Irish Government, Budget documentation and domestic demand forecasts; European Commission, Stability and Growth Pact fiscal surveillance framework; Mario Draghi, Report on European Competitiveness, 2024",
+      "pubDate": "2026-12-28",
+      "chartData": {
+        "values": [
+          23.0,
+          12.0,
+          7.4,
+          5.8
+        ],
+        "labels": [
+          "Corp Tax Share of Revenue 2025 (%)",
+          "Corp Tax Share of Revenue Prior (%)",
+          "Annual Spending Growth 2026-28 (%)",
+          "Underlying Revenue Growth 2026-28 (%)"
+        ]
+      }
+    },
     {
       "id": "article-f2134a1",
       "title": "Finland Faces Twin Pressures: A Russian Missile Breach and an Austerity Divide",
@@ -19138,6 +19164,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261228-ireland",
+      "title": "Ireland's Prosperity Paradox: Strong Headline Growth Masks Household Strain… · 28 Dec",
+      "categories": [
+        "cat-r212kti"
+      ],
+      "duration": "7:59",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_28/Ireland_Episode_2026_12_28.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 429,
+      "keywords": "Ireland economy, corporation tax, fiscal policy, household incomes, inflation Ireland, housing crisis, multinational tax, Central Bank of Ireland, EU fiscal policy, domestic demand, budget surplus, economic inequality",
+      "notes": "Ireland continues to post robust economic growth and near-full employment, yet households remain squeezed by high rents, rising prices and overstretched infrastructure. Beneath the headline surpluses lies a more precarious fiscal story: the State's finances depend heavily on corporation-tax receipts from a handful of multinationals, revenues that could evaporate if global tax rules shift or corporate structures change.",
+      "pubDate": "2026-12-28",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_28/Ireland_Episode_2026_12_28.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_28/Ireland_Short_2026_12_28.mp4"
+    },
     {
       "id": "episode-20261228-finland",
       "title": "Finland Faces Twin Pressures: A Russian Missile Breach and an Austerity Divide · 28 Dec",
