@@ -1,5 +1,5 @@
 {
-  "version": 1798437738265,
+  "version": 1798438036282,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-c1b5cca",
+      "title": "Denmark's Welfare Bargain Under Scrutiny as Growth Slows and Pension Age Rises",
+      "categories": [
+        "cat-xlbr9em"
+      ],
+      "excerpt": "Denmark is capitalising on unusually strong economic growth to expand pension benefits, dental care and youth transport, but forecasts point to a sharp slowdown ahead. At the same time, the government is preparing a sweeping welfare settlement that could raise the effective retirement age for millions of workers. The twin debates pose a single pointed question: is Copenhagen investing in a durable future, or spending tomorrow's money today?",
+      "body": "<h3>A Prosperous Moment, With an Asterisk</h3><p>Denmark enters this policy debate from a position of rare strength. GDP rose by 0.9 percent in the third quarter of 2026, public debt stood at approximately 27.2 percent of GDP in 2025 according to Statistics Denmark, and employment remains high by European standards. The governing coalition has used that fiscal headroom to announce a range of household benefits in the 2027 budget, including a monthly supplement for financially struggling pensioners, a higher early-retirement benefit, free or subsidised public transport for young people, and expanded dental care coverage.</p><p>Ministers argue that the figures demonstrate Denmark can pursue climate ambition, social protection and economic growth simultaneously, rather than treating them as competing objectives. The political logic is straightforward: low debt creates space for spending, and spending creates voters who feel the system is working for them.</p><p>Yet the credibility of that argument rests partly on a single sector. Pharmaceutical exports have been a significant driver of Denmark&#x27;s exceptional 2026 performance, and official forecasters expect annual growth to slow from roughly 4.2 percent in 2026 to around 2.1 percent in 2027. Opposition parties have therefore questioned whether permanent entitlements are being anchored to revenues that reflect a temporary industrial surge rather than a durable shift in economic capacity.</p><h3>Inflation Fades, but the Pension Reckoning Approaches</h3><p>On inflation, the picture is better than it was, though not entirely calm. Consumer-price inflation stood at 2.3 percent in November 2026, while core inflation was 1.4 percent, according to Nationalbanken-reported figures. The trend is downward from the acute price shock of recent years, but households in lower income brackets can still feel the effect of prices that remain elevated relative to pre-shock levels.</p><p>The more politically charged debate concerns pensions and working life. Denmark&#x27;s statutory state pension age is legislatively scheduled to reach 70 by 2040, and the government has established a nine-member expert commission to examine how pensions, employment policy and education can be aligned before demographic pressures become fiscally destabilising. The commission is tasked with preparing proposals for a broader negotiation involving the government, employers and trade unions, in a process that reflects the country&#x27;s established tradition of tripartite bargaining.</p><p>The Danish Trade Union Confederation has signalled conditional engagement but firm objections on distributional grounds. Its central argument is that an equal increase in the retirement age produces unequal outcomes: a desk worker at 68 faces very different physical circumstances than a care worker, a construction labourer or an industrial employee whose health may already be compromised. Critics note that the commission has been explicitly barred from reconsidering Parliament&#x27;s 2040 decision on the pension age, meaning the most contested premise has been placed beyond the scope of the negotiations before they begin.</p><h3>A Model Under Pressure, With European Implications</h3><p>The government&#x27;s position is supported by the data on demography: an ageing population and a shrinking working-age cohort will increase fiscal pressure over time, making some combination of longer careers, higher productivity or additional revenue a structural necessity rather than a political preference. On that point, the economic analysis is not seriously disputed. What remains unresolved is how the burden should be distributed, and whether the expert commission&#x27;s remit is broad enough to produce an answer that citizens across occupational groups will regard as fair.</p><p>For Danish households, the immediate stakes are concrete. Pensioners and young people may see near-term gains from the 2027 budget measures. Workers in physically demanding jobs face the prospect of longer careers with less certainty about whether health-based exemptions will be adequate. Younger cohorts must weigh whether today&#x27;s benefit expansion will be affordable once growth normalises and demographic costs intensify.</p><p>The debate carries weight beyond Denmark&#x27;s borders. Most European Union member states face comparable pressures: ageing populations, labour shortages, strained pension systems and an ongoing argument about how to preserve welfare states in an era of slower growth. Denmark&#x27;s tripartite negotiating model is often cited as a template for managed reform, but its credibility depends on whether it can deliver outcomes that workers in difficult physical occupations accept as equitable. If the commission&#x27;s proposals are perceived as transferring the cost of demographic change from public budgets to workers&#x27; bodies, the political backlash could complicate both the domestic settlement and Denmark&#x27;s reputation as a reference point for European welfare reform.</p><p>The government faces a timetable defined by the commission&#x27;s work programme, the 2027 budget cycle and an electorate that is, for now, cautiously optimistic about economic conditions but increasingly attentive to questions of fairness in the pension system. How Copenhagen navigates the gap between today&#x27;s strong revenues and tomorrow&#x27;s structural pressures will shape not only Danish social policy but the terms of a wider European conversation about what a sustainable welfare state can realistically promise.</p>",
+      "keywords": "Denmark, welfare state, pensions, GDP growth, public debt, pharmaceutical exports, retirement age, trade unions, fiscal policy, European Union, ageing population, inflation, tripartite negotiations, labour market",
+      "sources": "Statistics Denmark, government debt data 2025; Nationalbanken, national debt and inflation figures, November 2026; Danish government 2027 budget proposals; Official GDP growth data, Q3 2026; Danish government growth and fiscal forecasts 2027–2028; Danish Trade Union Confederation statements on pension reform; Expert commission mandate and terms of reference, pension and working-life settlement",
+      "pubDate": "2026-12-28",
+      "chartData": {
+        "values": [
+          4.2,
+          2.1
+        ],
+        "labels": [
+          "GDP Growth 2026 (%)",
+          "GDP Growth Forecast 2027 (%)"
+        ]
+      }
+    },
     {
       "id": "article-c5f1805",
       "title": "Sweden's Minority Government Navigates Budget Dependency and an Uneven Economic Recovery",
@@ -19092,6 +19114,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261228-denmark",
+      "title": "Denmark's Welfare Bargain Under Scrutiny as Growth Slows and Pension Age Rises · 28 Dec",
+      "categories": [
+        "cat-xlbr9em"
+      ],
+      "duration": "8:47",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_28/Denmark_Episode_2026_12_28.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 427,
+      "keywords": "Denmark, welfare state, pensions, GDP growth, public debt, pharmaceutical exports, retirement age, trade unions, fiscal policy, European Union, ageing population, inflation, tripartite negotiations, labour market",
+      "notes": "Denmark is capitalising on unusually strong economic growth to expand pension benefits, dental care and youth transport, but forecasts point to a sharp slowdown ahead. At the same time, the government is preparing a sweeping welfare settlement that could raise the effective retirement age for millions of workers. The twin debates pose a single pointed question: is Copenhagen investing in a durable future, or spending tomorrow's money today?",
+      "pubDate": "2026-12-28",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_28/Denmark_Episode_2026_12_28.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_28/Denmark_Short_2026_12_28.mp4"
+    },
     {
       "id": "episode-20261228-sweden",
       "title": "Sweden's Minority Government Navigates Budget Dependency and an Uneven… · 28 Dec",
