@@ -131,8 +131,8 @@ def build_description(ep: dict, social: dict) -> str:
         lines.append("")
 
     lines.append(
-        "Europe Weekly is a daily briefing for curious Europeans: Monday to Saturday we "
-        "cover four European countries, so you can follow the whole continent — "
+        "Europe Weekly is a daily briefing for curious Europeans: every day we "
+        "cover three or four European countries, so you can follow the whole continent — "
         "not just your own corner of it.")
     lines.append("")
     lines.append(f"\U0001f3a7 Hear the full episode: {ep_url}")
