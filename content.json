@@ -1,5 +1,5 @@
 {
-  "version": 1798266631448,
+  "version": 1798437738265,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-c5f1805",
+      "title": "Sweden's Minority Government Navigates Budget Dependency and an Uneven Economic Recovery",
+      "categories": [
+        "cat-5gtq4f2"
+      ],
+      "excerpt": "Prime Minister Ulf Kristersson's centre-right government passed its 2027 budget only after yielding to pressure from the Sweden Democrats, exposing the limits of its political control. Meanwhile, official data showing inflation well below the euro-area average has not silenced doubts about whether Swedish households are genuinely better off. Together, the two developments cast a shadow over the government's ability to deliver on its agenda ahead of the next electoral cycle.",
+      "body": "<h3>A Budget Passed, but at a Political Price</h3><p>Sweden&#x27;s 2027 budget cleared parliament, but the manner of its passage told a revealing story about who holds real power in Stockholm. Prime Minister Ulf Kristersson, leading a centre-right minority government, was forced to abandon his administration&#x27;s preferred spending plan after failing to secure sufficient parliamentary support. The approved package was an interim arrangement backed by the Sweden Democrats, the nationalist party that sits outside the formal coalition but whose votes the government cannot afford to lose.</p><p>The approved budget included approximately 3 billion kronor directed at electricity-bill relief and fuel subsidies for farmers, measures that reflect the compromises required to bring the Sweden Democrats on board. For the government, the outcome was framed as a pragmatic victory: a workable fiscal framework that preserves funding for defence, criminal justice, infrastructure and household support. For critics, it was a demonstration of dependency rather than governance.</p><p>The Sweden Democrats have made clear that their parliamentary leverage should translate into meaningful policy influence, not merely temporary and conditional support. Their refusal to back the government&#x27;s original proposal forced the retreat to a caretaker-style budget, a sequence that opposition parties and political analysts say illustrates the cabinet&#x27;s structural weakness. The centre-left opposition argued that the government has effectively outsourced a share of political authority to the far right, with its own alternative priorities centred more heavily on employment, welfare provision and climate policy.</p><h3>Inflation Is Down, but Households Are Not Celebrating</h3><p>The government&#x27;s economic narrative rests on a foundation that is statistically solid but politically fragile. Sweden&#x27;s Riksbank reported consumer price inflation, measured by its CPIF index, at 1.1 percent in October, a figure that compared favourably with an inflation rate of around 4 percent across the euro area at the same point. The central bank indicated that underlying inflation was expected to converge toward its 2 percent target in the months that followed. For ministers seeking to present Sweden as emerging from its economic downturn, the numbers offered a credible talking point.</p><p>The opposition&#x27;s counter-argument, however, cuts to a distinction that matters deeply to voters. Lower inflation means that prices are rising more slowly, not that they have fallen. Food, housing costs, energy bills and borrowing costs accumulated significant increases during the cost-of-living crisis, and those elevated levels remain embedded in household budgets even as the annual rate of price growth eases. The government&#x27;s use of the word &quot;recovery&quot; is therefore contested: it describes a macroeconomic trajectory but does not capture the lived experience of families whose monthly outgoings remain far higher than they were several years ago.</p><p>Labour organisations are likely to press the same point from a different angle, asking whether wages and job security have recovered in real terms and whether public services have been adequately protected. A return of inflation toward its target does not automatically restore real purchasing power, particularly for workers in sectors facing restructuring or households reliant on public provision. The most defensible summary of the current situation, based on available data, is that price growth has eased but that household relief remains uneven and, in many cases, unproven.</p><h3>Outlook: Dependence, Uncertainty and the Limits of Recovery</h3><p>Sweden&#x27;s political and economic trajectories are, in important respects, intertwined. The government&#x27;s capacity to respond to household pressures through fiscal policy depends on its ability to pass legislation, and that ability is constrained by its reliance on the Sweden Democrats. Each major policy decision risks triggering a fresh negotiation, with outcomes shaped as much by the parliamentary arithmetic as by the cabinet&#x27;s own priorities. That dynamic makes forward planning difficult and raises the prospect of further interim or compromise arrangements as the electoral cycle advances.</p><p>For Swedish citizens, the practical stakes are high. The outcome of budget negotiations determines the scale and targeting of household support, the pace of investment in public services and the shape of tax policy. A government that cannot reliably implement its own programme may find it harder to deliver visible improvements in living standards at a time when voters are already sceptical of recovery claims. Public trust in the government&#x27;s economic narrative will likely depend less on headline inflation figures and more on whether grocery prices, mortgage costs and service quality shift in ways that households can feel directly.</p><p>At the European level, Sweden&#x27;s comparatively low inflation may lend weight to voices in Brussels and Frankfurt calling for caution on monetary policy, but its domestic fiscal constraints and political fragility complicate its role as an assertive participant in EU-level debates over security spending, migration and common fiscal frameworks. The government faces the coming months with its institutional continuity intact, but its political authority measurably circumscribed. Whether it can convert a stabilised budget and easing inflation into a credible story of genuine recovery remains the central question heading into the next phase of the parliamentary term.</p>",
+      "keywords": "Sweden, Ulf Kristersson, Sweden Democrats, 2027 budget, minority government, Riksbank, CPIF inflation, cost of living, Swedish politics, EU fiscal policy, household purchasing power, parliamentary majority, centre-right, economic recovery",
+      "sources": "Swedish Government budget documentation, 2027 interim budget process [1][3]; Riksbank CPIF inflation data, October reporting period [6]; Sweden Democrats parliamentary statements on budget negotiations [1][3]; Centre-left opposition policy priorities documentation [7]",
+      "pubDate": "2026-12-28",
+      "chartData": {
+        "values": [
+          1.1,
+          4.0
+        ],
+        "labels": [
+          "Sweden CPIF Inflation (Oct)",
+          "Euro Area Inflation (Oct)"
+        ]
+      }
+    },
     {
       "id": "article-8acd697",
       "title": "Estonia Bets on Recovery While Households Wait for Relief",
@@ -19070,6 +19092,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261228-sweden",
+      "title": "Sweden's Minority Government Navigates Budget Dependency and an Uneven… · 28 Dec",
+      "categories": [
+        "cat-5gtq4f2"
+      ],
+      "duration": "8:22",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_28/Sweden_Episode_2026_12_28.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 426,
+      "keywords": "Sweden, Ulf Kristersson, Sweden Democrats, 2027 budget, minority government, Riksbank, CPIF inflation, cost of living, Swedish politics, EU fiscal policy, household purchasing power, parliamentary majority, centre-right, economic recovery",
+      "notes": "Prime Minister Ulf Kristersson's centre-right government passed its 2027 budget only after yielding to pressure from the Sweden Democrats, exposing the limits of its political control. Meanwhile, official data showing inflation well below the euro-area average has not silenced doubts about whether Swedish households are genuinely better off. Together, the two developments cast a shadow over the government's ability to deliver on its agenda ahead of the next electoral cycle.",
+      "pubDate": "2026-12-28",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_28/Sweden_Episode_2026_12_28.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_28/Sweden_Short_2026_12_28.mp4"
+    },
     {
       "id": "episode-20261226-estonia",
       "title": "Estonia Bets on Recovery While Households Wait for Relief · 26 Dec",
