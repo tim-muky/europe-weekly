@@ -1,5 +1,5 @@
 {
-  "version": 1798524612992,
+  "version": 1798524920387,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,32 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-365f8e3",
+      "title": "Italy's Election-Year Budget Promises Relief, but Weak Growth Dims Household Hopes",
+      "categories": [
+        "cat-brofdjc"
+      ],
+      "excerpt": "Italy's economy is technically still growing, but households are experiencing something closer to stagnation as energy costs, expensive credit and stagnant real wages erode purchasing power. Prime Minister Giorgia Meloni's coalition has pushed through a voter-friendly 2027 budget using a confidence vote, raising questions about whether the measures offer genuine structural relief or are principally designed to win votes. With GDP growth projected at just 0.7% in 2027 and inflation still running above 2.5%, the gap between official optimism and lived experience is widening.",
+      "body": "<h3>An Economy That Grows but Does Not Comfort</h3><p>For much of Europe, Italy has long represented a cautionary tale of slow growth and persistent structural weakness. In 2025, that story has not changed in any fundamental way. The Italian economy continues to register modest positive growth, but the numbers that economists track and the experience of ordinary households have rarely felt so disconnected. Energy bills, grocery costs, rents and borrowing charges remain substantially elevated compared with pre-crisis levels, even as headline inflation figures gradually ease.</p><p>Banca d&#x27;Italia projects GDP growth of approximately 0.9% in 2026, slowing further to 0.7% in 2027. Those figures confirm that Italy is not in recession, but they fall well short of the kind of expansion that would meaningfully lift living standards. The central bank also warns that high energy prices and elevated interest rates will continue to weigh on both consumption and business investment, particularly as projects funded by the EU recovery plan begin to wind down. The result is what analysts have begun to describe as disinflation without broad economic relief: the rate at which prices rise may slow, but the accumulated cost of the previous inflationary shock remains painfully embedded in household budgets.</p><p>Consumer-price inflation is expected to ease from 3.4% in 2026 to 2.8% in 2027, before falling below 2% in 2028 and 2029, according to Banca d&#x27;Italia projections. The government has pointed to this trajectory as evidence that its economic management is working. Opposition parties and trade unions counter that lower inflation is not the same as lower prices, and that workers measuring their situation through grocery bills, utility statements and stagnant wages have little reason for optimism. The most accurate assessment is that both sides are selectively correct: Italy is growing, and inflation is moderating, but neither development has yet translated into tangible relief for the majority of households.</p><h3>A Budget Built for an Election</h3><p>Into this fragile economic environment, the Meloni government has introduced a 2027 budget laden with measures designed to appeal directly to voters, with a general election looming. The lower house of parliament approved a confidence motion by 216 votes to 134, allowing the government to accelerate the package through the legislative process before the year-end budget deadline. The vote confirmed that Meloni&#x27;s coalition retains firm parliamentary control, but it also limited the scope for detailed scrutiny of a complex fiscal package.</p><p>Ministers have framed the budget as evidence of governing competence, pointing to tax relief and spending commitments intended to protect purchasing power and sustain economic activity. The government argues that the measures, combined with continued deployment of EU recovery funding, provide both short-term support for households and a foundation for longer-term stability. Critics, however, argue that the confidence vote mechanism was used precisely to suppress the kind of parliamentary debate that might expose the package&#x27;s limitations.</p><p>Opposition parties and trade unions have been vocal in questioning whether the budget constitutes genuine economic strategy or electoral choreography. Their principal concerns centre on whether tax measures are targeted at lower- and middle-income workers rather than broader constituencies, whether pensions and public-sector pay will keep pace with still-elevated prices, and whether the spending commitments are fiscally sustainable given Italy&#x27;s high debt burden. Italy&#x27;s debt-to-GDP ratio remains among the highest in the euro area, a fact that European institutions and financial markets monitor closely. If the budget is perceived in Brussels or in bond markets as an unfunded pre-election giveaway, borrowing costs could rise and pressure from EU fiscal surveillance mechanisms could intensify.</p><h3>An Unresolved Equation Before the Polls</h3><p>The central question hanging over Italy&#x27;s political and economic landscape is whether a budget, however well-designed, can resolve problems that run far deeper than any single fiscal package. Italy&#x27;s weaknesses, including low productivity, an ageing demographic profile, regional inequality and a debt stock that constrains public investment, are structural in nature and cannot be remedied within a single electoral cycle. The 2027 projections make this constraint visible: even with the budget in place, GDP growth is expected to reach only 0.7%, while inflation remains above 2.5%. In real terms, that combination does not produce a meaningful improvement in household purchasing power.</p><p>The political atmosphere is best described as transactional rather than optimistic. Polling and public sentiment data suggest that Italians are neither panicked nor reassured, but increasingly cynical about whether government promises will materialise in practice. Each tax cut and spending commitment is viewed through the lens of electoral calculation, a dynamic that benefits neither long-term policymaking nor public trust in institutions. Trade unions, in particular, have signalled that they will hold the government to account on whether measures reach those most exposed to the cost-of-living squeeze rather than more politically convenient demographic groups.</p><p>Italy&#x27;s choices carry consequences that extend well beyond its borders. As the euro area&#x27;s third-largest economy, prolonged Italian weakness affects European demand, banking stability and the broader debate over EU fiscal rules. The European Commission and the European Central Bank are both watching to see whether Italian recovery funding has generated durable productivity gains, or whether growth will decelerate sharply once those exceptional investment flows diminish. For now, the government can claim political stability and technical growth. Whether either translates into genuine economic confidence before voters go to the polls remains the central, unresolved question of Italian politics in 2025.</p>",
+      "keywords": "Italy, economy, budget 2027, Giorgia Meloni, GDP growth, inflation, cost of living, EU fiscal rules, Banca d'Italia, Italian politics, euro area, recovery fund",
+      "sources": "Banca d'Italia economic projections, 2025; Italian Chamber of Deputies confidence vote record, 2025",
+      "pubDate": "2026-12-29",
+      "chartData": {
+        "values": [
+          0.9,
+          0.7,
+          3.4,
+          2.8
+        ],
+        "labels": [
+          "GDP Growth 2026 (%)",
+          "GDP Growth 2027 (%)",
+          "Inflation 2026 (%)",
+          "Inflation 2027 (%)"
+        ]
+      }
+    },
     {
       "id": "article-17bbd10",
       "title": "Spain at a Crossroads: Right-Wing Power Shift and Cost-of-Living Tensions Test a Resilient Economy",
@@ -19216,6 +19242,22 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261229-italy",
+      "title": "Italy's Election-Year Budget Promises Relief · 29 Dec",
+      "categories": [
+        "cat-brofdjc"
+      ],
+      "duration": "9:11",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_29/Italy_Episode_2026_12_29.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 432,
+      "keywords": "Italy, economy, budget 2027, Giorgia Meloni, GDP growth, inflation, cost of living, EU fiscal rules, Banca d'Italia, Italian politics, euro area, recovery fund",
+      "notes": "Italy's economy is technically still growing, but households are experiencing something closer to stagnation as energy costs, expensive credit and stagnant real wages erode purchasing power. Prime Minister Giorgia Meloni's coalition has pushed through a voter-friendly 2027 budget using a confidence vote, raising questions about whether the measures offer genuine structural relief or are principally designed to win votes. With GDP growth projected at just 0.7% in 2027 and inflation still running above 2.5%, the gap between official optimism and lived experience is widening.",
+      "pubDate": "2026-12-29",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_29/Italy_Episode_2026_12_29.txt"
+    },
     {
       "id": "episode-20261229-spain",
       "title": "Spain at a Crossroads: Right-Wing Power Shift and Cost-of-Living Tensions… · 29 Dec",
