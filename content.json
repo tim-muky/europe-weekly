@@ -1,5 +1,5 @@
 {
-  "version": 1798524920387,
+  "version": 1798525246931,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,32 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-61276cc",
+      "title": "Greece's Recovery Narrative Collides With Household Reality as Election Clouds Gather",
+      "categories": [
+        "cat-ft8hclh"
+      ],
+      "excerpt": "Greece's government points to growth of around 2%, rising employment, and European fund investment as evidence of a durable economic recovery. But inflation data and persistent affordability pressures tell a more complicated story for ordinary households. With an election cycle approaching, investors and institutions are growing uneasy about whether the country's gains can be sustained.",
+      "body": "<h3>A Recovery That Households Struggle to Feel</h3><p>By official measures, Greece is performing creditably. The economy is growing at roughly 2%, employment is improving, and the government has introduced a series of targeted measures — wage increases, pension adjustments, energy subsidies, and tax relief — intended to ease the pressure on household budgets. Tourism continues to outperform expectations, and European Recovery Fund investment is filtering into infrastructure and business development. Ministers argue that the foundations of a resilient economy are firmly in place.</p><p>The lived experience of many Greek families, however, does not map neatly onto those headline indicators. Inflation fell from 5.7% in October to 4.4% in November 2026, according to official data, but Greece remained above the euro-area average of 3.7%, a gap that reflects persistent structural pressures in housing, services, energy, and food. The Bank of Greece reported that inflation had averaged 3.6% during January through August 2026, with rents and essential goods continuing to squeeze household budgets. A lower inflation rate means prices are rising more slowly — it does not mean they have returned to where they were before the surge.</p><p>Public-sector unions have been among the most vocal critics. They argue that while GDP figures improve, wages in health and education remain capped and public services continue to be underfunded. The opposition has pressed a similar line: that temporary subsidies and one-off tax measures cannot compensate for structurally low incomes, weak competition in key markets, and a rental market that has become increasingly inaccessible for younger workers and families in urban centres. The government can credibly claim that the rate of price increases has slowed. Households can equally credibly say that everyday life remains expensive.</p><h3>Political Uncertainty Begins to Weigh on Investment</h3><p>Alongside the cost-of-living debate, a second and in some ways more consequential challenge is emerging: the approaching election cycle is starting to affect business confidence and investment decisions. Greece&#x27;s Parliamentary Budget Office has stated that political uncertainty is holding back investment and identified successive or repeated elections as a material downside risk to its economic projections. Its growth forecast for 2027 stands at 2%, below the government&#x27;s own projection of 2.3% — a modest but meaningful divergence that reflects caution about whether the current policy trajectory can be maintained through a period of political competition.</p><p>The Bank of Greece has similarly emphasised that political stability, productivity improvements, and continued debt reduction are prerequisites for sustaining the recovery into the medium term. Forecasts for 2027 and 2028 still point to growth in the region of 2%, which is not a crisis scenario. But the institution&#x27;s language signals that the margin for error is narrow. Investors waiting for clarity on the electoral outcome may delay decisions on projects tied to the Public Investment Programme, risking the loss of European funds that carry fixed spending deadlines.</p><p>The opposition argues that political uncertainty is itself partly a product of government failures and unresolved institutional scandals, rather than purely an external disruption. Trade unions add that the government&#x27;s emphasis on fiscal discipline is being pursued at the direct expense of wages and services, compressing domestic demand precisely when households need relief. For businesses, the concern is less ideological: a prolonged or unstable election period could stall regulatory decisions, delay infrastructure contracts, and interrupt the momentum that has made Greece a more attractive destination for foreign capital over the past two years.</p><h3>What Comes Next, and What Is at Stake</h3><p>The two narratives — a government recovery story and a household affordability crisis — are not entirely incompatible, but neither are they easily reconciled. Greece faces a structural challenge familiar to several southern European economies: aggregate growth can coexist with persistent inequality in how that growth is distributed across income groups, sectors, and regions. The question heading into the election period is whether the political system can produce policies that address both the fiscal imperatives demanded by European institutions and the immediate purchasing-power concerns of voters.</p><p>For the European Union, Greece serves as a test case for the broader credibility of the post-pandemic recovery framework. Brussels has invested significantly in the premise that Recovery and Resilience Facility funds will generate lasting improvements in competitiveness, infrastructure, and public services — not simply stronger headline indicators alongside enduring social frustration. If political instability delays the absorption of those funds or disrupts ongoing reforms, the consequences extend beyond Athens.</p><p>The dominant mood in Greece, according to available assessments, is neither panic nor optimism. It is something closer to guarded unease: investors are waiting, households are calculating whether growth is reaching them in any tangible sense, and political parties are manoeuvring ahead of a campaign that could prove disruptive. The next months will test whether the government&#x27;s recovery narrative can survive contact with an electorate that is growing impatient for evidence it can feel at the supermarket, in the rent statement, and in the quality of public services.</p>",
+      "keywords": "Greece, cost of living, inflation, economic recovery, Greek politics, investment, European Recovery Fund, Bank of Greece, Parliamentary Budget Office, euro area, election cycle, fiscal policy, wages, housing, tourism",
+      "sources": "Parliamentary Budget Office of Greece, growth and investment risk assessment, 2026–2027; Bank of Greece, monetary and financial stability reports, 2026; Greek statistical authority inflation data, October–November 2026; European Central Bank, euro-area inflation benchmark, November 2026",
+      "pubDate": "2026-12-29",
+      "chartData": {
+        "values": [
+          5.7,
+          4.4,
+          3.7,
+          3.6
+        ],
+        "labels": [
+          "Greece Inflation Oct 2026 (%)",
+          "Greece Inflation Nov 2026 (%)",
+          "Euro-Area Inflation Nov 2026 (%)",
+          "Greece Avg Inflation Jan-Aug 2026 (%)"
+        ]
+      }
+    },
     {
       "id": "article-365f8e3",
       "title": "Italy's Election-Year Budget Promises Relief, but Weak Growth Dims Household Hopes",
@@ -19242,6 +19268,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261229-greece",
+      "title": "Greece's Recovery Narrative Collides With Household Reality · 29 Dec",
+      "categories": [
+        "cat-ft8hclh"
+      ],
+      "duration": "8:01",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_29/Greece_Episode_2026_12_29.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 433,
+      "keywords": "Greece, cost of living, inflation, economic recovery, Greek politics, investment, European Recovery Fund, Bank of Greece, Parliamentary Budget Office, euro area, election cycle, fiscal policy, wages, housing, tourism",
+      "notes": "Greece's government points to growth of around 2%, rising employment, and European fund investment as evidence of a durable economic recovery. But inflation data and persistent affordability pressures tell a more complicated story for ordinary households. With an election cycle approaching, investors and institutions are growing uneasy about whether the country's gains can be sustained.",
+      "pubDate": "2026-12-29",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_29/Greece_Episode_2026_12_29.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_29/Greece_ShortIllustrated_2026_12_29.mp4"
+    },
     {
       "id": "episode-20261229-italy",
       "title": "Italy's Election-Year Budget Promises Relief · 29 Dec",
