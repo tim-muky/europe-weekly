@@ -1,5 +1,5 @@
 {
-  "version": 1798524248313,
+  "version": 1798524612992,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,32 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-17bbd10",
+      "title": "Spain at a Crossroads: Right-Wing Power Shift and Cost-of-Living Tensions Test a Resilient Economy",
+      "categories": [
+        "cat-afrit6a"
+      ],
+      "excerpt": "Spain's right-wing parties have seized control of key parliamentary bodies, reshaping the country's institutional landscape while coalition negotiations remain unresolved. At the same time, the Spanish economy continues to outperform its European peers on growth and employment, yet millions of households face a cost-of-living reality that official figures struggle to capture. The divergence between macroeconomic optimism and kitchen-table anxiety is fast becoming a defining tension of Spanish public life.",
+      "body": "<h3>PP and Vox Secure Parliamentary Foothold, but Government Remains Unformed</h3><p>Spain&#x27;s centre-right Partido Popular and the hard-right Vox have jointly secured control of the presiding boards in both chambers of parliament, a development that gives the conservative bloc real influence over the legislative agenda even as formal coalition negotiations continue. The move marks the most significant institutional shift to the right in Spain in years, though it stops short of confirming a completed governing arrangement.</p><p>The PP argues that its electoral victory entitles it to form a government and that its institutional agreement with Vox is a functional arrangement designed to allow parliament to operate, rather than a signal that Vox will dictate the content of every policy. Vox, for its part, has made clear that its parliamentary support carries a price, with the party seeking concrete changes on immigration, public spending, national identity and what it describes as excessive European Union interference in domestic affairs.</p><p>The opposition Socialists have countered that the PP is normalising the far right in exchange for power, warning that Vox&#x27;s conditions could translate into measures affecting migrants, women&#x27;s rights, regional autonomy and Spain&#x27;s climate commitments. Critics also note that the unresolved question of whether Vox formally enters the cabinet leaves accountability for policy in a legally and politically ambiguous position, complicating Spain&#x27;s ability to take decisive stances in ongoing EU budget negotiations.</p><h3>Prolonged Uncertainty Carries Institutional and European Costs</h3><p>The extended nature of the coalition talks is generating consequences beyond domestic politics. Spain is one of the European Union&#x27;s larger economies, and a government distracted by protracted internal negotiation is less able to engage fully in complex European discussions over the next multi-annual financial framework and energy policy. Officials and analysts have noted that institutional paralysis at home risks reducing Madrid&#x27;s weight in Brussels at a moment when EU-wide decisions will have long-term fiscal consequences for member states.</p><p>For ordinary Spanish citizens, the eventual terms of any coalition agreement could affect a wide range of daily concerns, including housing protections, social transfers, energy subsidies, taxation and the structure of public services. Business groups have expressed concern about policy uncertainty, particularly around labour costs and the possibility that a new government reverses or substantially reshapes programmes put in place under the outgoing Socialist administration. The mood among the broader public appears sharply polarised: conservative voters have expressed optimism at a democratic shift in direction, while minority communities and progressive voters report anxiety over what a Vox-conditioned government might mean in practice.</p><h3>Strong Growth Masks Persistent Pressure on Household Budgets</h3><p>Against this political backdrop, Spain&#x27;s economic indicators present a picture of genuine resilience. The Banco de España projects GDP growth of 2.6 percent in 2026, a rate considerably above the projected euro-area average of 1.1 percent, according to the central bank&#x27;s forecasts. Social Security registrations have reportedly exceeded 22.7 million, a record level, and public debt is expected to fall below 100 percent of GDP by year-end, offering the government a credible set of figures with which to argue that its economic management has been effective.</p><p>Yet those headline numbers sit uncomfortably alongside a less comfortable reality for many households. The Banco de España&#x27;s December projection placed Spanish inflation at 3.8 percent in 2026, with consumer-price inflation forecast at 3.6 percent before easing in 2027, data shows. Earlier central bank material also recorded upward revisions linked to energy pressures and described core inflation as persistent. Trade unions have argued that the relevant question is not whether inflation is lower than its recent peak but whether wage growth has kept pace with the accumulated increases in food, rent, energy and transport costs experienced since 2021. By that measure, many workers remain worse off in real terms than official growth figures suggest.</p><p>The distinction matters significantly for policy. A slowdown in the rate of price increases does not reverse the purchasing power losses already absorbed by lower-income households, and any new government will face immediate pressure to decide whether to extend targeted protections for electricity, gas and vulnerable consumers. That decision will be both a Spanish social question and part of a wider European debate over how to manage the lingering economic consequences of the energy shock that followed Russia&#x27;s invasion of Ukraine. Spain&#x27;s choices, given the size of its economy, will carry weight across the euro area and may add further complexity to the European Central Bank&#x27;s efforts to bring inflation durably to target.</p>",
+      "keywords": "Spain, PP, Vox, coalition, parliament, right-wing, Socialists, inflation, GDP growth, Banco de España, cost of living, European Union, euro area, energy prices, housing, social policy, immigration, coalition negotiations",
+      "sources": "Reuters, PP-Vox parliamentary board agreement reporting; Banco de España, macroeconomic projections December round; Banco de España, earlier inflation revision material; Spanish government Social Security registration data",
+      "pubDate": "2026-12-29",
+      "chartData": {
+        "values": [
+          2.6,
+          1.1,
+          3.8,
+          3.6
+        ],
+        "labels": [
+          "Spain GDP Growth 2026 (%)",
+          "Euro Area GDP Growth 2026 (%)",
+          "Spain Inflation 2026 (%)",
+          "Spain CPI Inflation 2026 (%)"
+        ]
+      }
+    },
     {
       "id": "article-26442db",
       "title": "Portugal Faces Twin Tests of EU Recovery Funds and Immigration Reform",
@@ -19190,6 +19216,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261229-spain",
+      "title": "Spain at a Crossroads: Right-Wing Power Shift and Cost-of-Living Tensions… · 29 Dec",
+      "categories": [
+        "cat-afrit6a"
+      ],
+      "duration": "8:59",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_29/Spain_Episode_2026_12_29.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 431,
+      "keywords": "Spain, PP, Vox, coalition, parliament, right-wing, Socialists, inflation, GDP growth, Banco de España, cost of living, European Union, euro area, energy prices, housing, social policy, immigration, coalition negotiations",
+      "notes": "Spain's right-wing parties have seized control of key parliamentary bodies, reshaping the country's institutional landscape while coalition negotiations remain unresolved. At the same time, the Spanish economy continues to outperform its European peers on growth and employment, yet millions of households face a cost-of-living reality that official figures struggle to capture. The divergence between macroeconomic optimism and kitchen-table anxiety is fast becoming a defining tension of Spanish public life.",
+      "pubDate": "2026-12-29",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_29/Spain_Episode_2026_12_29.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_29/Spain_ShortIllustrated_2026_12_29.mp4"
+    },
     {
       "id": "episode-20261229-portugal",
       "title": "Portugal Faces Twin Tests of EU Recovery Funds and Immigration Reform · 29 Dec",
