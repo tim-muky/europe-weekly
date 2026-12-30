@@ -1,5 +1,5 @@
 {
-  "version": 1798610660850,
+  "version": 1798611007156,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,32 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-3924114",
+      "title": "France Passes Budget Under Duress as Stagnation Clouds Fiscal Ambitions",
+      "categories": [
+        "cat-8azgfhe"
+      ],
+      "excerpt": "France's government has pushed through its 2027 budget after surviving fourteen no-confidence motions and bypassing the lower house using emergency constitutional powers, raising immediate questions about its fiscal credibility. The budget targets a reduction in the public deficit from 5.4 percent of GDP in 2026 to 5.0 percent in 2027, but independent auditors have flagged downside risks. Meanwhile, the Bank of France has cut its 2026 growth forecast to just 0.2 percent, warning that any meaningful recovery is unlikely before 2028 or 2029.",
+      "body": "<h3>A Budget Passed, but Not Won</h3><p>Paris — France&#x27;s government this week secured passage of its 2027 budget through a parliamentary process that few would describe as conventional. After surviving fourteen separate no-confidence motions and invoking Article 49.3 of the constitution — a provision that allows the executive to advance legislation without a formal lower-house majority vote — ministers declared a minimum of fiscal order restored. The practical result is that France now has a budget. The political cost of obtaining it, however, has left the government&#x27;s authority visibly diminished.</p><p>The budget&#x27;s headline ambition is to reduce the public deficit from 5.4 percent of GDP in 2026 to 5.0 percent in 2027, a reduction of 0.4 percentage points that the government argues signals a return to fiscal responsibility. Ministers have framed the plan as essential for reassuring investors, stabilising borrowing costs and ensuring continuity ahead of the 2027 presidential election. Without a budget, they argued, France would face a deeper governance crisis at the worst possible moment.</p><p>Critics across the political spectrum were unconvinced. Left-wing opposition parties argued that a process relying on constitutional shortcuts and horse-trading with the far-right National Rally cannot be described as a democratic mandate. The National Rally itself extracted policy concessions in exchange for conditional tolerance of the budget, an arrangement that opposition figures said revealed the plan to be less a coherent fiscal programme than a collection of tactical compromises. France&#x27;s High Council on Public Finances acknowledged that the 5 percent deficit target was achievable in principle, but identified risks that were, in its words, mostly unfavourable.</p><h3>An Economy Running Close to Empty</h3><p>The political turbulence surrounding the budget is unfolding against an economic backdrop that offers the government little cushion. The Bank of France cut its 2026 growth forecast to 0.2 percent from an earlier projection of 0.4 percent, and now expects expansion of only around 0.5 percent in 2027. A meaningful recovery, the central bank said, is not expected until 2028 or 2029. Those figures follow a third quarter in which French GDP contracted by 0.2 percent, after stagnation in the second quarter.</p><p>The government has pointed to resilient industrial sectors — notably aerospace and shipbuilding — as evidence that the economy retains capacity for growth. The Bank of France itself anticipated a modest fourth-quarter rebound supported partly by export activity in those industries. But critics, including trade unions and opposition parties, argued that selective export strength does not constitute a broad recovery and that most households experience the economy through the lens of job security, wage pressure and reduced public services rather than through aggregate industrial output.</p><p>For workers and families, the slowdown translates into a prolonged squeeze on purchasing power. Political uncertainty ahead of the presidential election adds a further deterrent to private investment and household spending, as businesses and consumers alike find reasons to delay decisions. The Bank of France has itself cited political uncertainty as a factor weighing on the recovery timetable, a rare acknowledgement from a central institution of how directly the parliamentary impasse is feeding into the economic outlook.</p><h3>A Difficult Feedback Loop, with European Stakes</h3><p>The interaction between fiscal ambition and economic weakness creates a feedback loop that neither the government nor its critics have yet resolved. Weak growth makes deficit reduction arithmetically harder, since lower output depresses tax revenues and can increase demands on public spending. Fiscal consolidation, in turn, risks dampening demand further, deepening public frustration and intensifying opposition pressure on a government that already lacks a stable parliamentary majority. The more the government relies on constitutional mechanisms to pass legislation, the harder it becomes to claim that its economic programme carries a durable political mandate.</p><p>The implications extend beyond France&#x27;s borders. As the eurozone&#x27;s second-largest economy and one of the bloc&#x27;s most prominent deficit cases, France&#x27;s fiscal trajectory matters for broader European stability. Prolonged stagnation and high borrowing costs in Paris complicate the European Central Bank&#x27;s task and unsettle financial markets that remain attentive to French sovereign spreads. European partners and institutions will be watching closely to see whether the 5 percent deficit target survives contact with actual growth data over the coming quarters.</p><p>The next pressure points are clear. Independent fiscal authorities will assess whether deficit projections remain credible as growth data accumulates. Trade unions have signalled readiness to mobilise against spending cuts perceived to target workers and pensioners. And with the presidential election on the horizon, any government capable of commanding a stable majority remains a theoretical prospect rather than an imminent reality. France has its budget. Whether it has the political and economic conditions to deliver on it is a separate, and far less settled, question.</p>",
+      "keywords": "France, budget, Article 49.3, deficit, fiscal policy, Bank of France, economic stagnation, GDP growth, National Rally, no-confidence vote, eurozone, parliamentary instability, public finances, austerity, political crisis",
+      "sources": "Bank of France growth and economic forecasts, 2025; French High Council on Public Finances, budget risk assessment; French National Assembly parliamentary record, Article 49.3 proceedings and no-confidence vote tallies; French government budget documentation for 2027; Reuters reporting on French parliamentary proceedings",
+      "pubDate": "2026-12-30",
+      "chartData": {
+        "values": [
+          0.2,
+          0.5,
+          5.4,
+          5.0
+        ],
+        "labels": [
+          "GDP Growth 2026 (%)",
+          "GDP Growth 2027 (%)",
+          "Deficit 2026 (% GDP)",
+          "Deficit Target 2027 (% GDP)"
+        ]
+      }
+    },
     {
       "id": "article-409bcc5",
       "title": "Germany's Defence Surge and Fragile Recovery Define a Nation at a Crossroads",
@@ -19290,6 +19316,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261230-france",
+      "title": "France Passes Budget Under Duress as Stagnation Clouds Fiscal Ambitions · 30 Dec",
+      "categories": [
+        "cat-8azgfhe"
+      ],
+      "duration": "8:52",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_30/France_Episode_2026_12_30.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 435,
+      "keywords": "France, budget, Article 49.3, deficit, fiscal policy, Bank of France, economic stagnation, GDP growth, National Rally, no-confidence vote, eurozone, parliamentary instability, public finances, austerity, political crisis",
+      "notes": "France's government has pushed through its 2027 budget after surviving fourteen no-confidence motions and bypassing the lower house using emergency constitutional powers, raising immediate questions about its fiscal credibility. The budget targets a reduction in the public deficit from 5.4 percent of GDP in 2026 to 5.0 percent in 2027, but independent auditors have flagged downside risks. Meanwhile, the Bank of France has cut its 2026 growth forecast to just 0.2 percent, warning that any meaningful recovery is unlikely before 2028 or 2029.",
+      "pubDate": "2026-12-30",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_30/France_Episode_2026_12_30.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_30/France_ShortIllustrated_2026_12_30.mp4"
+    },
     {
       "id": "episode-20261230-germany",
       "title": "Germany's Defence Surge and Fragile Recovery Define a Nation at a Crossroads · 30 Dec",
