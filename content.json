@@ -1,5 +1,5 @@
 {
-  "version": 1798611007156,
+  "version": 1798611636580,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,30 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-7121d5f",
+      "title": "Belgium's Coalition Collapse Lays Bare a Deepening Fiscal and Cost-of-Living Crisis",
+      "categories": [
+        "cat-d7jygr4"
+      ],
+      "excerpt": "Belgium's five-party Arizona coalition has fallen apart over its failure to agree on budget consolidation measures needed to contain a deficit that the National Bank projects could reach 6.4% of GDP by 2029. The breakdown exposes a fundamental disagreement over who should bear the cost of fiscal repair, against a backdrop of persistently high inflation and weak growth. The collapse leaves households facing prolonged political uncertainty at a moment when prices remain elevated and public services are under pressure.",
+      "body": "<h3>A Government Falls on the Fault Line of Fiscal Consolidation</h3><p>Belgium&#x27;s Arizona coalition, a five-party alliance assembled to navigate the country&#x27;s structural fiscal problems, has collapsed after failing to agree on the measures needed to close the 2027 budget gap. The breakdown is not merely a political inconvenience. It reflects a genuine and unresolved dispute over how to distribute the burden of adjustment among spending cuts, taxation, welfare reform and wage policy — choices with direct consequences for millions of households.</p><p>The numbers underpinning the urgency are not in dispute. Belgium&#x27;s National Bank projects the country&#x27;s deficit at 4.7% of GDP in 2026, rising to 5.1% in 2027 and potentially reaching 6.4% by 2029 in the absence of further consolidation. Public debt is on course to approach 117% of GDP. Centre-right parties within the coalition argued that postponing difficult decisions would erode market credibility, push up debt-servicing costs and narrow the room available for public investment in future years.</p><p>The immediate trigger was the resistance of Vooruit, the Flemish social-democratic party, to what it described as a socially unbalanced package. Vooruit argued that the proposed measures placed excessive pressure on purchasing power and healthcare access while doing too little to draw on the resources of wealthier households and corporate interests. Without agreement across the coalition, no politically viable path to the 2027 budget target could be found.</p><h3>Inflation Stays High as Growth Slows, Squeezing Households Further</h3><p>The political dispute is unfolding against an economic backdrop that offers little comfort to citizens already under financial pressure. Belgium is not in recession, but growth is modest and inflation is proving more persistent than many had anticipated. The National Bank expects the economy to expand by just 0.8% in 2026, with quarterly momentum slowing to 0.2% in the fourth quarter of the year. A gradual recovery to 1.2% growth by 2029 is projected, but that recovery depends on assumptions about investment and external demand that remain uncertain.</p><p>More immediately damaging to household budgets is the inflation outlook. The National Bank projects inflation averaging 3.7% in 2026, up from 3% in 2025, with the rate expected to reach 3.8% in 2027 and not to peak until early next year. The practical implication is that food, energy, rent and services are continuing to rise in price at a pace that outstrips the sense of relief many had anticipated. Even if inflation later eases as energy prices moderate, the elevated price level itself does not reverse; goods and services that became more expensive remain so.</p><p>Belgium&#x27;s system of automatic wage indexation offers workers partial protection against rising prices and is a central feature of the political dispute. Trade unions and Vooruit have defended indexation vigorously, arguing that weakening it would shift the burden of adjustment onto workers at precisely the moment when their purchasing power is already eroded. Centre-right parties and employer groups counter that automatic indexation raises labour costs, undermines competitiveness and feeds back into inflation — an argument that has long divided Belgian economic policy and shows no sign of resolution.</p><h3>Prolonged Uncertainty Raises the Cost of Delay</h3><p>The collapse of the coalition leaves Belgium facing two uncomfortable paths. If a new majority can be constructed from the existing parliamentary arithmetic, it will almost certainly require the same painful compromises that brought the Arizona coalition down. If early elections are called, the resulting legislature may be even more fragmented, with far-right and left-wing parties gaining ground at the expense of the centrist parties that have historically managed coalition governance.</p><p>Either scenario involves delay, and delay is not cost-free. Rising debt-servicing costs mean that fiscal consolidation deferred becomes fiscal consolidation that must eventually be deeper. The European Commission is monitoring Belgium&#x27;s public finances under the EU&#x27;s fiscal framework, and prolonged deviation from agreed consolidation paths risks formal procedures that would constrain future governments regardless of their political composition.</p><p>For citizens, the period of caretaker government and political bargaining that now follows offers few reassurances. Decisions on pension rules, public-sector employment, healthcare funding and benefit structures will remain suspended while parties negotiate. In an environment where households are already absorbing higher prices on stagnant real incomes, the absence of clear policy signals is itself a source of anxiety. The fundamental question — whether fiscal repair is achieved through restraint imposed on workers and public services or through measures targeting wealth and capital — remains entirely open, and is unlikely to be resolved quickly.</p>",
+      "keywords": "Belgium, Arizona coalition, fiscal consolidation, budget deficit, inflation, cost of living, Vooruit, wage indexation, GDP growth, public debt, European Commission, Belgian politics, coalition collapse",
+      "sources": "National Bank of Belgium fiscal and macroeconomic projections; Belgian coalition negotiation reporting; Vooruit party statements on budget negotiations; Belgian federal government fiscal framework documents",
+      "pubDate": "2026-12-30",
+      "chartData": {
+        "values": [
+          4.7,
+          5.1,
+          6.4
+        ],
+        "labels": [
+          "Deficit 2026 (% GDP)",
+          "Deficit 2027 (% GDP)",
+          "Deficit 2029 (% GDP)"
+        ]
+      }
+    },
     {
       "id": "article-3924114",
       "title": "France Passes Budget Under Duress as Stagnation Clouds Fiscal Ambitions",
@@ -19316,6 +19340,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261230-belgium",
+      "title": "Belgium's Coalition Collapse Lays Bare a Deepening Fiscal and Cost-of-Living… · 30 Dec",
+      "categories": [
+        "cat-d7jygr4"
+      ],
+      "duration": "8:53",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_30/Belgium_Episode_2026_12_30.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 436,
+      "keywords": "Belgium, Arizona coalition, fiscal consolidation, budget deficit, inflation, cost of living, Vooruit, wage indexation, GDP growth, public debt, European Commission, Belgian politics, coalition collapse",
+      "notes": "Belgium's five-party Arizona coalition has fallen apart over its failure to agree on budget consolidation measures needed to contain a deficit that the National Bank projects could reach 6.4% of GDP by 2029. The breakdown exposes a fundamental disagreement over who should bear the cost of fiscal repair, against a backdrop of persistently high inflation and weak growth. The collapse leaves households facing prolonged political uncertainty at a moment when prices remain elevated and public services are under pressure.",
+      "pubDate": "2026-12-30",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_30/Belgium_Episode_2026_12_30.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_30/Belgium_ShortIllustrated_2026_12_30.mp4"
+    },
     {
       "id": "episode-20261230-france",
       "title": "France Passes Budget Under Duress as Stagnation Clouds Fiscal Ambitions · 30 Dec",
