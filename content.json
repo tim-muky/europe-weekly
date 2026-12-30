@@ -1,5 +1,5 @@
 {
-  "version": 1798525246931,
+  "version": 1798610660850,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-409bcc5",
+      "title": "Germany's Defence Surge and Fragile Recovery Define a Nation at a Crossroads",
+      "categories": [
+        "cat-q3xena4"
+      ],
+      "excerpt": "Germany is simultaneously breaking arms export records and struggling to deliver economic relief to millions of citizens facing stagnant wages and persistent inflation. The Bundesbank forecasts 1.0 percent real GDP growth for 2026, but unemployment remains near three million and prices continue to rise. The tension between expanding military-industrial ambitions and unresolved domestic economic distress is shaping Germany's political moment.",
+      "body": "<h3>A Recovery That Many Cannot Feel</h3><p>Germany&#x27;s economy is growing again, but the expansion is too modest and too uneven to reassure the workers and households who bore the heaviest costs of recent years. The Bundesbank projects real GDP growth of 1.0 percent for 2026, a figure the government has cited as evidence that the country has passed its weakest point. Construction and skilled trades are showing incremental improvement, and inflation is no longer accelerating at the acute pace seen during the energy crisis.</p><p>Yet the same Bundesbank data that offers grounds for cautious optimism also projects inflation at 2.7 percent in 2026, rising to 3.2 percent in 2027, meaning the cost of living will continue to climb even as growth returns. Trade unions and employer associations have been quick to draw a distinction that government messaging tends to obscure: slower inflation is not falling inflation. Food, housing, energy and services remain significantly more expensive than they were before the crisis, and wages in many sectors have not kept pace.</p><p>The industrial picture is particularly sobering. Unemployment is expected to remain near three million as manufacturers continue cutting jobs, and corporate insolvencies have remained elevated. For workers in Germany&#x27;s automotive and heavy-industry heartlands, the more pressing question is not whether GDP will grow by one percent, but whether Germany&#x27;s industrial model can survive the simultaneous pressures of electrification, decarbonisation and intensified competition from Chinese producers. The honest verdict is that growth is returning, but household relief and industrial recovery are not yet secure.</p><h3>A Record Arms Surge Redefines Germany&#x27;s Global Role</h3><p>While the domestic economy struggles to generate confidence, Germany is undergoing a rapid and historically significant transformation in its defence and security posture. The government approved arms exports worth 20.71 billion euros through 3 December 2026, approximately 55 percent above the previous record of 13.4 billion euros set in 2024, according to preliminary approval data. Ukraine was the largest single recipient, with approvals worth 6.23 billion euros, while the overwhelming majority of the total was directed toward European, NATO-aligned and partner countries.</p><p>The government&#x27;s case rests on a straightforward security argument: Russia&#x27;s war in Ukraine and a deteriorating European security environment require Germany to provide weapons, rebuild defence capacity and fulfil its obligations to allies. Officials and security advocates argue that the composition of the exports — concentrated in Ukraine and within the Western alliance — demonstrates that the policy is about collective defence rather than unrestricted commercial expansion.</p><p>That interpretation is contested. Opposition figures, peace organisations and parts of the parliamentary left argue that an increase of this scale represents a fundamental transformation of Germany&#x27;s foreign policy that has not received adequate parliamentary scrutiny or ethical review. The Left party&#x27;s parliamentary questioning, which helped surface the preliminary figures, reflects a broader demand for transparency over which destinations received approvals and on what grounds. The numbers themselves are well-supported by official data, but the political and ethical debate over what they mean for Germany&#x27;s international role is far from settled.</p><h3>Security Spending and Social Needs on a Collision Course</h3><p>The collision between Germany&#x27;s security ambitions and its domestic economic pressures is becoming one of the defining political debates of the period. Defence spending has the potential to support jobs, sustain production capacity and generate technological investment, particularly as Berlin and Paris deepen defence-industrial cooperation and European governments accelerate joint procurement. If managed carefully, an expanded military-industrial base could contribute to the kind of industrial revival that the automotive and manufacturing sectors urgently need.</p><p>However, there is a credible counter-argument that many citizens will experience defence expansion primarily as a fiscal burden rather than an economic opportunity. Higher defence allocations must compete with social programmes, infrastructure renewal and climate investment in a budget environment that offers little room for manoeuvre. For households already navigating elevated prices and job insecurity, the political question is whether a government asking for sacrifice on living standards can simultaneously justify record arms approvals.</p><p>At the European level, Germany&#x27;s shift carries consequences that extend well beyond Berlin. As the EU&#x27;s largest economy, Germany&#x27;s prolonged industrial weakness would affect suppliers, investors and fiscal debates across the bloc. Its emergence as a leading arms exporter and defence actor could accelerate European strategic autonomy and reshape joint procurement frameworks, but it also makes Germany more directly accountable for the consequences of European arms policy. The key question for the months ahead is whether Berlin can sustain public support for a security-first agenda while delivering the tangible economic improvements that millions of citizens are still waiting to see.</p>",
+      "keywords": "Germany, economy, GDP, Bundesbank, inflation, unemployment, arms exports, defence spending, Ukraine, NATO, European security, industrial policy, European Union, fiscal policy, strategic autonomy",
+      "sources": "Bundesbank economic forecast, 2026 projections for GDP and inflation [1]; German Federal Government preliminary arms export approval data, cited in parliamentary questioning by the Left party, as of 3 December 2026 [2]; German labour market data and manufacturing employment reporting [3]; Previous German arms export record figures, 2024 [4]",
+      "pubDate": "2026-12-30",
+      "chartData": {
+        "values": [
+          20.71,
+          13.4
+        ],
+        "labels": [
+          "Arms Exports 2026 (to Dec)",
+          "Arms Exports 2024 (Record)"
+        ]
+      }
+    },
     {
       "id": "article-61276cc",
       "title": "Greece's Recovery Narrative Collides With Household Reality as Election Clouds Gather",
@@ -19268,6 +19290,22 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261230-germany",
+      "title": "Germany's Defence Surge and Fragile Recovery Define a Nation at a Crossroads · 30 Dec",
+      "categories": [
+        "cat-q3xena4"
+      ],
+      "duration": "8:10",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_30/Germany_Episode_2026_12_30.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 434,
+      "keywords": "Germany, economy, GDP, Bundesbank, inflation, unemployment, arms exports, defence spending, Ukraine, NATO, European security, industrial policy, European Union, fiscal policy, strategic autonomy",
+      "notes": "Germany is simultaneously breaking arms export records and struggling to deliver economic relief to millions of citizens facing stagnant wages and persistent inflation. The Bundesbank forecasts 1.0 percent real GDP growth for 2026, but unemployment remains near three million and prices continue to rise. The tension between expanding military-industrial ambitions and unresolved domestic economic distress is shaping Germany's political moment.",
+      "pubDate": "2026-12-30",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_30/Germany_Episode_2026_12_30.txt"
+    },
     {
       "id": "episode-20261229-greece",
       "title": "Greece's Recovery Narrative Collides With Household Reality · 29 Dec",
