@@ -1,5 +1,5 @@
 {
-  "version": 1798611636580,
+  "version": 1798611887169,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-ad6695e",
+      "title": "Dutch Growth Figures Mask Deep Anxiety Over Healthcare and Household Costs",
+      "categories": [
+        "cat-hwc886m"
+      ],
+      "excerpt": "The Netherlands recorded solid economic growth in the third quarter of 2026, yet a widening public deficit, persistent inflation and negative consumer confidence are fuelling a sharper political fight over who pays for an ageing society. The government of Prime Minister Rob Jetten argues that spending restraint and efficiency reforms are unavoidable, while opposition parties and trade unions contend that the burden is being shifted onto ordinary households. The Dutch dilemma is increasingly a template for broader questions facing wealthy European states: how to fund welfare, defence and investment simultaneously without eroding living standards.",
+      "body": "<h3>A Growing Economy With a Deteriorating Balance Sheet</h3><p>The Dutch economy expanded by 0.7% in the third quarter of 2026, an upward revision from an earlier estimate published by Statistics Netherlands. For the Jetten government, the figure offers a welcome headline: growth is positive, employment remains resilient and the economy has demonstrated the capacity to weather external pressures. The government argues that encouraging private investment, including in technology and artificial intelligence, creates tax revenues and is ultimately more sustainable than raising levies on business.</p><p>The balance sheet, however, tells a more complicated story. The Netherlands recorded a public-spending deficit of 15 billion euros in the first three quarters of 2026, according to national data. Eurostat&#x27;s comparable measure put the general-government deficit at 1.6% of GDP in 2025, and the European Commission is forecasting that figure to reach 2.5% in 2026, a deterioration that places the Netherlands closer to the threshold that Brussels monitors with concern. The government itself has warned that healthcare and social-security spending are growing faster than public finances can sustain, framing the challenge as structural rather than cyclical.</p><p>That framing has immediate consequences. The Netherlands is simultaneously expected to increase defence spending toward NATO commitments, absorb the fiscal costs of an ageing population and maintain investment in infrastructure and the green transition. The question of which obligation yields is no longer theoretical; it is now the central axis of Dutch domestic politics.</p><h3>Healthcare in the Crosshairs, With Households in the Line of Fire</h3><p>Healthcare is the most politically sensitive front in the fiscal debate. Spending pressures in the sector are driven by a combination of staffing shortages, rising wages, demographic ageing and increased demand, factors that opposition parties argue the government cannot resolve through spending restraint alone. Unions have been vocal in warning that public-sector workers, many of whom are already stretched, cannot be expected to absorb further adjustment through wage moderation or heavier workloads.</p><p>The government&#x27;s preferred mix — spending restraint, efficiency reforms and growth — is disputed on both political and analytical grounds. Opposition parties argue that what is being presented as an economic necessity is in fact a political choice. Raising co-payments, tightening eligibility criteria or reducing access to care would, critics say, transfer costs directly onto patients, carers and lower-income households who are already navigating a high-cost environment. The practical stakes for citizens include waiting times, insurance premiums and the future retirement age.</p><p>The fiscal data broadly support the government&#x27;s diagnosis of pressure, but they do not validate its preferred remedies. The 15-billion-euro deficit figure covers the first three quarters of the year as a cash measure, while Eurostat&#x27;s deficit is expressed as a share of GDP; the two should not be conflated. What the evidence does establish is that the Netherlands faces genuine and worsening fiscal constraints, leaving significant room for political disagreement over the distribution of their consequences.</p><h3>Inflation and Confidence Signal a Disconnect Between Data and Daily Life</h3><p>For many Dutch households, the GDP revision offers little comfort. Inflation stood at 3.4% in November 2026, meaning that prices were still rising, even if more slowly than at the recent peak. Consumer confidence remained in negative territory, suggesting that families are not experiencing the economy as one in recovery. Rent, food, energy and insurance costs have all risen materially in recent years, and the cumulative effect on purchasing power has not been reversed by a single quarter of solid growth.</p><p>This gap between macroeconomic indicators and lived experience is not unique to the Netherlands, but the Dutch case illustrates it sharply. A household can reside in a technically growing economy while simultaneously finding healthcare less accessible, public services under greater strain and its savings eroded by sustained inflation. Trade unions are pressing for wage growth that keeps pace with prices, while critics of large industrial development projects question whether the costs of energy, land and infrastructure are being shared equitably.</p><p>Looking ahead, the political pressure on the Jetten government is likely to intensify as budget negotiations continue and the European Commission&#x27;s spring fiscal assessments approach. The projected deficit of 2.5% of GDP for 2026 is not yet a breach of EU fiscal rules, but the trajectory is moving in the wrong direction at a moment when Brussels is tightening its oversight of member-state finances under the revised Stability and Growth Pact. For the Netherlands, the next phase of debate will not be about whether fiscal adjustment is necessary but about which households, sectors and services will bear its weight — a question that is proving far harder to answer than the growth figures alone would suggest.</p>",
+      "keywords": "Netherlands, Dutch economy, fiscal deficit, healthcare spending, Rob Jetten, GDP growth, inflation, consumer confidence, European Commission, Eurostat, public services, welfare, ageing population, EU fiscal rules",
+      "sources": "CBS (Statistics Netherlands), Q3 2026 GDP estimate and revision; Eurostat, general-government deficit data, 2025; European Commission, fiscal forecast for the Netherlands, 2026; CBS / Dutch national statistics, public-spending deficit for first three quarters of 2026; CBS, consumer confidence and inflation data, November 2026",
+      "pubDate": "2026-12-30",
+      "chartData": {
+        "values": [
+          1.6,
+          2.5
+        ],
+        "labels": [
+          "Dutch Deficit 2025 (% GDP)",
+          "Dutch Deficit Forecast 2026 (% GDP)"
+        ]
+      }
+    },
     {
       "id": "article-7121d5f",
       "title": "Belgium's Coalition Collapse Lays Bare a Deepening Fiscal and Cost-of-Living Crisis",
@@ -19340,6 +19362,22 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261230-netherlands",
+      "title": "Netherlands: Dutch Growth Figures Mask Deep Anxiety Over Healthcare and Household Costs · 30 Dec",
+      "categories": [
+        "cat-hwc886m"
+      ],
+      "duration": "8:22",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_30/Netherlands_Episode_2026_12_30.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 437,
+      "keywords": "Netherlands, Dutch economy, fiscal deficit, healthcare spending, Rob Jetten, GDP growth, inflation, consumer confidence, European Commission, Eurostat, public services, welfare, ageing population, EU fiscal rules",
+      "notes": "The Netherlands recorded solid economic growth in the third quarter of 2026, yet a widening public deficit, persistent inflation and negative consumer confidence are fuelling a sharper political fight over who pays for an ageing society. The government of Prime Minister Rob Jetten argues that spending restraint and efficiency reforms are unavoidable, while opposition parties and trade unions contend that the burden is being shifted onto ordinary households. The Dutch dilemma is increasingly a template for broader questions facing wealthy European states: how to fund welfare, defence and investment simultaneously without eroding living standards.",
+      "pubDate": "2026-12-30",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_30/Netherlands_Episode_2026_12_30.txt"
+    },
     {
       "id": "episode-20261230-belgium",
       "title": "Belgium's Coalition Collapse Lays Bare a Deepening Fiscal and Cost-of-Living… · 30 Dec",
