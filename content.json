@@ -1,5 +1,5 @@
 {
-  "version": 1798611887169,
+  "version": 1798697268957,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,32 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-eaa7710",
+      "title": "Bulgaria Faces Twin Squeeze as Inflation Persists and Deficit Pressures Mount",
+      "categories": [
+        "cat-5zyoo2c"
+      ],
+      "excerpt": "Bulgaria's economy is caught between stubbornly high consumer prices and a fiscal deficit that remains well above European Union limits, undermining government claims of stabilisation. Business confidence weakened at the end of 2026, while EU institutions have concluded that Sofia has yet to bring its public finances under effective control. The country faces a difficult balancing act as it attempts to satisfy Brussels without deepening the cost-of-living burden on households already stretched by years of price increases.",
+      "body": "<h3>Prices Keep Rising as Business Mood Sours</h3><p>Bulgaria&#x27;s annual consumer price inflation stood at 5.9% in November 2026, following rates of 6.8% in April and 6.9% in May, according to official data. The figures confirm that while price growth has eased from its peak, it has not been defeated. For ordinary households, the distinction between high inflation and very high inflation offers little comfort when rent, food and utility bills continue to climb month after month.</p><p>The mood among businesses reflects that pressure. Bulgaria&#x27;s overall business-climate indicator fell 1.3 percentage points in December 2026 to 11.6%, with services and construction registering the sharpest declines. Industrial confidence bucked the trend, rising 1.2 points, but the broader direction was negative. Trade unions have argued that wage growth, while nominally strong, has not kept pace with cumulative price increases, eroding the real purchasing power of workers across the economy.</p><p>The government has pointed to projections from the European Commission forecasting GDP growth of 2.7% in 2026 and 2.1% in 2027 as evidence that the economy retains underlying resilience. That argument has limited reach on the ground. Growth figures do not translate easily into household budgets, and the gap between macroeconomic indicators and daily financial experience has become a source of political friction. The more accurate picture, supported by the data, is one of continuing expansion alongside a cost-of-living squeeze that shows no sign of abating quickly.</p><h3>Deficit Gap Widens the Distance Between Sofia and Brussels</h3><p>Bulgaria&#x27;s fiscal position has become a source of open tension with the European Union. The government&#x27;s 2027 budget set a cash deficit of 3.5% of GDP and projected public debt at 31.4% of GDP, equivalent to roughly 44.3 billion euros. Officials have argued that this trajectory is manageable and that debt remains far below the EU treaty ceiling of 60% of GDP, a point the European Commission has acknowledged.</p><p>Critics within Bulgaria and in Brussels have focused on a different number. The deficit as measured under Eurostat reporting methodology was projected at 4.2% of GDP, above the cash figure the government prefers to cite. The European Commission went further, forecasting a deficit of 5% of GDP for 2026 narrowing to 4% in 2027, with public debt projected to rise to 35% of GDP in 2027 and 37.7% by 2028. The EU Council concluded that Bulgaria had not taken effective action to correct its excessive deficit and had failed to contain expenditure growth adequately.</p><p>Opposition parties and business groups have seized on the disparity between the government&#x27;s headline figures and the Eurostat-based projections to argue that the fiscal correction is incomplete and potentially deceptive. The government responds that the debt ratio remains low by European standards and that a gradual adjustment path is preferable to sharp austerity. Both sides have a partial case. Bulgaria is not facing an immediate debt sustainability crisis, but its annual deficit remains persistently above the EU&#x27;s 3% threshold, and the trajectory points upward rather than toward rapid correction. Claims of fiscal stabilisation are, on the available evidence, premature.</p><h3>Outlook: Brussels Deadline Looms Over Fragile Recovery</h3><p>The coming months will test whether the government can deliver a credible deficit reduction without triggering a sharper political backlash from unions and public-sector workers already under wage pressure. If Brussels determines that Bulgaria&#x27;s adjustment path remains insufficient, it could face stricter conditionality under EU fiscal rules, narrowing the government&#x27;s room for manoeuvre on spending.</p><p>For citizens, the consequences of that confrontation are concrete. Fiscal restraint translates into slower growth in public-sector pay, tighter investment budgets for hospitals and infrastructure, and the latent risk of future tax increases if borrowing costs rise as debt accumulates. The public mood, characterised less by acute crisis than by sustained frustration, may prove difficult to manage if official messaging continues to diverge from lived experience.</p><p>Bulgaria&#x27;s situation also carries a broader European significance. The country represents a case study in how a relatively low-debt member state can still find itself in conflict with EU fiscal rules through persistent annual deficits. As the EU&#x27;s revised fiscal framework continues to be tested across member states, Sofia&#x27;s path through its excessive deficit procedure will be watched as a signal of how firmly Brussels intends to enforce its rules in the run-up to further euro area enlargement discussions. The next budget review cycle and any formal Commission recommendation will be critical milestones to watch in the first half of 2027.</p>",
+      "keywords": "Bulgaria, inflation, cost of living, fiscal deficit, EU fiscal rules, business confidence, GDP growth, excessive deficit procedure, European Commission, public debt, euro area, wages, austerity",
+      "sources": "Bulgarian National Statistical Institute, CPI data November 2026; Bulgarian National Statistical Institute, Business Climate Indicator December 2026; Bulgarian Ministry of Finance, 2027 Budget Proposal; European Commission, Autumn 2026 Economic Forecast; EU Council, Excessive Deficit Procedure Assessment for Bulgaria",
+      "pubDate": "2026-12-31",
+      "chartData": {
+        "values": [
+          5.9,
+          2.7,
+          4.2,
+          31.4
+        ],
+        "labels": [
+          "CPI Inflation Nov 2026 (%)",
+          "GDP Growth Forecast 2026 (%)",
+          "Eurostat Deficit Projection (% GDP)",
+          "Public Debt Projection (% GDP)"
+        ]
+      }
+    },
     {
       "id": "article-ad6695e",
       "title": "Dutch Growth Figures Mask Deep Anxiety Over Healthcare and Household Costs",
@@ -19362,6 +19388,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261231-bulgaria",
+      "title": "Bulgaria Faces Twin Squeeze as Inflation Persists and Deficit Pressures Mount · 31 Dec",
+      "categories": [
+        "cat-5zyoo2c"
+      ],
+      "duration": "8:37",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_31/Bulgaria_Episode_2026_12_31.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 438,
+      "keywords": "Bulgaria, inflation, cost of living, fiscal deficit, EU fiscal rules, business confidence, GDP growth, excessive deficit procedure, European Commission, public debt, euro area, wages, austerity",
+      "notes": "Bulgaria's economy is caught between stubbornly high consumer prices and a fiscal deficit that remains well above European Union limits, undermining government claims of stabilisation. Business confidence weakened at the end of 2026, while EU institutions have concluded that Sofia has yet to bring its public finances under effective control. The country faces a difficult balancing act as it attempts to satisfy Brussels without deepening the cost-of-living burden on households already stretched by years of price increases.",
+      "pubDate": "2026-12-31",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_31/Bulgaria_Episode_2026_12_31.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_31/Bulgaria_ShortIllustrated_2026_12_31.mp4"
+    },
     {
       "id": "episode-20261230-netherlands",
       "title": "Netherlands: Dutch Growth Figures Mask Deep Anxiety Over Healthcare and Household Costs · 30 Dec",
