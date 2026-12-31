@@ -1,5 +1,5 @@
 {
-  "version": 1798697268957,
+  "version": 1798697507549,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-72de1d3",
+      "title": "Slovenia's Referendum Defeat Lays Bare the Fault Lines Between Growth and Social Consent",
+      "categories": [
+        "cat-d8v8u9s"
+      ],
+      "excerpt": "Slovenian voters rejected the government's development and emergency-measures package by a wide margin on 6 December, dealing a significant blow to Prime Minister Janez Janša's reform agenda. The result exposes a tension familiar across the European Union: how to pursue structural economic change while retaining public trust that the costs and benefits will be distributed fairly. Moderate inflation and steady growth have done little to ease that credibility gap.",
+      "body": "<h3>A Government Loses the Argument, Not Just the Vote</h3><p>The defeat was unambiguous. With roughly 59% of voters rejecting the government&#x27;s broad development and emergency-measures package against 41% in favour, Prime Minister Janez Janša faced one of the most direct rebukes of his reform programme to date. Turnout hovered in the high-40% range, suggesting the result carried enough democratic weight to make dismissal difficult.</p><p>Janša framed the outcome as a setback for Slovenia&#x27;s competitiveness ambitions rather than a verdict on the need for reform itself. The package, which bundled tax, competitiveness and healthcare measures under a pro-growth rationale, was presented by the government as a necessary response to a moderating but still resilient economy that risked losing momentum without structural change.</p><p>Yet the scale of the rejection points to something deeper than technical disagreement over policy design. Trade unions and opposition parties ran an effective campaign centred on the argument that the measures would concentrate gains among wealthier households and businesses while placing greater pressure on public services, particularly healthcare. Public-sector union leader Branimir Štrukelj described the result as a collective defence of social protection, a framing that resonated far beyond traditional union constituencies.</p><h3>Inflation Is Falling, but Prices Are Not</h3><p>Alongside the political setback, the government faces a persistent economic communication problem. Slovenia ended 2026 with annual inflation at 2.6%, a figure officials have cited as evidence of stabilisation and resilience. The Bank of Slovenia&#x27;s projections pointed toward a gradual easing over the medium term, and broader indicators showed the economy still expanding at a pace ahead of the euro-area average earlier in the year.</p><p>The difficulty is that disinflation and affordability are not the same thing. Average annual inflation for 2026 stood at 3.1%, and service prices rose by 3.7%, a category that encompasses rent, healthcare visits, transport and education — costs that are difficult for households to avoid or defer. Monthly prices did fall by 0.8% in December, offering a marginal reprieve, but accumulated price increases over the past two years have not reversed.</p><p>Opposition parties and trade unions are on firm ground when they argue that a household spending heavily on services, food and energy may be experiencing an effective cost-of-living increase well above the national headline figure. The Bank of Slovenia&#x27;s own forecasts suggest inflation will remain above 2% in the years ahead, meaning the burden does not lift quickly. Official indicators may look relatively healthy; household perceptions are another matter entirely.</p><h3>Policy Paralysis or a New Reform Path?</h3><p>The dual pressure of a referendum defeat and persistent living-cost anxiety creates a credibility problem that neither dismissing the vote nor doubling down on the original package can resolve. Slovenia&#x27;s structural challenges — ageing demographics, healthcare financing, energy transition costs and productivity gaps — do not disappear because voters rejected one proposed solution to them.</p><p>The risk now is a form of political deadlock in which the government lacks the mandate to push through unpopular structural reforms, while the opposition and trade unions have demonstrated the power to block measures without offering a fully costed alternative programme. That dynamic is not unique to Slovenia. Across the European Union, governments pursuing fiscal consolidation, green-transition investment and competitiveness reforms are encountering similar resistance from electorates that feel the costs of adjustment disproportionately.</p><p>The next test for Ljubljana will be whether the government can return with a revised package that separates the genuinely contested distributional elements from the structural reforms with broader cross-party support. Absent that, Slovenia faces the prospect of arriving at the next electoral cycle with its reform agenda stalled, its fiscal position under incremental pressure and a public mood that is simultaneously resistant to change and frustrated by the status quo. The referendum has clarified the problem; it has not provided the answer.</p>",
+      "keywords": "Slovenia, referendum, Janez Janša, economic reform, inflation, cost of living, trade unions, EU competitiveness, welfare state, healthcare, disinflation, social consent, structural reform",
+      "sources": "Slovenian government referendum result statements, 6 December; Trade union campaign statements, Branimir Štrukelj, public-sector union federation; Statistical Office of the Republic of Slovenia, consumer price data, December 2026; Bank of Slovenia inflation projections, 2026–2027; Prime Minister Janez Janša post-referendum press conference remarks",
+      "pubDate": "2026-12-31",
+      "chartData": {
+        "values": [
+          59.0,
+          41.0
+        ],
+        "labels": [
+          "Against reform package",
+          "In favour of reform package"
+        ]
+      }
+    },
     {
       "id": "article-eaa7710",
       "title": "Bulgaria Faces Twin Squeeze as Inflation Persists and Deficit Pressures Mount",
@@ -19388,6 +19410,22 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261231-slovenia",
+      "title": "Slovenia's Referendum Defeat Lays Bare the Fault Lines Between Growth and… · 31 Dec",
+      "categories": [
+        "cat-d8v8u9s"
+      ],
+      "duration": "8:08",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_31/Slovenia_Episode_2026_12_31.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 439,
+      "keywords": "Slovenia, referendum, Janez Janša, economic reform, inflation, cost of living, trade unions, EU competitiveness, welfare state, healthcare, disinflation, social consent, structural reform",
+      "notes": "Slovenian voters rejected the government's development and emergency-measures package by a wide margin on 6 December, dealing a significant blow to Prime Minister Janez Janša's reform agenda. The result exposes a tension familiar across the European Union: how to pursue structural economic change while retaining public trust that the costs and benefits will be distributed fairly. Moderate inflation and steady growth have done little to ease that credibility gap.",
+      "pubDate": "2026-12-31",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_31/Slovenia_Episode_2026_12_31.txt"
+    },
     {
       "id": "episode-20261231-bulgaria",
       "title": "Bulgaria Faces Twin Squeeze as Inflation Persists and Deficit Pressures Mount · 31 Dec",
