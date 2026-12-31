@@ -1,5 +1,5 @@
 {
-  "version": 1798697899126,
+  "version": 1798698127146,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,32 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-5215749",
+      "title": "Croatia's Paper-Thin Majority and Record Budget Put Plenković's Government to the Test",
+      "categories": [
+        "cat-kbuqz4q"
+      ],
+      "excerpt": "Prime Minister Andrej Plenković has rebuilt his parliamentary coalition with just one seat to spare, while steering through parliament a 2027 budget projecting record expenditure of 41.5 billion euros. The dual challenge of political survival and economic credibility will define Croatia's near-term stability inside the eurozone. For citizens and EU partners alike, the question is whether a government held together by constant negotiation can deliver on promises that matter at the household level.",
+      "body": "<h3>A Coalition Rebuilt on the Narrowest of Margins</h3><p>When the Homeland Movement walked out of Croatia&#x27;s governing coalition, it left Prime Minister Andrej Plenković scrambling to hold power in a 151-seat parliament. He succeeded, assembling a bloc of 77 MPs — exactly one vote above the 76 required for a majority. The arrangement is legal, but it is also a standing invitation to instability.</p><p>The coalition collapse was more than a numerical reshuffling. At its heart lay a dispute over a memorial for the Zec family, a Serb family murdered during the 1991 war. The row exposed unresolved tensions over minority rights, historical memory and the political reach of Croatia&#x27;s nationalist right — fault lines that cannot be papered over by a parliamentary arithmetic exercise. The opposition has argued that any government navigating such ideological terrain on a one-seat buffer is governing in name more than in practice.</p><p>Plenković has pushed back firmly, arguing that the new arrangement provides, in his words, a stable government capable of continuing its programme for citizens and the economy. That claim received qualified support when parliament passed the 2027 budget with 82 votes, drawing in several independent and opposition MPs beyond the formal coalition bloc. The first broader test of the majority&#x27;s durability is expected when parliament reconvenes on 18 January.</p><h3>A Record Budget Anchored to a Growth Story That Not All Households Feel</h3><p>The 2027 budget approved by parliament projects revenue of 37.3 billion euros against expenditure of 41.5 billion euros, producing a planned deficit of 4.18 billion euros. The government has anchored the document to a forecast of real GDP growth of 2.1 percent in 2027 and to the broader trajectory of an economy whose nominal output is expected to surpass 100 billion euros. A recent credit-rating upgrade has added institutional weight to that narrative, and the OECD projects continued, if moderating, growth.</p><p>Opposition MPs challenged both the scale of spending and its distributional logic during the parliamentary debate. Their central argument was that rising expenditure could intensify inflationary pressure and reduce the government&#x27;s room to respond to any future economic deterioration. That is a reasonable concern: a wider deficit in a period of moderating but still-elevated prices leaves less fiscal buffer than headline growth figures might suggest. The government&#x27;s inflation claims, meanwhile, cannot be independently verified from available data, and even a falling annual rate does not return prices to their pre-shock baseline — a distinction that matters enormously to households managing rent, food and energy bills.</p><p>The deeper problem is distributional. Croatia&#x27;s improved macroeconomic position — stronger credit ratings, rising GDP, sustained eurozone membership — does not automatically translate into better household finances. High rents, low entry-level wages and persistent cost-of-living pressures can coexist with strong national accounts. The budget&#x27;s growth and creditworthiness credentials are broadly supported by the evidence; the claim that purchasing power has improved proportionally is not.</p><h3>Wider Stakes: What Croatia&#x27;s Fragility Signals for the EU</h3><p>Croatia&#x27;s predicament is not purely a domestic affair. As a eurozone member implementing substantial EU-funded investment programmes and managing a frontline role in migration and security policy, the country&#x27;s political stability has practical consequences for Brussels. A government that must negotiate each vote individually risks slowing the legislative throughput on which those programmes depend. Coalition arithmetic, in this context, is also EU project-management arithmetic.</p><p>The budget question carries a broader resonance across Europe. Croatia illustrates with particular clarity a pattern visible in several member states: strong headline growth coexisting with weak feelings of economic security at the household level. That gap between national accounts and lived experience is precisely where public trust in governments — and in European institutions — tends to erode. If Plenković&#x27;s government cannot demonstrate that its economic success story reaches wages, housing and public services, the political cost could materialise well before the next scheduled election.</p><p>The coming weeks will serve as an early indicator. The 18 January parliamentary session will reveal whether the 82 votes that passed the budget represented a durable coalition of convenience or a one-off alignment. Meanwhile, the government faces the harder task of showing that a 100-billion-euro economy is an economy that ordinary Croatians can feel. Those two tests — political and economic — are, in practice, inseparable.</p>",
+      "keywords": "Croatia, Andrej Plenković, coalition government, parliamentary majority, 2027 budget, GDP growth, eurozone, EU funding, cost of living, Homeland Movement, Zec family memorial, fiscal deficit, credit rating, political stability, minority rights",
+      "sources": "Croatian Parliament official budget vote records, session of January 2025; Prime Minister Plenković public statements on coalition formation; OECD economic outlook for Croatia; Croatian government 2027 budget documentation; Croatian sovereign credit-rating agency assessment",
+      "pubDate": "2026-12-31",
+      "chartData": {
+        "values": [
+          37.3,
+          41.5,
+          4.18,
+          2.1
+        ],
+        "labels": [
+          "Revenue (€bn)",
+          "Expenditure (€bn)",
+          "Deficit (€bn)",
+          "GDP Growth Forecast (%)"
+        ]
+      }
+    },
     {
       "id": "article-a0ed842",
       "title": "Romania's Budget Gamble: Fiscal Discipline Meets Fragile Growth and Fading Confidence",
@@ -19436,6 +19462,22 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20261231-croatia",
+      "title": "Croatia's Paper-Thin Majority and Record Budget Put Plenković's Government to… · 31 Dec",
+      "categories": [
+        "cat-kbuqz4q"
+      ],
+      "duration": "8:35",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_31/Croatia_Episode_2026_12_31.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 441,
+      "keywords": "Croatia, Andrej Plenković, coalition government, parliamentary majority, 2027 budget, GDP growth, eurozone, EU funding, cost of living, Homeland Movement, Zec family memorial, fiscal deficit, credit rating, political stability, minority rights",
+      "notes": "Prime Minister Andrej Plenković has rebuilt his parliamentary coalition with just one seat to spare, while steering through parliament a 2027 budget projecting record expenditure of 41.5 billion euros. The dual challenge of political survival and economic credibility will define Croatia's near-term stability inside the eurozone. For citizens and EU partners alike, the question is whether a government held together by constant negotiation can deliver on promises that matter at the household level.",
+      "pubDate": "2026-12-31",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2026_12_31/Croatia_Episode_2026_12_31.txt"
+    },
     {
       "id": "episode-20261231-romania",
       "title": "Romania's Budget Gamble: Fiscal Discipline Meets Fragile Growth and Fading… · 31 Dec",
