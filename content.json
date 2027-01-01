@@ -1,5 +1,5 @@
 {
-  "version": 1798783690702,
+  "version": 1798783960698,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,32 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-ba401c5",
+      "title": "Slovakia's Russian Energy Gamble Meets a Weakening Economy",
+      "categories": [
+        "cat-lqlzgi3"
+      ],
+      "excerpt": "Prime Minister Robert Fico's insistence on preserving Slovak reliance on Russian gas is colliding with a sluggish economic outlook and persistent inflation that is squeezing household budgets. With the European Union pressing ahead on a phaseout of Russian energy supplies, Bratislava faces mounting pressure on two fronts: its diplomatic alignment and its domestic finances. The intersection of these pressures is shaping into one of the defining tests of Slovakia's place within the bloc.",
+      "body": "<h3>Fico Holds the Line on Russian Gas as EU Pushes for Phaseout</h3><p>Slovak Prime Minister Robert Fico is refusing to fall in line with the European Union&#x27;s drive to eliminate dependence on Russian energy, framing his government&#x27;s position as a matter of national sovereignty and consumer protection. Slovakia continues to receive Russian gas through the TurkStream pipeline and Russian oil through the Druzhba pipeline, making it one of the most exposed EU member states to Moscow&#x27;s energy infrastructure. Fico has argued that a rapid phaseout would raise prices, risk supply shortages, and impose adjustment costs on Slovak households and industry that Brussels has not adequately accounted for.</p><p>The government&#x27;s position is not without empirical grounding in the short term. Russian gas accounted for around 45 percent of Slovak consumption between January and October 2026, according to cited estimates, and imports reportedly rose by 40 percent during that period. Those figures confirm a genuine and deepening reliance on a single politically hostile supplier, which lends credibility to government warnings about the costs of abrupt transition. What the data do not establish, however, is that the EU phaseout would inevitably produce an energy crisis: dependence is documented, but unavoidable shortages are not.</p><p>Fico has also defended direct diplomatic engagement with Moscow as practical rather than ideological, describing it as a channel to protect supply contracts and explore paths toward ending the war in Ukraine. Opposition parties reject that framing. Critics argue that the prime minister has delivered no verifiable concessions or security guarantees from his Moscow contacts, and that maintaining dependence on one geopolitically hostile supplier exposes Slovakia to coercion and diplomatic isolation rather than shielding it from risk. The stronger long-term security argument, they contend, lies in diversification rather than preservation of existing supply routes.</p><h3>Weak Growth and Persistent Inflation Narrow the Government&#x27;s Room for Error</h3><p>The political stakes of Fico&#x27;s energy strategy are sharpened by Slovakia&#x27;s difficult domestic economic conditions. The National Bank of Slovakia has cut its growth forecast to 0.7 percent for 2026 and 1.6 percent for 2027, signalling a sluggish recovery that offers little cushion for policy missteps. Inflation, meanwhile, is projected at 3.4 percent in 2026 and 3.1 percent in 2027, according to the central bank&#x27;s forecasts. Price pressures have not disappeared; they are merely rising more slowly than at their recent peak.</p><p>The government has attempted to present a policy mix that combines fiscal consolidation with selective relief. Plans to raise teachers&#x27; salaries and to reduce electricity system-operation fees from 2027 are intended to signal that austerity does not mean across-the-board cuts to public services or household budgets. The opposition disputes whether these goals are compatible. Critics argue that the government is trying to reconcile deficit reduction, new spending commitments, and social support simultaneously, and that the resulting fiscal arithmetic risks undermining market confidence without delivering meaningful improvements in living standards.</p><p>For ordinary Slovak citizens, the critical distinction is between falling inflation and falling prices. Even as the rate of increase moderates, prices remain permanently higher than they were before the inflationary surge unless actual deflation occurs, which the forecasts do not project. Stagnant employment and weak growth also limit the pace at which wages can recover lost real purchasing power. Public-sector workers and teachers may welcome announced salary increases while remaining anxious about whether future spending rounds or tax adjustments will claw back any gains.</p><h3>Two Crises, One Pressure Point: What Comes Next for Bratislava and Brussels</h3><p>The energy dispute and the economic squeeze are not separate stories. Fico frames continued Russian imports as protection against price spikes, but the same economic outlook that makes high energy prices politically dangerous also limits the government&#x27;s capacity to absorb the costs of any supply disruption or diplomatic rupture with EU partners. If the Moscow relationship were to deteriorate, or if the EU moved toward binding measures rather than voluntary phase-out targets, Slovakia would have limited fiscal space to cushion the adjustment.</p><p>For the European Union, Slovakia&#x27;s position complicates the construction of a unified energy and sanctions policy at a moment when bloc-wide solidarity is already under pressure. Decisions on Russian energy imports touch on questions of unanimity that can be blocked by a single member state, giving Bratislava leverage but also raising the reputational and institutional costs of continued non-alignment. EU officials will be watching closely whether Bratislava treats ongoing discussions as a negotiation over transition timelines or as a fundamental objection to the phaseout itself.</p><p>The coming months will be defined by several converging deadlines: the EU&#x27;s legislative calendar on energy imports, Slovakia&#x27;s budget process and its implications for deficit targets, and the continued political pressure of cost-of-living conditions on Slovak voters. Fico&#x27;s government will need to demonstrate that its Russian energy policy delivers tangible household benefits, not merely diplomatic symbolism, if it is to sustain public support. A weak growth trajectory and prices that remain elevated suggest that tolerance for policy failure, whether in Brussels or in Bratislava&#x27;s kitchen-table politics, is limited.</p>",
+      "keywords": "Slovakia, Robert Fico, Russian gas, EU energy policy, TurkStream, Druzhba pipeline, Slovak economy, GDP forecast, inflation, fiscal consolidation, European Union, energy sovereignty, cost of living, National Bank of Slovakia",
+      "sources": "National Bank of Slovakia growth and inflation forecasts, 2026–2027; Slovak government energy import data, January–October 2026; European Commission energy phaseout policy documentation; Opposition party statements on Russia policy and fiscal strategy",
+      "pubDate": "2027-01-01",
+      "chartData": {
+        "values": [
+          45.0,
+          0.7,
+          3.4,
+          1.6
+        ],
+        "labels": [
+          "Russian gas share of Slovak consumption (%)",
+          "GDP growth forecast 2026 (%)",
+          "Inflation forecast 2026 (%)",
+          "GDP growth forecast 2027 (%)"
+        ]
+      }
+    },
     {
       "id": "article-4145297",
       "title": "Czech Fiscal Credibility Under Scrutiny as Babiš Promises Savings While Approving Record Deficit",
@@ -19484,6 +19510,22 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20270101-slovakia",
+      "title": "Slovakia's Russian Energy Gamble Meets a Weakening Economy · 01 Jan",
+      "categories": [
+        "cat-lqlzgi3"
+      ],
+      "duration": "8:34",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2027_01_01/Slovakia_Episode_2027_01_01.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 443,
+      "keywords": "Slovakia, Robert Fico, Russian gas, EU energy policy, TurkStream, Druzhba pipeline, Slovak economy, GDP forecast, inflation, fiscal consolidation, European Union, energy sovereignty, cost of living, National Bank of Slovakia",
+      "notes": "Prime Minister Robert Fico's insistence on preserving Slovak reliance on Russian gas is colliding with a sluggish economic outlook and persistent inflation that is squeezing household budgets. With the European Union pressing ahead on a phaseout of Russian energy supplies, Bratislava faces mounting pressure on two fronts: its diplomatic alignment and its domestic finances. The intersection of these pressures is shaping into one of the defining tests of Slovakia's place within the bloc.",
+      "pubDate": "2027-01-01",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2027_01_01/Slovakia_Episode_2027_01_01.txt"
+    },
     {
       "id": "episode-20270101-czechia",
       "title": "Czechia: Czech Fiscal Credibility Under Scrutiny · 01 Jan",
