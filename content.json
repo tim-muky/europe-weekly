@@ -1,5 +1,5 @@
 {
-  "version": 1798698127146,
+  "version": 1798783690702,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-4145297",
+      "title": "Czech Fiscal Credibility Under Scrutiny as Babiš Promises Savings While Approving Record Deficit",
+      "categories": [
+        "cat-p4f2tu7"
+      ],
+      "excerpt": "The Czech government has approved a 2027 state-budget deficit of CZK 386 billion while simultaneously promising a savings package worth CZK 100 billion, creating a tension that critics say undermines its fiscal credibility. At the same time, the reintroduction of electronic sales registration from 1 January 2027 is already generating friction among small businesses and tradespeople. Together, the two developments illustrate the central contradiction in Czech economic policy: pledges of restraint accompanied by rising obligations and unresolved costs.",
+      "body": "<h3>A Larger Deficit, A Smaller Promise</h3><p>Prime Minister Andrej Babiš entered 2027 with an ambitious message: the government would begin reducing the deficit this year, backed by a savings package worth roughly CZK 100 billion. Yet the budget his coalition approved for 2027 contains a deficit of CZK 386 billion — CZK 76 billion higher than the gap budgeted for 2026. The arithmetic has handed opponents a pointed question: how does borrowing more constitute the start of fiscal consolidation?</p><p>The government&#x27;s answer is that the approved deficit represents a ceiling, not a target, and that the savings package will slow the trajectory of borrowing. Officials argue that abrupt cuts would threaten growth, public investment, and social protection, and that consolidation timed to coincide with economic expansion is more sustainable than emergency austerity. The Czech National Bank&#x27;s autumn forecast lends some support to that framing, projecting GDP growth of 2.5 percent in 2027, which could lift tax revenues and ease the adjustment.</p><p>The opposition&#x27;s critique, however, rests on a simpler and more verifiable point: the CZK 100 billion savings package has not yet been translated into specific measures. Until the government publishes the detail — distinguishing between spending cuts, tax increases, deferred investment, and accounting adjustments — independent analysts, trade unions, and business associations cannot assess whether the pledge is credible. The gap between the rhetoric of restraint and an approved deficit that exceeds last year&#x27;s is, for now, the most visible fact in the debate.</p><h3>EET Returns, Bringing Compliance Costs and Contested Claims of Fairness</h3><p>While the deficit debate plays out in parliament and the media, a more immediate policy change is already affecting businesses across the country. Electronic sales registration, known as EET, returned on 1 January 2027. Firms covered by the system must report relevant transactions — including those paid by card or QR code — from that date. January is designated as a pilot period, but the Finance Ministry has confirmed that reporting obligations apply from the outset; the pilot designation affects enforcement posture rather than legal requirements.</p><p>The government frames EET as a tool for tax fairness. Businesses that honestly declare all income should not, the argument runs, be undercut by competitors who conceal turnover. Digital registration also provides the state with faster, more granular data on economic activity, which could in principle support more accurate revenue forecasting without requiring higher headline tax rates. Supporters note that stronger enforcement of existing obligations is a less politically costly way to close revenue gaps than raising taxes on compliant taxpayers.</p><p>Opponents contest both the proportionality and the political consistency of the measure. Small firms, seasonal operators, rural tradespeople, and microbusinesses face compliance demands that include equipment, reliable connectivity, record-keeping procedures, and familiarity with evolving rules — even if the underlying software is inexpensive. Small-business associations have pressed for clearer exemptions and assurances that the pilot period will not be used to generate aggressive penalty proceedings. Critics also note an apparent contradiction: a government that presents itself as pro-business has reintroduced a system that many entrepreneurs associate with administrative burden and state surveillance. Whether EET&#x27;s revenue gains will exceed the aggregate compliance costs it imposes remains, on available evidence, unresolved.</p><h3>Consequences for Citizens, Markets, and Czech Standing in Europe</h3><p>For ordinary Czechs, both developments carry practical consequences that may not be felt immediately but will accumulate over the course of the year. If the CZK 100 billion savings package materialises as cuts to public services, restrained wage growth in the public sector, or higher indirect taxes, households will absorb costs that were not specified when the deficit figure was approved. A government that consolidates too slowly risks higher debt-servicing costs and a loss of fiscal room to respond to future shocks; one that moves too abruptly risks weakening household demand at a moment when consumer confidence remains cautious.</p><p>The EET reintroduction has a more direct and immediate effect. Consumers may see more receipts and fewer unreported transactions, but businesses facing higher compliance costs may pass some of that burden on through prices. For small firms already navigating energy costs, wage pressures, and tighter credit conditions, additional administrative obligations arrive at an inopportune moment. The government&#x27;s decision to frame January as a pilot rather than an enforcement-intensive launch suggests awareness of that tension, but it does not resolve it.</p><p>At the European level, Czech fiscal decisions feed into broader conversations about debt sustainability, compliance with EU fiscal rules, and the political management of consolidation. Czechia&#x27;s experience with EET is also being watched as a test case for whether digital tax enforcement can be made proportionate for smaller enterprises — a challenge shared by governments across the bloc. The next critical moment will come when the government publishes the detailed composition of its savings package. That disclosure will determine whether the CZK 100 billion pledge is a credible fiscal anchor or a political holding statement, and it will set the terms of a budget debate that will shape Czech public finances well beyond 2027.</p>",
+      "keywords": "Czech Republic, Andrej Babiš, state budget, fiscal deficit, savings package, EET, electronic sales registration, tax compliance, Czech National Bank, fiscal consolidation, small business, EU fiscal rules, Czech economy",
+      "sources": "Czech Ministry of Finance, 2027 state budget approval documentation; Czech National Bank, Autumn Macroeconomic Forecast 2026; Czech Finance Ministry guidance on EET 2.0 launch, January 2027; Professional tax advisory guidance on EET cashless transaction coverage; Czech parliamentary opposition statements on deficit credibility",
+      "pubDate": "2027-01-01",
+      "chartData": {
+        "values": [
+          386.0,
+          310.0
+        ],
+        "labels": [
+          "2027 Approved Deficit (CZK bn)",
+          "2026 Budgeted Deficit (CZK bn)"
+        ]
+      }
+    },
     {
       "id": "article-5215749",
       "title": "Croatia's Paper-Thin Majority and Record Budget Put Plenković's Government to the Test",
@@ -19462,6 +19484,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20270101-czechia",
+      "title": "Czechia: Czech Fiscal Credibility Under Scrutiny · 01 Jan",
+      "categories": [
+        "cat-p4f2tu7"
+      ],
+      "duration": "9:04",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2027_01_01/Czechia_Episode_2027_01_01.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 442,
+      "keywords": "Czech Republic, Andrej Babiš, state budget, fiscal deficit, savings package, EET, electronic sales registration, tax compliance, Czech National Bank, fiscal consolidation, small business, EU fiscal rules, Czech economy",
+      "notes": "The Czech government has approved a 2027 state-budget deficit of CZK 386 billion while simultaneously promising a savings package worth CZK 100 billion, creating a tension that critics say undermines its fiscal credibility. At the same time, the reintroduction of electronic sales registration from 1 January 2027 is already generating friction among small businesses and tradespeople. Together, the two developments illustrate the central contradiction in Czech economic policy: pledges of restraint accompanied by rising obligations and unresolved costs.",
+      "pubDate": "2027-01-01",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2027_01_01/Czechia_Episode_2027_01_01.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2027_01_01/Czechia_ShortIllustrated_2027_01_01.mp4"
+    },
     {
       "id": "episode-20261231-croatia",
       "title": "Croatia's Paper-Thin Majority and Record Budget Put Plenković's Government to… · 31 Dec",
