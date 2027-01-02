@@ -1,5 +1,5 @@
 {
-  "version": 1798869818246,
+  "version": 1798870179919,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,32 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-7ec753e",
+      "title": "Lithuania's Fiscal Squeeze and EU Presidency Put Security Costs in the Spotlight",
+      "categories": [
+        "cat-oifdqv9"
+      ],
+      "excerpt": "Lithuania enters 2027 facing a projected budget deficit of 3.9 percent of GDP and rising public debt, even as it prepares to assume the rotating EU Council presidency in January. The twin pressures place Vilnius at the centre of a debate that is both domestic and European: how much security can a country afford, and who ultimately pays for it? The answer will shape household finances at home and defence diplomacy across the bloc.",
+      "body": "<h3>A Budget Under Strain From Defence and Social Commitments</h3><p>Lithuania&#x27;s 2027 budget crystallises a dilemma familiar to many European governments but particularly acute in Vilnius. The European Commission projects a deficit of 3.9 percent of GDP, above the EU&#x27;s 3 percent reference value, with public debt rising from 43.8 percent of GDP in 2026 to 48.2 percent in 2027. The drivers, according to Commission data, are higher defence spending, social commitments, public-sector wages and interest payments — each politically difficult to restrain.</p><p>The government argues that Lithuania&#x27;s security environment leaves little room for debate on defence investment. Bordering Russia and Belarus, and hosting NATO forces on its territory, Vilnius frames sustained military spending as essential national insurance rather than a discretionary choice. Supporters of this position say fiscal consolidation should be gradual and carefully targeted, avoiding abrupt cuts to services or wages that could deepen inequality.</p><p>Opposition parties and fiscal critics counter that the government is attempting to expand defence, protect social spending and maintain public-sector pay simultaneously, while postponing the harder political decisions on taxation or spending priorities. They argue that a deficit persistently above EU thresholds, combined with rising debt, demands clearer parliamentary scrutiny and a more credible medium-term adjustment path — one that shields lower-income households from bearing a disproportionate share of any correction.</p><h3>Workers and Citizens Brace for an Uncomfortable Reckoning</h3><p>Trade unions broadly accept the security rationale underpinning higher defence expenditure, but they are unlikely to accept a scenario in which workers absorb the fiscal cost through real-terms pay losses, reduced public services or regressive taxation. Their position reflects a wider public mood that could be described as resigned but tense: security spending commands legitimacy, yet citizens are acutely aware that &quot;national security&quot; can become a political justification for measures that erode living standards.</p><p>The absence of a confirmed downward inflation trend in the available data complicates the picture further. Even if price pressures were to ease, they would not by themselves offset the cumulative impact of higher taxes, public-service reductions or years of elevated costs. Households that stretched budgets during the post-pandemic inflationary period have limited tolerance for additional fiscal adjustment, however framed.</p><h3>The EU Presidency: A Platform With Real but Limited Power</h3><p>From 1 January to 30 June 2027, Lithuania chairs the rotating EU Council presidency, giving Vilnius an unusual degree of diplomatic visibility over a crowded and consequential agenda. The official programme prioritises support for Ukraine, EU defence preparedness, implementation of the bloc&#x27;s revised fiscal rules, economic competitiveness, enlargement and negotiations over the 2028–2034 Multiannual Financial Framework — the long-term EU budget that will determine spending on defence, cohesion, agriculture and climate for the following seven years.</p><p>Lithuania&#x27;s credibility on Russia, hybrid threats and the eastern border is widely acknowledged, and the government argues that it can act as an honest broker rather than simply an advocate for national positions. The presidency chairs Council meetings and shapes the agenda, but it does not set EU policy unilaterally or guarantee specific outcomes. Success will depend on Lithuania&#x27;s ability to build coalitions among member states whose priorities diverge sharply: eastern capitals emphasise security and Ukraine, while southern and western governments push harder on social cohesion, migration management and economic growth.</p><p>Sceptics, including opposition figures at home, warn that Lithuania risks turning the presidency into an extension of its own security agenda, potentially crowding out issues such as living costs, labour market conditions and the social dimensions of competitiveness. There is also an inherent tension in a country posting a deficit above EU thresholds demanding greater European defence investment without offering a clear framework for distributing costs among member states. The Commission&#x27;s ongoing surveillance of Lithuania&#x27;s fiscal position could make that argument more difficult to sustain.</p><h3>One Question, Two Arenas: Who Pays for European Security?</h3><p>The domestic budget and the EU presidency ultimately pose the same question in different registers. At home, Lithuania must decide how to finance record defence commitments without triggering a public backlash over taxes or services. At the European level, it must help reconcile member states around a defence financing model that is fiscally credible, politically sustainable and compatible with social protection floors. Neither challenge has an easy answer.</p><p>The most consequential near-term deadline is the negotiation of the next EU Multiannual Financial Framework, which Lithuania&#x27;s presidency will help advance. How the bloc chooses to fund defence — through redirected cohesion funds, new own resources, joint borrowing or national contributions — will ripple directly back into Lithuania&#x27;s own fiscal arithmetic. A presidency that secures meaningful progress on that framework, while keeping Ukraine support and enlargement on track, would represent a genuine diplomatic achievement. One that stalls on coalition-building or is perceived as prioritising Vilnius&#x27;s agenda over the EU&#x27;s collective interests risks leaving Lithuania with less influence at the end of six months than it had at the start.</p><p>For Lithuanian citizens, the stakes are concrete. The combination of rising debt, a deficit above EU limits and an ambitious international agenda means that difficult fiscal choices are unlikely to be avoided beyond 2027. The question is not whether adjustment will come, but how the costs will be distributed — and whether the government can make a convincing case that security spending is an investment rather than simply a burden passed on to households already navigating years of elevated prices.</p>",
+      "keywords": "Lithuania, EU Council presidency, defence spending, fiscal deficit, public debt, Ukraine, NATO, EU budget, Multiannual Financial Framework, fiscal rules, Eastern Europe, security policy, trade unions, European Commission",
+      "sources": "European Commission fiscal assessment of Lithuania 2027 budget projections; Lithuania EU Council Presidency official programme 2027; EU Council rotating presidency procedural documentation",
+      "pubDate": "2027-01-02",
+      "chartData": {
+        "values": [
+          3.9,
+          3.0,
+          43.8,
+          48.2
+        ],
+        "labels": [
+          "Lithuania Deficit 2027 (% GDP)",
+          "EU Reference Deficit (% GDP)",
+          "Lithuania Debt 2026 (% GDP)",
+          "Lithuania Debt 2027 (% GDP)"
+        ]
+      }
+    },
     {
       "id": "article-b3f12af",
       "title": "Latvia Tightens Household Budgets While Backstopping Its National Airline",
@@ -19562,6 +19588,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20270102-lithuania",
+      "title": "Lithuania's Fiscal Squeeze and EU Presidency Put Security Costs in the… · 02 Jan",
+      "categories": [
+        "cat-oifdqv9"
+      ],
+      "duration": "8:40",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2027_01_02/Lithuania_Episode_2027_01_02.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 446,
+      "keywords": "Lithuania, EU Council presidency, defence spending, fiscal deficit, public debt, Ukraine, NATO, EU budget, Multiannual Financial Framework, fiscal rules, Eastern Europe, security policy, trade unions, European Commission",
+      "notes": "Lithuania enters 2027 facing a projected budget deficit of 3.9 percent of GDP and rising public debt, even as it prepares to assume the rotating EU Council presidency in January. The twin pressures place Vilnius at the centre of a debate that is both domestic and European: how much security can a country afford, and who ultimately pays for it? The answer will shape household finances at home and defence diplomacy across the bloc.",
+      "pubDate": "2027-01-02",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2027_01_02/Lithuania_Episode_2027_01_02.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2027_01_02/Lithuania_ShortIllustrated_2027_01_02.mp4"
+    },
     {
       "id": "episode-20270102-latvia",
       "title": "Latvia Tightens Household Budgets While Backstopping Its National Airline · 02 Jan",
