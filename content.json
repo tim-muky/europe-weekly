@@ -1,5 +1,5 @@
 {
-  "version": 1798870179919,
+  "version": 1798870610020,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,34 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-5903e69",
+      "title": "Estonia's Budget Squeeze: Can a Recovering Economy Ease the Cost-of-Living Crunch Before the 2027 Election?",
+      "categories": [
+        "cat-nbf1ay4"
+      ],
+      "excerpt": "Estonia has adopted a €21.3 billion budget for 2027 while projecting a deficit close to 4% of GDP, drawing sharp criticism from opposition parties and the central bank. A sweeping tax and fee package that took effect at the start of the year has pushed politically sensitive costs onto households, from vehicle fees to fuel, even as inflation remained at 4.6% in November 2026. With a general election due in March 2027, the gap between headline economic recovery and lived household experience has become the defining fault line in Estonian politics.",
+      "body": "<h3>A Budget Built on Borrowed Ground</h3><p>Estonia&#x27;s parliament passed a €21.3 billion spending plan for 2027, the largest in the country&#x27;s modern history, while the government projected a fiscal deficit expected to remain near 4% of GDP. The scale of borrowing has placed public finances at the centre of a pre-election debate that is as much about economic credibility as it is about competing visions of the state.</p><p>The government argues its position is defensible. Eesti Pank, the Estonian central bank, forecasts real GDP growth of 2.6% in 2026, easing to around 2.2% in 2027, with expansion continuing through 2029. Ministers point to €250 million in additional expenditure cuts already embedded in the budget, and note that Estonia&#x27;s projected tax burden of 35.2% of GDP sits well below the European Union average of 39.4%, according to the government&#x27;s own budget strategy.</p><p>However, the same central bank whose growth forecasts the government cites has also called for gradual deficit reduction to slow debt accumulation and avoid the need for sharper fiscal correction later. Eesti Pank&#x27;s position is not that the economy is failing but that the government is not using recovery conditions to repair public finances quickly enough. That nuance makes the fiscal debate harder to resolve with simple narratives of success or failure.</p><h3>Tax Package Ignites Household Anger</h3><p>The more combustible political argument is not over macroeconomic ratios but over a package of tax and fee changes that came into force at the start of 2027. Among the most visible measures is the sharp increase in the vehicle deregistration fee, which rose from €15 to €800, alongside changes to VAT, fuel duties and pension contributions. For many Estonians, these changes represent the immediate texture of government policy in a way that deficit projections do not.</p><p>Opposition parties have moved quickly to frame the package as evidence that fiscal consolidation is being borne disproportionately by ordinary households. Their argument does not require proving that Estonia&#x27;s overall tax burden has become heavy by European standards. It requires only demonstrating that specific, unavoidable charges have risen sharply for people who depend on private vehicles, particularly in rural areas and smaller towns where public transport alternatives are limited or absent. Trade unions have amplified this concern, arguing that workers&#x27; judgement of their financial situation is shaped by transport, food, rent and energy costs rather than by average tax-to-GDP ratios.</p><p>The government&#x27;s response, that income tax changes are supporting household consumption and that disposable incomes are improving for some groups, is not entirely without basis. Retail activity has shown signs of recovery. But Eesti Pank forecasts consumer price growth of 3.8% in 2027, following 3.4% in 2026, with services inflation expected to become an increasing driver. November 2026 recorded annual inflation of 4.6%, a figure that sits uncomfortably alongside any official claim that price pressures are firmly under control. The aggregate picture and the household experience remain, at least for now, genuinely different things.</p><h3>Recovery on Paper, Relief Still Pending</h3><p>Estonia&#x27;s situation illustrates a tension that is visible across a number of European economies. National indicators can signal recovery while households continue to absorb the consequences of earlier inflation shocks, energy-cost exposure and structural adjustments to public spending. For a small, open economy like Estonia&#x27;s, external shocks in energy and trade markets can interrupt domestic growth cycles quickly, leaving little buffer if consolidation is delayed too long.</p><p>The March 2027 election will serve as an early verdict on whether voters accept the government&#x27;s sequencing: grow first, consolidate gradually, protect defence commitments, and allow improved employment and consumption to lift living standards over time. Opposition parties and trade unions are betting that enough voters will instead read the past year as a period in which fees rose, prices stayed elevated and the fiscal situation remained unresolved despite returning growth.</p><p>For European policymakers watching from Brussels and other capitals, Estonia is a useful test case. Governments across the continent are attempting to finance defence obligations and maintain public services while returning to tighter fiscal rules under the EU&#x27;s revised stability framework. Estonia&#x27;s experience suggests that the political difficulty of that adjustment is not primarily about the size of the deficit but about who visibly pays for it, and when. The vehicle deregistration fee may become one of the more improbable symbols of a broader European argument about fiscal adjustment and democratic consent.</p>",
+      "keywords": "Estonia, budget 2027, fiscal deficit, cost of living, tax package, vehicle deregistration fee, Eesti Pank, inflation, EU fiscal rules, Estonian election 2027, economic recovery, household finances, defence spending, VAT, fuel duty",
+      "sources": "Eesti Pank economic forecast, 2026–2029; Estonian Government Budget Strategy 2027; Estonian Ministry of Finance, 2027 budget documentation; Statistics Estonia, November 2026 consumer price data; Estonian Government Budget Strategy, tax burden projections",
+      "pubDate": "2027-01-02",
+      "chartData": {
+        "values": [
+          4.0,
+          3.4,
+          3.8,
+          35.2,
+          39.4
+        ],
+        "labels": [
+          "Deficit % GDP 2027",
+          "Inflation 2026",
+          "Inflation forecast 2027",
+          "Estonia tax burden % GDP",
+          "EU average tax burden % GDP"
+        ]
+      }
+    },
     {
       "id": "article-7ec753e",
       "title": "Lithuania's Fiscal Squeeze and EU Presidency Put Security Costs in the Spotlight",
@@ -19588,6 +19616,23 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20270102-estonia",
+      "title": "Estonia's Budget Squeeze: Can a Recovering Economy Ease the Cost-of-Living… · 02 Jan",
+      "categories": [
+        "cat-nbf1ay4"
+      ],
+      "duration": "8:41",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2027_01_02/Estonia_Episode_2027_01_02.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 447,
+      "keywords": "Estonia, budget 2027, fiscal deficit, cost of living, tax package, vehicle deregistration fee, Eesti Pank, inflation, EU fiscal rules, Estonian election 2027, economic recovery, household finances, defence spending, VAT, fuel duty",
+      "notes": "Estonia has adopted a €21.3 billion budget for 2027 while projecting a deficit close to 4% of GDP, drawing sharp criticism from opposition parties and the central bank. A sweeping tax and fee package that took effect at the start of the year has pushed politically sensitive costs onto households, from vehicle fees to fuel, even as inflation remained at 4.6% in November 2026. With a general election due in March 2027, the gap between headline economic recovery and lived household experience has become the defining fault line in Estonian politics.",
+      "pubDate": "2027-01-02",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2027_01_02/Estonia_Episode_2027_01_02.txt",
+      "shortUrl": "https://audio.europe-weekly.eu/episodes/v3/2027_01_02/Estonia_ShortIllustrated_2027_01_02.mp4"
+    },
     {
       "id": "episode-20270102-lithuania",
       "title": "Lithuania's Fiscal Squeeze and EU Presidency Put Security Costs in the… · 02 Jan",
