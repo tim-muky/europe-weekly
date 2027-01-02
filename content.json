@@ -1,5 +1,5 @@
 {
-  "version": 1798784334948,
+  "version": 1798869818246,
   "settings": {
     "backgroundImage": "",
     "social": {
@@ -122,6 +122,34 @@
     }
   ],
   "articles": [
+    {
+      "id": "article-b3f12af",
+      "title": "Latvia Tightens Household Budgets While Backstopping Its National Airline",
+      "categories": [
+        "cat-jszfyjk"
+      ],
+      "excerpt": "Latvia is entering 2027 under a provisional budget that freezes tax relief and cuts public-sector pay, even as the government extends a state guarantee of up to €175 million to support the restructuring of airBaltic. The twin decisions expose a central tension in Latvian economic policy: fiscal restraint for citizens, state protection for a strategically important company. The combination is generating growing frustration among workers, unions and opposition politicians.",
+      "body": "<h3>A Provisional Budget Built on Sacrifice</h3><p>Latvia is navigating one of its most politically charged budget cycles in recent years. With no agreed full-year budget in place, the government is operating under a temporary spending framework while it pursues €167.5 million in additional revenue and €131.7 million in spending cuts. The package includes a 5 percent reduction in public-administration pay, a salary freeze for elected officials and a decision not to raise the tax-free minimum from €550 to €570 per month, a move that will cost many workers around €61.20 annually, according to the Latvian Free Trade Union Confederation.</p><p>Officials have argued that the measures are targeted rather than indiscriminate. Exemptions for police, border guards, rescue workers and emergency medical staff are designed to insulate critical services from the worst of the adjustment. The government has also indicated that higher relief for households with dependants could partly offset some of the income impact. Yet the overall direction of the package is clear: public-sector employees and lower earners are being asked to absorb a significant share of the fiscal correction.</p><p>Education unions have added their own critique, arguing that a proposed €15 million allocation for teachers falls far short of the €56 million they had sought. Social partners have also raised concerns about the pace of consultation, saying the process was rushed and that the government prioritised budget arithmetic over meaningful dialogue. The Latvian Free Trade Union Confederation has been particularly pointed in describing the frozen tax-free minimum as a disguised revenue measure rather than a genuine policy choice.</p><h3>airBaltic Rescue Puts Burden-Sharing in the Spotlight</h3><p>While households are being asked to accept lower incomes and reduced public services, Latvia&#x27;s parliament has approved a state guarantee of up to €175 million to help airBaltic secure private financing during a restructuring process. The airline, which employs roughly 3,000 people, has announced potential job cuts of between 500 and 700 positions, meaning up to nearly one quarter of its workforce could be affected by the restructuring.</p><p>The government has defended the measure on strategic grounds. airBaltic is central to Latvia&#x27;s international connectivity, tourism sector and business links, and officials argue that an uncontrolled collapse would cause wider economic disruption and damage Riga&#x27;s position as a regional hub. Crucially, a state guarantee is not the same as an immediate budget expenditure. It is designed to unlock private lending and represents a maximum potential exposure, not a confirmed cost to Latvian taxpayers.</p><p>Critics, however, argue that the arrangement exemplifies a troubling asymmetry. Public money is being used to backstop lenders and preserve the airline&#x27;s operations, while workers face redundancy and citizens across the country absorb pay reductions and frozen tax relief. Trade unions have called for greater transparency over the restructuring plan and stronger protections for employees. The political opposition has been sharper, framing the rescue as evidence that the government applies fiscal discipline selectively, protecting companies with strategic value while squeezing ordinary earners.</p><h3>A Question of Political Trust and Economic Coherence</h3><p>Taken together, the budget package and the airBaltic guarantee present a coherent but uncomfortable picture of Latvia&#x27;s current economic model. The government is simultaneously consolidating public finances and extending the state&#x27;s financial exposure to a troubled national carrier. Whether that combination proves sustainable depends not only on the numbers but on public willingness to accept it.</p><p>The mood among Latvian workers and public-sector employees is, by most accounts, resigned but increasingly irritable. The budget measures have been presented as technical fiscal decisions rather than political choices, which limits the immediate scope for organised resistance. However, the combination of frozen tax relief, direct pay cuts and limited consultation creates conditions in which public trust can erode quietly and quickly. Latvijas Banka has also warned of the risk of higher inflation, adding another layer of pressure on household finances at a moment when disposable incomes are already under strain.</p><p>For the European Union, Latvia illustrates a dilemma shared by several smaller member states. Governments are expected to maintain fiscal credibility, fund defence commitments, support the energy transition and protect social services simultaneously. The airBaltic case also raises questions about state aid rules and market discipline that Brussels will be watching carefully. The more immediate question, however, is domestic: whether Latvia&#x27;s government can persuade citizens that the sacrifices being demanded of them are genuinely necessary and fairly distributed, or whether the contrast between household austerity and corporate rescue will become the defining political story of the year.</p>",
+      "keywords": "Latvia, budget 2027, fiscal policy, airBaltic, state guarantee, public sector pay, tax-free minimum, trade unions, austerity, airline restructuring, EU state aid, Latvian economy, cost of living, household income, Riga connectivity",
+      "sources": "Latvian Free Trade Union Confederation statements on frozen tax-free minimum and household income impact; Latvian parliamentary reporting on airBaltic state guarantee approval; Government budget documentation on provisional 2027 spending framework and proposed measures; Education union statements on teacher pay allocation; Latvijas Banka inflation outlook warning; airBaltic restructuring announcement on workforce reductions",
+      "pubDate": "2027-01-02",
+      "chartData": {
+        "values": [
+          167.5,
+          131.7,
+          175.0,
+          15.0,
+          56.0
+        ],
+        "labels": [
+          "Revenue target (€m)",
+          "Spending cuts (€m)",
+          "airBaltic guarantee (€m)",
+          "Teachers allocation (€m)",
+          "Teachers demand (€m)"
+        ]
+      }
+    },
     {
       "id": "article-d4b3c4d",
       "title": "Hungary's Euro Ambitions and a Child's Killing Put New Government to the Test",
@@ -19534,6 +19562,22 @@
     }
   ],
   "episodes": [
+    {
+      "id": "episode-20270102-latvia",
+      "title": "Latvia Tightens Household Budgets While Backstopping Its National Airline · 02 Jan",
+      "categories": [
+        "cat-jszfyjk"
+      ],
+      "duration": "8:56",
+      "audioUrl": "https://audio.europe-weekly.eu/episodes/v3/2027_01_02/Latvia_Episode_2027_01_02.mp3",
+      "coverArt": "https://audio.europe-weekly.eu/podcast-cover.jpg",
+      "season": 2,
+      "episodeNumber": 445,
+      "keywords": "Latvia, budget 2027, fiscal policy, airBaltic, state guarantee, public sector pay, tax-free minimum, trade unions, austerity, airline restructuring, EU state aid, Latvian economy, cost of living, household income, Riga connectivity",
+      "notes": "Latvia is entering 2027 under a provisional budget that freezes tax relief and cuts public-sector pay, even as the government extends a state guarantee of up to €175 million to support the restructuring of airBaltic. The twin decisions expose a central tension in Latvian economic policy: fiscal restraint for citizens, state protection for a strategically important company. The combination is generating growing frustration among workers, unions and opposition politicians.",
+      "pubDate": "2027-01-02",
+      "transcriptUrl": "https://audio.europe-weekly.eu/episodes/v3/2027_01_02/Latvia_Episode_2027_01_02.txt"
+    },
     {
       "id": "episode-20270101-hungary",
       "title": "Hungary's Euro Ambitions and a Child's Killing Put New Government to the Test · 01 Jan",
